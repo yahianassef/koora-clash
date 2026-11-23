@@ -251,6 +251,20 @@
       "items": [
         "Clubs Hossam Hassan played for"
       ]
+    },
+    {
+      "id": "nameall-2026-11-23-1",
+      "date": "2026-11-23",
+      "items": [
+        "Clubs that have won the FIFA Club World Cup"
+      ]
+    },
+    {
+      "id": "nameall-2026-11-23-2",
+      "date": "2026-11-23",
+      "items": [
+        "Years Egypt won the Africa Cup of Nations"
+      ]
     }
   ],
   "career": [
@@ -542,6 +556,24 @@
         "John Obi Mikel",
         "Mohamed Shawky",
         "Nordin Amrabat"
+      ]
+    },
+    {
+      "id": "career-2026-11-23-1",
+      "date": "2026-11-23",
+      "items": [
+        "Kaká",
+        "Adel Taarabt",
+        "Yakubu"
+      ]
+    },
+    {
+      "id": "career-2026-11-23-2",
+      "date": "2026-11-23",
+      "items": [
+        "David Beckham",
+        "Michael Ballack",
+        "Fernando Llorente"
       ]
     }
   ],
@@ -1165,6 +1197,44 @@
         "Raja Casablanca beat which club in the 2018 CAF Confederation Cup final?"
       ],
       "level": "hard"
+    },
+    {
+      "id": "survival-2026-11-23-1",
+      "date": "2026-11-23",
+      "items": [
+        "Who scored Bayer Leverkusen's goal in the 2002 Champions League final?",
+        "Tottenham signed Mido on loan in January 2005 from which club?",
+        "Bayer Leverkusen knocked which club out of the 2001–02 Champions League semi-finals on away goals?",
+        "Ahmed Hassan joined Anderlecht in 2006 from which Turkish club?",
+        "RS Berkane beat which club on penalties in the 2022 CAF Confederation Cup final?",
+        "Sunderland signed Asamoah Gyan in 2010 from which club?",
+        "Southampton signed Sadio Mané in 2014 from which club?",
+        "Santos beat which club in the 2011 Copa Libertadores final?",
+        "Wigan beat which club in the 2013 FA Cup final?",
+        "Sevilla signed Yassine Bounou, initially on loan in 2019, from which club?",
+        "Fiorentina signed Sofyan Amrabat from which club?",
+        "Sunderland signed Wahbi Khazri in January 2016 from which club?"
+      ],
+      "level": "hard"
+    },
+    {
+      "id": "survival-2026-11-23-2",
+      "date": "2026-11-23",
+      "items": [
+        "Who scored Portsmouth's winner in the 2008 FA Cup final?",
+        "Marseille signed Didier Drogba in 2003 from which club?",
+        "Atlético Madrid beat which club 3–0 in the 2012 Europa League final?",
+        "Pyramids FC was known by which name before 2018?",
+        "Which team knocked Morocco out of the 1986 World Cup in the round of 16?",
+        "Chelsea signed Michael Essien in 2005 from which club?",
+        "Bolton signed Jay-Jay Okocha in 2002 from which club?",
+        "Who scored Liverpool's stoppage-time equaliser in the 2006 FA Cup final against West Ham?",
+        "Mohamed Elneny moved to Basel in 2013 from which Egyptian club?",
+        "Ajax signed Hakim Ziyech in 2016 from which club?",
+        "Sevilla signed Youssef En-Nesyri in January 2020 from which club?",
+        "Mido left Zamalek as a teenager to join which Belgian club?"
+      ],
+      "level": "hard"
     }
   ],
   "mystery": [
@@ -1532,6 +1602,26 @@
         "Radhi Jaïdi"
       ],
       "level": "legend"
+    },
+    {
+      "id": "mystery-2026-11-23-1",
+      "date": "2026-11-23",
+      "items": [
+        "Miroslav Klose",
+        "David Silva",
+        "Nemanja Vidić"
+      ],
+      "level": "amateur"
+    },
+    {
+      "id": "mystery-2026-11-23-2",
+      "date": "2026-11-23",
+      "items": [
+        "Luca Toni",
+        "Hernán Crespo",
+        "Salem Al-Dawsari"
+      ],
+      "level": "pro"
     }
   ]
 }

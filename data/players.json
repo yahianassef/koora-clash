@@ -199,6 +199,11 @@
       "en": "Tunisia",
       "ar": "تونس",
       "continent": "africa"
+    },
+    "SRB": {
+      "en": "Serbia",
+      "ar": "صربيا",
+      "continent": "europe"
     }
   },
   "players": [
@@ -6522,6 +6527,310 @@
         {
           "en": "My goal earned my country a 2–2 draw with Saudi Arabia at the 2006 World Cup.",
           "ar": "جوني جاب لبلدي تعادل ٢–٢ مع السعودية في كاس العالم ٢٠٠٦."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Miroslav Klose",
+        "ar": "ميروسلاف كلوزه"
+      },
+      "aliases": [
+        "klose",
+        "miro",
+        "كلوزه",
+        "كلوزة",
+        "ميروسلاف كلوزة"
+      ],
+      "nation": "GER",
+      "pos": "FW",
+      "born": 1978,
+      "clubs": [
+        "Kaiserslautern",
+        "Werder Bremen",
+        "Bayern Munich",
+        "Lazio"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and I was a striker.",
+          "ar": "اتولدت في السبعينات وكنت مهاجم."
+        },
+        {
+          "en": "I played alongside Mario Basler, Diego, Luca Toni, Franck Ribéry, Hernanes, Felipe Anderson and Michael Ballack.",
+          "ar": "لعبت جنب ماريو باسلر ودييجو ولوكا توني وفرانك ريبيري وهيرنانيس وفيليبي أندرسون وميكايل بالاك."
+        },
+        {
+          "en": "I'm a World Cup winner who also played my club football in the Italian capital.",
+          "ar": "أنا كسبت كاس العالم ولعبت كمان في نادي من العاصمة الإيطالية."
+        },
+        {
+          "en": "I scored at four different World Cup tournaments.",
+          "ar": "جبت أجوان في أربع نسخ مختلفة من كاس العالم."
+        },
+        {
+          "en": "I'm my country's all-time top scorer and a World Cup winner.",
+          "ar": "أنا الهداف التاريخي لمنتخب بلدي وكسبت كاس العالم."
+        },
+        {
+          "en": "My trademark celebration was a front flip, and in Serie A I told the referee to cancel a goal I'd scored with my hand.",
+          "ar": "احتفالي المشهور كان الشقلبة، وفي الدوري الإيطالي قلت للحكم يلغي جون جبته بإيدي."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "David Silva",
+        "ar": "ديفيد سيلفا"
+      },
+      "aliases": [
+        "silva",
+        "el mago",
+        "merlin",
+        "سيلفا",
+        "دافيد سيلفا"
+      ],
+      "nation": "ESP",
+      "pos": "MF",
+      "born": 1986,
+      "clubs": [
+        "Valencia",
+        "Eibar",
+        "Celta Vigo",
+        "Manchester City",
+        "Real Sociedad"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and spent most of my career abroad.",
+          "ar": "اتولدت في الثمانينات وقضيت أغلب مسيرتي برة بلدي."
+        },
+        {
+          "en": "I played alongside Juan Mata, Yaya Touré, Sergio Agüero, Mikel Oyarzabal, Alexander Isak, Xavi and Fernando Torres.",
+          "ar": "لعبت جنب خوان ماتا ويايا توريه وسيرجيو أجويرو وميكيل أويارزابال وألكسندر إيزاك وتشافي وفرناندو توريس."
+        },
+        {
+          "en": "I won the World Cup and two European Championships.",
+          "ar": "كسبت كاس العالم وبطولتين أمم أوروبا."
+        },
+        {
+          "en": "I won the World Cup and the Premier League but never lifted the Champions League.",
+          "ar": "كسبت كاس العالم والدوري الإنجليزي بس عمري ما رفعت دوري الأبطال."
+        },
+        {
+          "en": "I'm one of a handful of Spaniards who won the Premier League at least twice.",
+          "ar": "أنا من قلة من الإسبان اللي كسبوا الدوري الإنجليزي مرتين على الأقل."
+        },
+        {
+          "en": "My English club put up a statue of me outside their ground, and fans called me Merlin.",
+          "ar": "ناديي الإنجليزي عمل لي تمثال برة الاستاد، والجماهير كانت بتسميني ميرلين."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Nemanja Vidić",
+        "ar": "نيمانيا فيديتش"
+      },
+      "aliases": [
+        "vidic",
+        "vidić",
+        "فيديتش",
+        "نيمانيا فيدتش"
+      ],
+      "nation": "SRB",
+      "pos": "DF",
+      "born": 1981,
+      "clubs": [
+        "Red Star Belgrade",
+        "Spartak Subotica",
+        "Spartak Moscow",
+        "Manchester United",
+        "Inter"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and my playing career ended in my mid-thirties.",
+          "ar": "اتولدت في الثمانينات ومسيرتي كلاعب خلصت في منتصف التلاتينات."
+        },
+        {
+          "en": "I played alongside Egor Titov, Wayne Rooney, Paul Scholes, Patrice Evra, Mauro Icardi, Rodrigo Palacio and Branislav Ivanović.",
+          "ar": "لعبت جنب إيجور تيتوف وواين روني وبول سكولز وباتريس إيفرا وماورو إيكاردي ورودريجو بالاسيو وبرانيسلاف إيفانوفيتش."
+        },
+        {
+          "en": "I won the Champions League and five Premier League titles.",
+          "ar": "كسبت دوري الأبطال وخمس بطولات دوري إنجليزي."
+        },
+        {
+          "en": "I captained a Premier League title winner and also won the Champions League.",
+          "ar": "كنت كابتن فريق كسب الدوري الإنجليزي وكسبت كمان دوري الأبطال."
+        },
+        {
+          "en": "I'm one of only five centre-backs ever named Premier League Player of the Season.",
+          "ar": "أنا واحد من خمس قلوب دفاع بس اتسموا أفضل لاعب في موسم الدوري الإنجليزي."
+        },
+        {
+          "en": "I'm the only defender to be named Premier League Player of the Season twice.",
+          "ar": "أنا المدافع الوحيد اللي اتسمى أفضل لاعب في موسم الدوري الإنجليزي مرتين."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Luca Toni",
+        "ar": "لوكا توني"
+      },
+      "aliases": [
+        "toni",
+        "توني"
+      ],
+      "nation": "ITA",
+      "pos": "FW",
+      "born": 1977,
+      "clubs": [
+        "Modena",
+        "Empoli",
+        "Fiorenzuola",
+        "Lodigiani",
+        "Treviso",
+        "Vicenza",
+        "Brescia",
+        "Palermo",
+        "Fiorentina",
+        "Bayern Munich",
+        "Roma",
+        "Genoa",
+        "Juventus",
+        "Al-Nasr",
+        "Hellas Verona"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and didn't become a regular top-flight player until my mid-twenties.",
+          "ar": "اتولدت في السبعينات ومابقيتش أساسي في دوري الدرجة الأولى غير في منتصف العشرينات."
+        },
+        {
+          "en": "I played alongside Andrea Barzagli, Adrian Mutu, Franck Ribéry, Francesco Totti, Alessandro Del Piero, Jorginho and Gianluigi Buffon.",
+          "ar": "لعبت جنب أندريا بارزالي وأدريان موتو وفرانك ريبيري وفرانشيسكو توتي وأليساندرو ديل بييرو وجورجينيو وجانلويجي بوفون."
+        },
+        {
+          "en": "I was part of my country's 2006 World Cup-winning squad.",
+          "ar": "كنت في تشكيلة بلدي اللي كسبت كاس العالم ٢٠٠٦."
+        },
+        {
+          "en": "I'm a World Cup winner who finished top scorer in Germany's top flight.",
+          "ar": "أنا كسبت كاس العالم وكنت هداف الدوري الألماني."
+        },
+        {
+          "en": "I'm a World Cup winner who also won Europe's top-league scorer award.",
+          "ar": "أنا كسبت كاس العالم وكسبت كمان جايزة هداف الدوريات الأوروبية."
+        },
+        {
+          "en": "At 38 I became the oldest top scorer in Serie A history, sharing the title with a much younger Argentine.",
+          "ar": "وأنا عندي ٣٨ سنة بقيت أكبر هداف في تاريخ الدوري الإيطالي، وتقاسمت اللقب مع أرجنتيني أصغر مني بكتير."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Hernán Crespo",
+        "ar": "هرنان كريسبو"
+      },
+      "aliases": [
+        "crespo",
+        "valdanito",
+        "كريسبو",
+        "هيرنان كريسبو"
+      ],
+      "nation": "ARG",
+      "pos": "FW",
+      "born": 1975,
+      "clubs": [
+        "River Plate",
+        "Parma",
+        "Lazio",
+        "Inter",
+        "Chelsea",
+        "AC Milan",
+        "Genoa"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and played most of my club football in Italy.",
+          "ar": "اتولدت في السبعينات ولعبت أغلب مسيرتي مع الأندية في إيطاليا."
+        },
+        {
+          "en": "I played alongside Enzo Francescoli, Lilian Thuram, Pavel Nedvěd, Frank Lampard, Kaká, Diego Milito and Juan Román Riquelme.",
+          "ar": "لعبت جنب إنزو فرانشيسكولي وليليان تورام وبافيل نيدفيد وفرانك لامبارد وكاكا ودييجو ميليتو وخوان رومان ريكيلمي."
+        },
+        {
+          "en": "I was once, briefly, the most expensive footballer in the world.",
+          "ar": "كنت في يوم من الأيام، لفترة قصيرة، أغلى لاعب في العالم."
+        },
+        {
+          "en": "I've won league titles in both Italy and England.",
+          "ar": "كسبت الدوري في إيطاليا وفي إنجلترا."
+        },
+        {
+          "en": "I won the Copa Libertadores and later the Premier League.",
+          "ar": "كسبت كوبا ليبرتادوريس وبعدها الدوري الإنجليزي."
+        },
+        {
+          "en": "I scored twice in a Champions League final and still lost it on penalties.",
+          "ar": "جبت جونين في نهائي دوري الأبطال وبرضه خسرناه بضربات الترجيح."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Salem Al-Dawsari",
+        "ar": "سالم الدوسري"
+      },
+      "aliases": [
+        "al-dawsari",
+        "al dawsari",
+        "dawsari",
+        "salem al dawsari",
+        "الدوسري",
+        "سالم الدوسري"
+      ],
+      "nation": "KSA",
+      "pos": "FW",
+      "born": 1991,
+      "clubs": [
+        "Al Hilal",
+        "Villarreal"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1990s and have spent nearly my whole career at one club.",
+          "ar": "اتولدت في التسعينات وقضيت تقريباً مسيرتي كلها في نادي واحد."
+        },
+        {
+          "en": "I played alongside Carlos Bacca, Pablo Fornals, Bafétimbi Gomis, Sebastian Giovinco, Neymar, Rúben Neves and Mohammed Al-Owais.",
+          "ar": "لعبت جنب كارلوس باكا وبابلو فورنالس وبافيتيمبي جوميس وسيباستيان جيوفينكو ونيمار وروبن نيفيز ومحمد العويس."
+        },
+        {
+          "en": "I've won Asia's top club competition twice and played at more than one World Cup.",
+          "ar": "كسبت أكبر بطولة أندية في آسيا مرتين ولعبت في أكتر من كاس عالم."
+        },
+        {
+          "en": "I've scored at more than one World Cup for an Asian nation.",
+          "ar": "جبت أجوان في أكتر من كاس عالم مع منتخب آسيوي."
+        },
+        {
+          "en": "I've been named Asia's Player of the Year while playing my club football in Saudi Arabia.",
+          "ar": "اتسميت أفضل لاعب في آسيا وأنا بلعب في الدوري السعودي."
+        },
+        {
+          "en": "My winner completed a famous comeback against Argentina at the 2022 World Cup, and I'm the first from my country to be Asia's best player twice.",
+          "ar": "جوني كمّل الريمونتادا التاريخية على الأرجنتين في كاس العالم ٢٠٢٢، وأنا أول واحد من بلدي ياخد جايزة أفضل لاعب في آسيا مرتين."
         }
       ]
     }

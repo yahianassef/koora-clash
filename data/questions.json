@@ -5636,6 +5636,341 @@
           "years": "2026–"
         }
       ]
+    },
+    {
+      "answer": {
+        "en": "Kaká",
+        "ar": "كاكا"
+      },
+      "aliases": [
+        "kaka",
+        "ricardo kaka",
+        "ricardo izecson",
+        "كاكا"
+      ],
+      "clubs": [
+        {
+          "en": "São Paulo",
+          "ar": "ساو باولو",
+          "years": "2000–2003"
+        },
+        {
+          "en": "AC Milan",
+          "ar": "ميلان",
+          "years": "2003–2009"
+        },
+        {
+          "en": "Real Madrid",
+          "ar": "ريال مدريد",
+          "years": "2009–2013"
+        },
+        {
+          "en": "AC Milan",
+          "ar": "ميلان",
+          "years": "2013–2014"
+        },
+        {
+          "en": "Orlando City",
+          "ar": "أورلاندو سيتي",
+          "years": "2014–2017"
+        },
+        {
+          "en": "São Paulo",
+          "ar": "ساو باولو",
+          "years": "2014"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Adel Taarabt",
+        "ar": "عادل تاعرابت"
+      },
+      "aliases": [
+        "taarabt",
+        "adel taarabt",
+        "تاعرابت",
+        "عادل تعرابت",
+        "تعرابت"
+      ],
+      "clubs": [
+        {
+          "en": "Lens",
+          "ar": "لانس",
+          "years": "2006–2007"
+        },
+        {
+          "en": "Tottenham",
+          "ar": "توتنهام",
+          "years": "2007–2010"
+        },
+        {
+          "en": "Queens Park Rangers",
+          "ar": "كوينز بارك رينجرز",
+          "years": "2009–2010"
+        },
+        {
+          "en": "Queens Park Rangers",
+          "ar": "كوينز بارك رينجرز",
+          "years": "2010–2015"
+        },
+        {
+          "en": "Fulham",
+          "ar": "فولهام",
+          "years": "2013–2014"
+        },
+        {
+          "en": "AC Milan",
+          "ar": "ميلان",
+          "years": "2014"
+        },
+        {
+          "en": "Benfica",
+          "ar": "بنفيكا",
+          "years": "2015–2022"
+        },
+        {
+          "en": "Genoa",
+          "ar": "جنوى",
+          "years": "2017–2018"
+        },
+        {
+          "en": "Al-Nasr",
+          "ar": "النصر الإماراتي",
+          "years": "2022–2025"
+        },
+        {
+          "en": "Sharjah",
+          "ar": "الشارقة",
+          "years": "2025–2026"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Yakubu",
+        "ar": "ياكوبو"
+      },
+      "aliases": [
+        "yakubu aiyegbeni",
+        "aiyegbeni",
+        "yakubu ayegbeni",
+        "the yak",
+        "ياكوبو أيجبيني",
+        "ياكوبو"
+      ],
+      "clubs": [
+        {
+          "en": "Julius Berger",
+          "ar": "جوليوس بيرجر",
+          "years": "1998–1999"
+        },
+        {
+          "en": "Maccabi Haifa",
+          "ar": "مكابي حيفا",
+          "years": "1999–2003"
+        },
+        {
+          "en": "Hapoel Kfar Saba",
+          "ar": "هبوعيل كفار سابا",
+          "years": "1999–2000"
+        },
+        {
+          "en": "Portsmouth",
+          "ar": "بورتسموث",
+          "years": "2003–2005"
+        },
+        {
+          "en": "Middlesbrough",
+          "ar": "ميدلسبره",
+          "years": "2005–2007"
+        },
+        {
+          "en": "Everton",
+          "ar": "إيفرتون",
+          "years": "2007–2011"
+        },
+        {
+          "en": "Leicester City",
+          "ar": "ليستر سيتي",
+          "years": "2011"
+        },
+        {
+          "en": "Blackburn Rovers",
+          "ar": "بلاكبيرن روفرز",
+          "years": "2011–2012"
+        },
+        {
+          "en": "Guangzhou R&F",
+          "ar": "جوانجزو آر آند إف",
+          "years": "2012–2013"
+        },
+        {
+          "en": "Al-Rayyan",
+          "ar": "الريان",
+          "years": "2014–2015"
+        },
+        {
+          "en": "Reading",
+          "ar": "ريدينج",
+          "years": "2015"
+        },
+        {
+          "en": "Kayserispor",
+          "ar": "قيصري سبور",
+          "years": "2015–2016"
+        },
+        {
+          "en": "Coventry City",
+          "ar": "كوفنتري سيتي",
+          "years": "2017"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "David Beckham",
+        "ar": "ديفيد بيكهام"
+      },
+      "aliases": [
+        "beckham",
+        "becks",
+        "بيكهام"
+      ],
+      "clubs": [
+        {
+          "en": "Manchester United",
+          "ar": "مانشستر يونايتد",
+          "years": "1992–2003"
+        },
+        {
+          "en": "Preston North End",
+          "ar": "بريستون نورث إند",
+          "years": "1995"
+        },
+        {
+          "en": "Real Madrid",
+          "ar": "ريال مدريد",
+          "years": "2003–2007"
+        },
+        {
+          "en": "LA Galaxy",
+          "ar": "لوس أنجلوس جالاكسي",
+          "years": "2007–2012"
+        },
+        {
+          "en": "AC Milan",
+          "ar": "ميلان",
+          "years": "2009"
+        },
+        {
+          "en": "AC Milan",
+          "ar": "ميلان",
+          "years": "2010"
+        },
+        {
+          "en": "Paris Saint-Germain",
+          "ar": "باريس سان جيرمان",
+          "years": "2013"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Michael Ballack",
+        "ar": "ميكايل بالاك"
+      },
+      "aliases": [
+        "ballack",
+        "بالاك",
+        "مايكل بالاك"
+      ],
+      "clubs": [
+        {
+          "en": "Chemnitzer FC",
+          "ar": "كيمنتسر",
+          "years": "1995–1997"
+        },
+        {
+          "en": "Kaiserslautern",
+          "ar": "كايزرسلاوترن",
+          "years": "1997–1999"
+        },
+        {
+          "en": "Bayer Leverkusen",
+          "ar": "باير ليفركوزن",
+          "years": "1999–2002"
+        },
+        {
+          "en": "Bayern Munich",
+          "ar": "بايرن ميونخ",
+          "years": "2002–2006"
+        },
+        {
+          "en": "Chelsea",
+          "ar": "تشيلسي",
+          "years": "2006–2010"
+        },
+        {
+          "en": "Bayer Leverkusen",
+          "ar": "باير ليفركوزن",
+          "years": "2010–2012"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Fernando Llorente",
+        "ar": "فرناندو يورنتي"
+      },
+      "aliases": [
+        "llorente",
+        "يورنتي",
+        "يورينتي",
+        "فرناندو يورينتي"
+      ],
+      "clubs": [
+        {
+          "en": "Athletic Bilbao",
+          "ar": "أتلتيك بلباو",
+          "years": "2005–2013"
+        },
+        {
+          "en": "Juventus",
+          "ar": "يوفنتوس",
+          "years": "2013–2015"
+        },
+        {
+          "en": "Sevilla",
+          "ar": "إشبيلية",
+          "years": "2015–2016"
+        },
+        {
+          "en": "Swansea City",
+          "ar": "سوانزي سيتي",
+          "years": "2016–2017"
+        },
+        {
+          "en": "Tottenham",
+          "ar": "توتنهام",
+          "years": "2017–2019"
+        },
+        {
+          "en": "Napoli",
+          "ar": "نابولي",
+          "years": "2019–2021"
+        },
+        {
+          "en": "Udinese",
+          "ar": "أودينيزي",
+          "years": "2021"
+        },
+        {
+          "en": "Eibar",
+          "ar": "إيبار",
+          "years": "2021–2022"
+        }
+      ]
     }
   ],
   "rondo": [
@@ -8529,6 +8864,174 @@
           ]
         }
       ]
+    },
+    {
+      "prompt": {
+        "en": "Clubs that have won the FIFA Club World Cup",
+        "ar": "الأندية اللي كسبت كاس العالم للأندية"
+      },
+      "answers": [
+        {
+          "en": "Corinthians",
+          "ar": "كورينثيانز",
+          "aliases": [
+            "كورنثيانز"
+          ]
+        },
+        {
+          "en": "São Paulo",
+          "ar": "ساو باولو",
+          "aliases": [
+            "sao paulo"
+          ]
+        },
+        {
+          "en": "Internacional",
+          "ar": "إنترناسيونال",
+          "aliases": [
+            "inter porto alegre",
+            "انترناسيونال"
+          ]
+        },
+        {
+          "en": "AC Milan",
+          "ar": "ميلان",
+          "aliases": [
+            "milan",
+            "اي سي ميلان"
+          ]
+        },
+        {
+          "en": "Manchester United",
+          "ar": "مانشستر يونايتد",
+          "aliases": [
+            "man utd",
+            "man united",
+            "united",
+            "اليونايتد"
+          ]
+        },
+        {
+          "en": "Barcelona",
+          "ar": "برشلونة",
+          "aliases": [
+            "barca",
+            "برسا"
+          ]
+        },
+        {
+          "en": "Inter",
+          "ar": "إنتر",
+          "aliases": [
+            "inter milan",
+            "internazionale",
+            "انتر ميلان"
+          ]
+        },
+        {
+          "en": "Bayern Munich",
+          "ar": "بايرن ميونخ",
+          "aliases": [
+            "bayern",
+            "بايرن"
+          ]
+        },
+        {
+          "en": "Real Madrid",
+          "ar": "ريال مدريد",
+          "aliases": [
+            "madrid",
+            "الريال"
+          ]
+        },
+        {
+          "en": "Liverpool",
+          "ar": "ليفربول",
+          "aliases": [
+            "ليفربول"
+          ]
+        },
+        {
+          "en": "Chelsea",
+          "ar": "تشيلسي",
+          "aliases": [
+            "تشلسي"
+          ]
+        },
+        {
+          "en": "Manchester City",
+          "ar": "مانشستر سيتي",
+          "aliases": [
+            "man city",
+            "city",
+            "السيتي"
+          ]
+        }
+      ]
+    },
+    {
+      "prompt": {
+        "en": "Years Egypt won the Africa Cup of Nations",
+        "ar": "السنين اللي مصر كسبت فيها كاس الأمم الأفريقية"
+      },
+      "answers": [
+        {
+          "en": "1957",
+          "ar": "١٩٥٧",
+          "aliases": [
+            "57",
+            "٥٧"
+          ]
+        },
+        {
+          "en": "1959",
+          "ar": "١٩٥٩",
+          "aliases": [
+            "59",
+            "٥٩"
+          ]
+        },
+        {
+          "en": "1986",
+          "ar": "١٩٨٦",
+          "aliases": [
+            "86",
+            "٨٦"
+          ]
+        },
+        {
+          "en": "1998",
+          "ar": "١٩٩٨",
+          "aliases": [
+            "98",
+            "٩٨"
+          ]
+        },
+        {
+          "en": "2006",
+          "ar": "٢٠٠٦",
+          "aliases": [
+            "06",
+            "٠٦"
+          ]
+        },
+        {
+          "en": "2008",
+          "ar": "٢٠٠٨",
+          "aliases": [
+            "08",
+            "٠٨"
+          ]
+        },
+        {
+          "en": "2010",
+          "ar": "٢٠١٠",
+          "aliases": [
+            "10",
+            "١٠"
+          ]
+        }
+      ]
     }
   ],
   "words": [
@@ -9067,6 +9570,30 @@
     {
       "en": "Raja Casablanca",
       "ar": "الرجاء البيضاوي"
+    },
+    {
+      "en": "Fernando Torres",
+      "ar": "فرناندو توريس"
+    },
+    {
+      "en": "Roberto Carlos",
+      "ar": "روبرتو كارلوس"
+    },
+    {
+      "en": "Al Ain",
+      "ar": "العين"
+    },
+    {
+      "en": "Benfica",
+      "ar": "بنفيكا"
+    },
+    {
+      "en": "Ramadan Sobhi",
+      "ar": "رمضان صبحي"
+    },
+    {
+      "en": "Stade de France",
+      "ar": "ستاد دو فرانس"
     }
   ],
   "quickfire": [
@@ -18949,6 +19476,606 @@
         {
           "en": "RS Berkane",
           "ar": "نهضة بركان"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who scored Bayer Leverkusen's goal in the 2002 Champions League final?",
+        "ar": "مين جاب جون باير ليفركوزن في نهائي دوري الأبطال ٢٠٠٢؟"
+      },
+      "options": [
+        {
+          "en": "Lúcio",
+          "ar": "لوسيو"
+        },
+        {
+          "en": "Michael Ballack",
+          "ar": "ميكايل بالاك"
+        },
+        {
+          "en": "Oliver Neuville",
+          "ar": "أوليفر نويفيل"
+        },
+        {
+          "en": "Dimitar Berbatov",
+          "ar": "ديميتار برباتوف"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who scored Portsmouth's winner in the 2008 FA Cup final?",
+        "ar": "مين جاب جون فوز بورتسموث في نهائي كاس الاتحاد الإنجليزي ٢٠٠٨؟"
+      },
+      "options": [
+        {
+          "en": "Kanu",
+          "ar": "كانو"
+        },
+        {
+          "en": "Jermain Defoe",
+          "ar": "جيرمين ديفو"
+        },
+        {
+          "en": "Niko Kranjčar",
+          "ar": "نيكو كرانيتشار"
+        },
+        {
+          "en": "Sulley Muntari",
+          "ar": "سولي مونتاري"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Tottenham signed Mido on loan in January 2005 from which club?",
+        "ar": "توتنهام استعار ميدو في يناير ٢٠٠٥ من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "Roma",
+          "ar": "روما"
+        },
+        {
+          "en": "Marseille",
+          "ar": "مارسيليا"
+        },
+        {
+          "en": "Celta Vigo",
+          "ar": "سيلتا فيجو"
+        },
+        {
+          "en": "Ajax",
+          "ar": "أياكس"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Marseille signed Didier Drogba in 2003 from which club?",
+        "ar": "مارسيليا ضم ديدييه دروجبا سنة ٢٠٠٣ من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "Guingamp",
+          "ar": "جانجان"
+        },
+        {
+          "en": "Le Mans",
+          "ar": "لومان"
+        },
+        {
+          "en": "Lens",
+          "ar": "لانس"
+        },
+        {
+          "en": "Nantes",
+          "ar": "نانت"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Bayer Leverkusen knocked which club out of the 2001–02 Champions League semi-finals on away goals?",
+        "ar": "باير ليفركوزن خرّج مين من نص نهائي دوري الأبطال ٢٠٠١–٠٢ بقاعدة الأهداف خارج الأرض؟"
+      },
+      "options": [
+        {
+          "en": "Manchester United",
+          "ar": "مانشستر يونايتد"
+        },
+        {
+          "en": "Liverpool",
+          "ar": "ليفربول"
+        },
+        {
+          "en": "Real Madrid",
+          "ar": "ريال مدريد"
+        },
+        {
+          "en": "Barcelona",
+          "ar": "برشلونة"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Atlético Madrid beat which club 3–0 in the 2012 Europa League final?",
+        "ar": "أتلتيكو مدريد كسب مين ٣–٠ في نهائي الدوري الأوروبي ٢٠١٢؟"
+      },
+      "options": [
+        {
+          "en": "Athletic Bilbao",
+          "ar": "أتلتيك بلباو"
+        },
+        {
+          "en": "Sporting CP",
+          "ar": "سبورتنج لشبونة"
+        },
+        {
+          "en": "Valencia",
+          "ar": "فالنسيا"
+        },
+        {
+          "en": "Fulham",
+          "ar": "فولهام"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Ahmed Hassan joined Anderlecht in 2006 from which Turkish club?",
+        "ar": "أحمد حسن انضم لأندرلخت سنة ٢٠٠٦ من أنهي نادي تركي؟"
+      },
+      "options": [
+        {
+          "en": "Beşiktaş",
+          "ar": "بشكتاش"
+        },
+        {
+          "en": "Kocaelispor",
+          "ar": "كوجالي سبور"
+        },
+        {
+          "en": "Denizlispor",
+          "ar": "دنيزلي سبور"
+        },
+        {
+          "en": "Gençlerbirliği",
+          "ar": "جنشلر بيرليجي"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Pyramids FC was known by which name before 2018?",
+        "ar": "نادي بيراميدز كان اسمه إيه قبل ٢٠١٨؟"
+      },
+      "options": [
+        {
+          "en": "Al Assiouty Sport",
+          "ar": "الأسيوطي سبورت"
+        },
+        {
+          "en": "Petrojet",
+          "ar": "بتروجت"
+        },
+        {
+          "en": "Wadi Degla",
+          "ar": "وادي دجلة"
+        },
+        {
+          "en": "Misr Lel Makkasa",
+          "ar": "مصر للمقاصة"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "RS Berkane beat which club on penalties in the 2022 CAF Confederation Cup final?",
+        "ar": "نهضة بركان كسب مين بضربات الترجيح في نهائي كاس الكونفدرالية ٢٠٢٢؟"
+      },
+      "options": [
+        {
+          "en": "Orlando Pirates",
+          "ar": "أورلاندو بايرتس"
+        },
+        {
+          "en": "Al Ahly Tripoli",
+          "ar": "أهلي طرابلس"
+        },
+        {
+          "en": "TP Mazembe",
+          "ar": "مازيمبي"
+        },
+        {
+          "en": "Simba",
+          "ar": "سيمبا"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Which team knocked Morocco out of the 1986 World Cup in the round of 16?",
+        "ar": "مين خرّج المغرب من دور الـ١٦ في كاس العالم ١٩٨٦؟"
+      },
+      "options": [
+        {
+          "en": "West Germany",
+          "ar": "ألمانيا الغربية"
+        },
+        {
+          "en": "England",
+          "ar": "إنجلترا"
+        },
+        {
+          "en": "Portugal",
+          "ar": "البرتغال"
+        },
+        {
+          "en": "Poland",
+          "ar": "بولندا"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Sunderland signed Asamoah Gyan in 2010 from which club?",
+        "ar": "سندرلاند ضم أسامواه جيان سنة ٢٠١٠ من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "Rennes",
+          "ar": "رين"
+        },
+        {
+          "en": "Udinese",
+          "ar": "أودينيزي"
+        },
+        {
+          "en": "Modena",
+          "ar": "مودينا"
+        },
+        {
+          "en": "Al Ain",
+          "ar": "العين"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Chelsea signed Michael Essien in 2005 from which club?",
+        "ar": "تشيلسي ضم مايكل إيسيان سنة ٢٠٠٥ من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "Lyon",
+          "ar": "ليون"
+        },
+        {
+          "en": "Bastia",
+          "ar": "باستيا"
+        },
+        {
+          "en": "Marseille",
+          "ar": "مارسيليا"
+        },
+        {
+          "en": "Monaco",
+          "ar": "موناكو"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Southampton signed Sadio Mané in 2014 from which club?",
+        "ar": "ساوثهامبتون ضم ساديو ماني سنة ٢٠١٤ من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "RB Salzburg",
+          "ar": "ريد بول سالزبورج"
+        },
+        {
+          "en": "Metz",
+          "ar": "ميتز"
+        },
+        {
+          "en": "Genk",
+          "ar": "جينك"
+        },
+        {
+          "en": "Lille",
+          "ar": "ليل"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Bolton signed Jay-Jay Okocha in 2002 from which club?",
+        "ar": "بولتون ضم جاي جاي أوكوتشا سنة ٢٠٠٢ من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "Paris Saint-Germain",
+          "ar": "باريس سان جيرمان"
+        },
+        {
+          "en": "Fenerbahçe",
+          "ar": "فنربخشة"
+        },
+        {
+          "en": "Eintracht Frankfurt",
+          "ar": "آينتراخت فرانكفورت"
+        },
+        {
+          "en": "Lyon",
+          "ar": "ليون"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Santos beat which club in the 2011 Copa Libertadores final?",
+        "ar": "سانتوس كسب مين في نهائي كوبا ليبرتادوريس ٢٠١١؟"
+      },
+      "options": [
+        {
+          "en": "Peñarol",
+          "ar": "بينارول"
+        },
+        {
+          "en": "Nacional",
+          "ar": "ناسيونال"
+        },
+        {
+          "en": "Vélez Sarsfield",
+          "ar": "فيليز سارسفيلد"
+        },
+        {
+          "en": "Corinthians",
+          "ar": "كورينثيانز"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who scored Liverpool's stoppage-time equaliser in the 2006 FA Cup final against West Ham?",
+        "ar": "مين جاب جون تعادل ليفربول في الوقت بدل الضايع في نهائي كاس الاتحاد الإنجليزي ٢٠٠٦ قدام وست هام؟"
+      },
+      "options": [
+        {
+          "en": "Steven Gerrard",
+          "ar": "ستيفن جيرارد"
+        },
+        {
+          "en": "Djibril Cissé",
+          "ar": "جبريل سيسيه"
+        },
+        {
+          "en": "Peter Crouch",
+          "ar": "بيتر كراوتش"
+        },
+        {
+          "en": "John Arne Riise",
+          "ar": "يون آرني ريسه"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Wigan beat which club in the 2013 FA Cup final?",
+        "ar": "ويجان كسب مين في نهائي كاس الاتحاد الإنجليزي ٢٠١٣؟"
+      },
+      "options": [
+        {
+          "en": "Manchester City",
+          "ar": "مانشستر سيتي"
+        },
+        {
+          "en": "Millwall",
+          "ar": "ميلوول"
+        },
+        {
+          "en": "Arsenal",
+          "ar": "أرسنال"
+        },
+        {
+          "en": "Chelsea",
+          "ar": "تشيلسي"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Mohamed Elneny moved to Basel in 2013 from which Egyptian club?",
+        "ar": "محمد النني راح بازل سنة ٢٠١٣ من أنهي نادي مصري؟"
+      },
+      "options": [
+        {
+          "en": "Al Mokawloon",
+          "ar": "المقاولون العرب"
+        },
+        {
+          "en": "Al Ahly",
+          "ar": "الأهلي"
+        },
+        {
+          "en": "ENPPI",
+          "ar": "إنبي"
+        },
+        {
+          "en": "Ismaily",
+          "ar": "الإسماعيلي"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Sevilla signed Yassine Bounou, initially on loan in 2019, from which club?",
+        "ar": "إشبيلية ضم ياسين بونو، في الأول على سبيل الإعارة سنة ٢٠١٩، من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "Girona",
+          "ar": "جيرونا"
+        },
+        {
+          "en": "Real Zaragoza",
+          "ar": "ريال سرقسطة"
+        },
+        {
+          "en": "Atlético Madrid",
+          "ar": "أتلتيكو مدريد"
+        },
+        {
+          "en": "Wydad Casablanca",
+          "ar": "الوداد البيضاوي"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Ajax signed Hakim Ziyech in 2016 from which club?",
+        "ar": "أياكس ضم حكيم زياش سنة ٢٠١٦ من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "Twente",
+          "ar": "تفينتي"
+        },
+        {
+          "en": "Heerenveen",
+          "ar": "هيرينفين"
+        },
+        {
+          "en": "AZ",
+          "ar": "ألكمار"
+        },
+        {
+          "en": "PSV",
+          "ar": "آيندهوفن"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Fiorentina signed Sofyan Amrabat from which club?",
+        "ar": "فيورنتينا ضم سفيان أمرابط من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "Hellas Verona",
+          "ar": "هيلاس فيرونا"
+        },
+        {
+          "en": "Club Brugge",
+          "ar": "كلوب بروج"
+        },
+        {
+          "en": "Feyenoord",
+          "ar": "فينورد"
+        },
+        {
+          "en": "Utrecht",
+          "ar": "أوتريخت"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Sevilla signed Youssef En-Nesyri in January 2020 from which club?",
+        "ar": "إشبيلية ضم يوسف النصيري في يناير ٢٠٢٠ من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "Leganés",
+          "ar": "ليجانيس"
+        },
+        {
+          "en": "Málaga",
+          "ar": "مالاجا"
+        },
+        {
+          "en": "Girona",
+          "ar": "جيرونا"
+        },
+        {
+          "en": "Fenerbahçe",
+          "ar": "فنربخشة"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Sunderland signed Wahbi Khazri in January 2016 from which club?",
+        "ar": "سندرلاند ضم وهبي الخزري في يناير ٢٠١٦ من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "Bordeaux",
+          "ar": "بوردو"
+        },
+        {
+          "en": "Bastia",
+          "ar": "باستيا"
+        },
+        {
+          "en": "Rennes",
+          "ar": "رين"
+        },
+        {
+          "en": "Saint-Étienne",
+          "ar": "سانت إتيان"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Mido left Zamalek as a teenager to join which Belgian club?",
+        "ar": "ميدو ساب الزمالك وهو مراهق وراح أنهي نادي بلجيكي؟"
+      },
+      "options": [
+        {
+          "en": "Gent",
+          "ar": "جينت"
+        },
+        {
+          "en": "Anderlecht",
+          "ar": "أندرلخت"
+        },
+        {
+          "en": "Club Brugge",
+          "ar": "كلوب بروج"
+        },
+        {
+          "en": "Standard Liège",
+          "ar": "ستاندار لييج"
         }
       ],
       "level": "hard"
