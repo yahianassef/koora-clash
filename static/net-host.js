@@ -18,24 +18,31 @@ function hostAct(a, p) {
 
 function onPhoneData(conn, msg) {
   const room = ROOM_OBJ;
+  if (!msg || typeof msg !== "object" || typeof msg.t !== "string") return;
+  // Simple flood guard: a phone sending more than 30 messages a second is dropped.
+  const t = Date.now();
+  if (!conn._win || t - conn._win > 1000) { conn._win = t; conn._n = 0; }
+  if (++conn._n > 30) { conn.close(); return; }
   if (msg.t === "join") {
-    let pid = null;
+    let pid = null, key = null;
     if (msg.cid) {
-      if (!room.players[msg.cid]) { conn.send({ t: "error", error: "room_gone" }); return; }
-      pid = msg.cid;
+      // Taking a seat back needs the seat's secret key, not just its (public) id.
+      if (!room.rejoin(msg.cid, msg.key)) { conn.send({ t: "error", error: "room_gone" }); return; }
+      pid = msg.cid; key = msg.key;
     } else {
       const r = room.join(msg.name);
       if (r.error) { conn.send({ t: "error", error: r.error }); return; }
-      pid = r.cid;
+      pid = r.cid; key = r.key;
     }
     const old = CONNS.get(pid);
     if (old && old !== conn) { old.pid = null; old.close(); }
     conn.pid = pid;
     CONNS.set(pid, conn);
     room.players[pid].connected = true;
-    conn.send({ t: "joined", cid: pid, room: room.code, name: room.players[pid].name });
+    conn.send({ t: "joined", cid: pid, key, room: room.code, name: room.players[pid].name });
     hostUpdate();
-  } else if (msg.t === "act" && conn.pid) {
+  } else if (msg.t === "act" && conn.pid && typeof msg.a === "string") {
+    if (msg.p != null && typeof msg.p !== "object") return;
     if (room.playerAction(conn.pid, msg.a, msg.p)) hostUpdate();
   }
 }

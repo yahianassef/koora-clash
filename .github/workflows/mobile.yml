@@ -1,0 +1,247 @@
+# Builds the Koora Clash iOS and Android apps from the website code.
+#
+# Without secrets it still builds and checks everything: an unsigned Android App Bundle, an installable
+# debug APK for testers, and an iOS simulator build. Add the secrets listed in store/README.md and it
+# also produces a signed Play Store .aab and uploads a signed iOS build to TestFlight.
+#
+# Run it from the Actions tab (Mobile apps → Run workflow), or push a tag like v1.0.0 to also publish
+# the builds as a GitHub Release.
+name: Mobile apps
+
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "Publish the builds as a GitHub Release"
+        type: boolean
+        default: false
+      testflight:
+        description: "Upload the iOS build to TestFlight (needs the App Store Connect secrets)"
+        type: boolean
+        default: false
+  push:
+    tags: ["v*"]
+    branches: [main, app-store]
+    paths:
+      - "app/**"
+      - "static/**"
+      - "*.html"
+      - "package.json"
+      - "capacitor.config.json"
+      - "tools/build_app.py"
+      - "tools/patch_native.py"
+      - ".github/workflows/mobile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mobile-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NODE_VERSION: "22"
+
+jobs:
+  web:
+    name: Bundle web code
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+      build: ${{ steps.v.outputs.build }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+      - name: Version
+        id: v
+        run: |
+          echo "version=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
+          echo "build=$((GITHUB_RUN_NUMBER + 100))" >> "$GITHUB_OUTPUT"
+      - name: Validate content
+        run: python tools/validate_questions.py
+        env:
+          PYTHONIOENCODING: utf-8
+      - run: npm install --no-audit --no-fund
+      - name: Build www/
+        run: python tools/build_app.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: www
+          path: www
+          retention-days: 7
+
+  android:
+    name: Android
+    needs: web
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ needs.web.outputs.version }}
+      BUILD: ${{ needs.web.outputs.build }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm install --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          name: www
+          path: www
+      - name: Create Android project
+        run: |
+          npx cap add android
+          npx capacitor-assets generate --android --assetPath app/assets \
+            --iconBackgroundColor '#070b14' --iconBackgroundColorDark '#070b14' \
+            --splashBackgroundColor '#070b14' --splashBackgroundColorDark '#070b14'
+          python tools/patch_native.py android --version "$VERSION" --build "$BUILD"
+          npx cap sync android
+      - name: Signing key
+        id: key
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+            echo "path=$RUNNER_TEMP/upload.jks" >> "$GITHUB_OUTPUT"
+            echo "Signing with the upload key."
+          else
+            echo "No ANDROID_KEYSTORE_BASE64 secret: building unsigned (not uploadable to Google Play)."
+          fi
+      - name: Build
+        working-directory: android
+        env:
+          KC_KEYSTORE: ${{ steps.key.outputs.path }}
+          KC_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KC_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KC_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon bundleRelease assembleRelease assembleDebug
+      - name: Collect
+        run: |
+          mkdir -p out
+          cp android/app/build/outputs/bundle/release/app-release.aab "out/KooraClash-$VERSION-$BUILD.aab"
+          cp android/app/build/outputs/apk/debug/app-debug.apk "out/KooraClash-$VERSION-$BUILD-test.apk"
+          if [ -f android/app/build/outputs/apk/release/app-release.apk ]; then
+            cp android/app/build/outputs/apk/release/app-release.apk "out/KooraClash-$VERSION-$BUILD.apk"
+          fi
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: out
+          retention-days: 30
+
+  ios:
+    name: iOS
+    needs: web
+    runs-on: macos-15
+    env:
+      VERSION: ${{ needs.web.outputs.version }}
+      BUILD: ${{ needs.web.outputs.build }}
+      ASC_KEY_ID: ${{ secrets.APPSTORE_API_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.APPSTORE_ISSUER_ID }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+      - run: npm install --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          name: www
+          path: www
+      - name: Create iOS project
+        run: |
+          npx cap add ios
+          npx capacitor-assets generate --ios --assetPath app/assets \
+            --iconBackgroundColor '#070b14' --iconBackgroundColorDark '#070b14' \
+            --splashBackgroundColor '#070b14' --splashBackgroundColorDark '#070b14'
+          python3 tools/patch_native.py ios --version "$VERSION" --build "$BUILD"
+          npx cap sync ios
+      - name: Find Xcode project
+        id: proj
+        run: |
+          if [ -d ios/App/App.xcworkspace ]; then
+            echo "args=-workspace ios/App/App.xcworkspace" >> "$GITHUB_OUTPUT"
+          else
+            echo "args=-project ios/App/App.xcodeproj" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Simulator build (checks the app compiles)
+        run: |
+          xcodebuild ${{ steps.proj.outputs.args }} -scheme App -configuration Release \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build | tail -n 30
+          test "${PIPESTATUS[0]}" -eq 0
+      - name: App Store build (signed)
+        if: env.ASC_KEY_ID != '' && env.ASC_ISSUER_ID != '' && env.APPLE_TEAM_ID != ''
+        env:
+          ASC_KEY: ${{ secrets.APPSTORE_API_PRIVATE_KEY }}
+        run: |
+          mkdir -p ~/private_keys out
+          printf '%s' "$ASC_KEY" > ~/private_keys/AuthKey_$ASC_KEY_ID.p8
+          AUTH="-allowProvisioningUpdates -authenticationKeyPath $HOME/private_keys/AuthKey_$ASC_KEY_ID.p8 -authenticationKeyID $ASC_KEY_ID -authenticationKeyIssuerID $ASC_ISSUER_ID"
+          xcodebuild ${{ steps.proj.outputs.args }} -scheme App -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/App.xcarchive" archive \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" CODE_SIGN_STYLE=Automatic $AUTH | tail -n 30
+          test "${PIPESTATUS[0]}" -eq 0
+          cat > "$RUNNER_TEMP/ExportOptions.plist" <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>teamID</key><string>$APPLE_TEAM_ID</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>destination</key><string>export</string>
+          </dict></plist>
+          EOF
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/App.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" -exportPath "$RUNNER_TEMP/export" $AUTH
+          cp "$RUNNER_TEMP"/export/*.ipa "out/KooraClash-$VERSION-$BUILD.ipa"
+      - name: Upload to TestFlight
+        if: env.ASC_KEY_ID != '' && (startsWith(github.ref, 'refs/tags/v') || inputs.testflight)
+        run: |
+          xcrun altool --upload-app -t ios -f out/*.ipa --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID"
+      - uses: actions/upload-artifact@v4
+        if: hashFiles('out/*.ipa') != ''
+        with:
+          name: ios
+          path: out
+          retention-days: 30
+
+  release:
+    name: GitHub Release
+    needs: [web, android, ios]
+    if: startsWith(github.ref, 'refs/tags/v') || inputs.release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          pattern: "{android,ios}"
+          merge-multiple: true
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.web.outputs.version }}
+          BUILD: ${{ needs.web.outputs.build }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          case "$GITHUB_REF" in refs/tags/*) ;; *) TAG="app-v$VERSION-$BUILD" ;; esac
+          ls -la dist
+          gh release create "$TAG" dist/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Koora Clash $VERSION (build $BUILD)" \
+            --notes "Store builds of Koora Clash $VERSION. .aab → Google Play Console, .ipa → App Store Connect (also uploaded to TestFlight when the secrets are set), -test.apk → install directly on Android phones for testing."

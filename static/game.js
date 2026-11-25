@@ -27,6 +27,29 @@ function token(n) {
   return Array.from(b, (x) => abc[x % abc.length]).join("");
 }
 
+// ---------- player names: trimmed, no control/invisible characters, basic profanity filter ----------
+function cleanName(name) {
+  return String(name || "").replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, "")
+    .replace(/\s+/g, " ").trim().slice(0, 16);
+}
+// Whole words only, so real names like Dickson, Fagner or Nikola are never blocked.
+const BAD_WORDS = new Set([
+  "fuck", "fucker", "fucking", "shit", "bitch", "cunt", "dick", "pussy", "whore", "slut", "nigger", "nigga", "fag", "faggot",
+  "rape", "rapist", "porn", "asshole", "bastard", "penis", "vagina", "motherfucker", "sex", "nazi", "hitler",
+  "كس", "طيز", "زب", "زبر", "شرموط", "شرموطه", "متناك", "منيوك", "خول", "عرص", "معرص", "قحبه", "لبوه", "نيك", "وسخه", "كلب", "حمار", "يلعن",
+]);
+function normName(s) {
+  return String(s).toLowerCase().replace(/[@4]/g, "a").replace(/[1!|]/g, "i").replace(/0/g, "o").replace(/3/g, "e").replace(/[$5]/g, "s")
+    .replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/[\u064b-\u0652\u0640]/g, "");
+}
+function isBadName(name) {
+  const n = normName(name);
+  const words = n.split(/[^a-z\u0600-\u06ff]+/).filter(Boolean).map((w) => w.replace(/^ال/, ""));
+  if (words.some((w) => BAD_WORDS.has(w))) return true;
+  const squashed = n.replace(/[^a-z\u0600-\u06ff]+/g, "");
+  return ["fuck", "nigger", "شرموط", "متناك", "منيوك", "معرص"].some((w) => squashed.includes(w));
+}
+
 // ---------- play history: new games favour questions this device hasn't played ----------
 
 let HISTORY = {};
@@ -598,20 +621,33 @@ class Room {
   }
 
   // Returns {cid} or {error}
+  // Returns {cid, key} or {error}. The cid is public (it is in every view); the key is secret and
+  // is what a phone must present to take its seat back after a drop.
   join(name) {
-    name = String(name || "").trim().slice(0, 16);
+    name = cleanName(name);
     if (!name) return { error: "no_name" };
+    if (isBadName(name)) return { error: "bad_name" };
     const same = Object.keys(this.players).find((pid) => this.players[pid].name.toLowerCase() === name.toLowerCase());
     if (same) {
-      // Same name on a dropped connection = the same person rejoining (phone slept, tab closed).
-      if (!this.players[same].connected) return { cid: same };
+      // In the lobby (no points at stake), the same name on a dropped connection is the same person
+      // rejoining after losing their saved seat. Once the game runs, only the secret key gets the seat back.
+      const pl = this.players[same];
+      if (!pl.connected && this.phase === "lobby") return { cid: same, key: pl.key };
       return { error: "name_taken" };
     }
+    if (Object.keys(this.players).length >= Room.MAX_PLAYERS) return { error: "room_full" };
     const pid = "p_" + token(12);
+    const key = token(20);
     const a = Object.values(this.players).filter((p) => p.team === "A").length;
     const b = Object.values(this.players).filter((p) => p.team === "B").length;
-    this.players[pid] = { name, team: a <= b ? "A" : "B", connected: false, joined: now() };
-    return { cid: pid };
+    this.players[pid] = { name, key, team: a <= b ? "A" : "B", connected: false, joined: now() };
+    return { cid: pid, key };
+  }
+  // A returning phone must hold both its seat id and that seat's secret key.
+  rejoin(cid, key) {
+    const pl = this.players[cid];
+    if (!pl || typeof key !== "string" || !pl.key || key !== pl.key) return false;
+    return true;
   }
 
   startSegment() {
@@ -710,3 +746,4 @@ class Room {
     return room;
   }
 }
+Room.MAX_PLAYERS = 20;

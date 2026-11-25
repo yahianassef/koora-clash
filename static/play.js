@@ -24,7 +24,7 @@ function dial() {
   if (PEER.disconnected) PEER.reconnect();
   const conn = PEER.connect(peerId(SESSION.room), { reliable: true, serialization: "json" });
   CONN = conn;
-  conn.on("open", () => conn.send({ t: "join", name: SESSION.name, cid: SESSION.cid }));
+  conn.on("open", () => conn.send({ t: "join", name: SESSION.name, cid: SESSION.cid, key: SESSION.key }));
   conn.on("data", (msg) => onHostData(msg));
   conn.on("close", () => {
     if (CONN !== conn) return;
@@ -37,7 +37,7 @@ function onHostData(msg) {
   if (msg.t === "joined") {
     joining = false;
     showConn(false);
-    SESSION = { room: msg.room, cid: msg.cid, name: msg.name };
+    SESSION = { room: msg.room, cid: msg.cid, key: msg.key, name: msg.name };
     try { sessionStorage.setItem("kc_player", JSON.stringify(SESSION)); } catch (e) {}
     history.replaceState(null, "", `play.html?r=${msg.room}`);
     $("#joinform").hidden = true;
@@ -98,7 +98,7 @@ function gone(msg) {
   if (PEER) { PEER.destroy(); PEER = null; }
   showConn(false);
   $("#content")._h = null;
-  showJoin(msg === "no_room" || msg === "name_taken" ? room : "", msg);
+  showJoin(["no_room", "name_taken", "bad_name", "room_full"].includes(msg) ? room : "", msg);
 }
 
 $("#answerform").addEventListener("submit", (e) => {

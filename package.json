@@ -1,0 +1,29 @@
+{
+  "name": "koora-clash",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Koora Clash · تحدي الكورة: football trivia (web, iOS and Android)",
+  "scripts": {
+    "build": "python tools/build_app.py",
+    "sync": "python tools/build_app.py && npx cap sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/browser": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/haptics": "^7.0.0",
+    "@capacitor/ios": "^7.0.0",
+    "@capacitor/local-notifications": "^7.0.0",
+    "@capacitor/splash-screen": "^7.0.0",
+    "@capacitor/status-bar": "^7.0.0",
+    "@fontsource/bebas-neue": "^5.0.0",
+    "@fontsource/lalezar": "^5.0.0",
+    "@fontsource/rubik": "^5.0.0",
+    "peerjs": "1.5.4"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0"
+  }
+}

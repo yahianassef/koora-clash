@@ -17,7 +17,8 @@ async function boot() {
   wireSettings();
   startHosting(room, (s) => { S = s; render(); }, (code) => {
     ROOM = code;
-    JOIN_URL = new URL(`play.html?r=${code}`, location.href).href;
+    // In the mobile app the page is not on the web, so phones join through the public site.
+    JOIN_URL = new URL(`play.html?r=${code}`, window.KC_WEB_BASE || location.href).href;
     $("#codechip").textContent = code;
     qrDone = false;
     $("#stage")._h = null;
