@@ -204,6 +204,11 @@
       "en": "Serbia",
       "ar": "صربيا",
       "continent": "europe"
+    },
+    "IRQ": {
+      "en": "Iraq",
+      "ar": "العراق",
+      "continent": "asia"
     }
   },
   "players": [
@@ -6831,6 +6836,314 @@
         {
           "en": "My winner completed a famous comeback against Argentina at the 2022 World Cup, and I'm the first from my country to be Asia's best player twice.",
           "ar": "جوني كمّل الريمونتادا التاريخية على الأرجنتين في كاس العالم ٢٠٢٢، وأنا أول واحد من بلدي ياخد جايزة أفضل لاعب في آسيا مرتين."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Ryan Giggs",
+        "ar": "رايان جيجز"
+      },
+      "aliases": [
+        "giggs",
+        "ryan giggs",
+        "جيجز",
+        "جيجس",
+        "رايان جيجس",
+        "ريان جيجز"
+      ],
+      "nation": "WAL",
+      "pos": "FW",
+      "born": 1973,
+      "clubs": [
+        "Manchester United"
+      ],
+      "tier": "easy",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and played my whole club career in one country.",
+          "ar": "اتولدت في السبعينات ولعبت مسيرتي كلها مع الأندية في بلد واحد."
+        },
+        {
+          "en": "I played alongside Eric Cantona, Gareth Bale, Cristiano Ronaldo, Craig Bellamy, Roy Keane, Mark Hughes and Dimitar Berbatov.",
+          "ar": "لعبت جنب إريك كانتونا وجاريث بيل وكريستيانو رونالدو وكريج بيلامي وروي كين ومارك هيوز وديميتار برباتوف."
+        },
+        {
+          "en": "I won a European treble in the 1990s.",
+          "ar": "كسبت الثلاثية الأوروبية في التسعينات."
+        },
+        {
+          "en": "I was named England's best young player by my fellow professionals in back-to-back seasons.",
+          "ar": "اللاعيبة المحترفين في إنجلترا اختاروني أحسن لاعب شاب موسمين ورا بعض."
+        },
+        {
+          "en": "I'm a Welsh international who won the European Cup.",
+          "ar": "أنا دولي مع ويلز وكسبت كاس أوروبا للأندية الأبطال."
+        },
+        {
+          "en": "I won a record 13 English league titles and scored a famous solo goal in a 1999 FA Cup semi-final replay.",
+          "ar": "كسبت الدوري الإنجليزي ١٣ مرة وده رقم قياسي، وجبت جون فردي تاريخي في إعادة نص نهائي كاس الاتحاد الإنجليزي ١٩٩٩."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "John Terry",
+        "ar": "جون تيري"
+      },
+      "aliases": [
+        "terry",
+        "john terry",
+        "تيري",
+        "جون تيرى"
+      ],
+      "nation": "ENG",
+      "pos": "DF",
+      "born": 1980,
+      "clubs": [
+        "Chelsea",
+        "Nottingham Forest",
+        "Aston Villa"
+      ],
+      "tier": "easy",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and spent almost my entire career at one club.",
+          "ar": "اتولدت في الثمانينات وقضيت تقريباً مسيرتي كلها في نادي واحد."
+        },
+        {
+          "en": "I played alongside Didier Drogba, Arjen Robben, Frank Lampard, Jack Grealish, Steven Gerrard, Wayne Rooney and Eden Hazard.",
+          "ar": "لعبت جنب ديدييه دروجبا وآريين روبن وفرانك لامبارد وجاك جريليش وستيفن جيرارد وواين روني وإدين هازارد."
+        },
+        {
+          "en": "I've won the league, the domestic cup and Europe's top club competition with the same London club.",
+          "ar": "كسبت الدوري والكاس وأكبر بطولة أندية في أوروبا مع نفس النادي اللندني."
+        },
+        {
+          "en": "I'm an England international who won the Premier League five times and the Champions League once.",
+          "ar": "أنا دولي مع إنجلترا وكسبت البريميرليج ٥ مرات ودوري الأبطال مرة."
+        },
+        {
+          "en": "I lifted the trophy at my club's first European Cup triumph despite being suspended for the final.",
+          "ar": "رفعت الكاس في أول تتويج لنادي بدوري الأبطال رغم إني كنت موقوف في النهائي."
+        },
+        {
+          "en": "I slipped taking a penalty in a Champions League final shootout in Moscow, and I hold the record for the most Premier League goals by a defender.",
+          "ar": "اتزحلقت وأنا بشوط ضربة ترجيح في نهائي دوري الأبطال في موسكو، وعندي رقم أكتر مدافع جاب أجوان في البريميرليج."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Rio Ferdinand",
+        "ar": "ريو فرديناند"
+      },
+      "aliases": [
+        "ferdinand",
+        "rio",
+        "rio ferdinand",
+        "فرديناند",
+        "ريو",
+        "ريو فيرديناند"
+      ],
+      "nation": "ENG",
+      "pos": "DF",
+      "born": 1978,
+      "clubs": [
+        "West Ham",
+        "Bournemouth",
+        "Leeds United",
+        "Manchester United",
+        "Queens Park Rangers"
+      ],
+      "tier": "easy",
+      "clues": [
+        {
+          "en": "I was born in the late 1970s and never played club football outside my home country.",
+          "ar": "اتولدت في آخر السبعينات وعمري ما لعبت لنادي برا بلدي."
+        },
+        {
+          "en": "I played alongside Frank Lampard, Harry Kewell, Cristiano Ronaldo, Nemanja Vidić, David Beckham, Steven Gerrard and Joey Barton.",
+          "ar": "لعبت جنب فرانك لامبارد وهاري كيويل وكريستيانو رونالدو ونيمانيا فيديتش وديفيد بيكهام وستيفن جيرارد وجوي بارتون."
+        },
+        {
+          "en": "I played in a Champions League semi-final for a Yorkshire club.",
+          "ar": "لعبت نص نهائي دوري الأبطال مع نادي من يوركشاير."
+        },
+        {
+          "en": "I won the Premier League, the League Cup and the Champions League, but never the FA Cup.",
+          "ar": "كسبت البريميرليج وكاس الرابطة ودوري الأبطال، بس عمري ما كسبت كاس الاتحاد الإنجليزي."
+        },
+        {
+          "en": "Two different English clubs each made me the most expensive signing in British football history.",
+          "ar": "ناديين إنجليز مختلفين خلّوني كل مرة أغلى صفقة في تاريخ الكورة البريطانية."
+        },
+        {
+          "en": "Twice in two years I became the world's most expensive defender, and my younger brother was also a Premier League centre-back.",
+          "ar": "مرتين في سنتين بقيت أغلى مدافع في العالم، وأخويا الصغير كان برضه قلب دفاع في البريميرليج."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Abedi Pele",
+        "ar": "عبيدي بيليه"
+      },
+      "aliases": [
+        "abedi",
+        "abedi ayew",
+        "عبيدي",
+        "عبيدي بيليه",
+        "عبيدي أيو"
+      ],
+      "nation": "GHA",
+      "pos": "MF",
+      "born": 1964,
+      "clubs": [
+        "Real Tamale United",
+        "Al Sadd",
+        "FC Zürich",
+        "Dragons de l'Ouémé",
+        "Chamois Niortais",
+        "Mulhouse",
+        "Marseille",
+        "Lille",
+        "Lyon",
+        "Torino",
+        "1860 Munich",
+        "Al Ain"
+      ],
+      "tier": "legend",
+      "clues": [
+        {
+          "en": "I was born in the 1960s and played club football on three continents.",
+          "ar": "اتولدت في الستينات ولعبت للأندية في ٣ قارات."
+        },
+        {
+          "en": "I played alongside Rudi Völler, Jean-Pierre Papin, Chris Waddle, Marcel Desailly, Ruggiero Rizzitelli, Tony Yeboah and Florian Maurice.",
+          "ar": "لعبت جنب رودي فولر وجان بيير بابان وكريس وادل ومارسيل ديسايي وروجيرو ريتزيتيلي وتوني يبواه وفلوريان موريس."
+        },
+        {
+          "en": "I've won both the Africa Cup of Nations and the Champions League.",
+          "ar": "كسبت كاس الأمم الأفريقية ودوري أبطال أوروبا الاتنين."
+        },
+        {
+          "en": "I was named African Footballer of the Year at least three times.",
+          "ar": "اتسميت أفضل لاعب في أفريقيا ٣ مرات على الأقل."
+        },
+        {
+          "en": "I played in two European Cup finals for the same French club, losing the first and winning the second.",
+          "ar": "لعبت نهائيين لكاس أوروبا مع نفس النادي الفرنساوي، خسرت الأول وكسبت التاني."
+        },
+        {
+          "en": "I was named best player of the 1992 Africa Cup of Nations but missed the final through suspension, and three of my sons have played for my country.",
+          "ar": "اتسميت أحسن لاعب في كاس الأمم الأفريقية ١٩٩٢ بس غبت عن النهائي بسبب الإيقاف، و٣ من ولادي لعبوا لمنتخب بلدي."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Hosny Abd Rabo",
+        "ar": "حسني عبد ربه"
+      },
+      "aliases": [
+        "abd rabo",
+        "abd rabou",
+        "hosny abd rabou",
+        "hosni abd rabo",
+        "عبد ربه",
+        "حسني عبد ربه",
+        "حسنى عبد ربه"
+      ],
+      "nation": "EGY",
+      "pos": "MF",
+      "born": 1984,
+      "clubs": [
+        "Ismaily",
+        "Strasbourg",
+        "Al-Ahli Dubai",
+        "Al Ittihad",
+        "Al Nassr"
+      ],
+      "tier": "legend",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and played club football in Africa, Europe and Asia.",
+          "ar": "اتولدت في الثمانينات ولعبت للأندية في أفريقيا وأوروبا وآسيا."
+        },
+        {
+          "en": "I played alongside Mohamed Salah, Mohamed Aboutrika, Essam El-Hadary, Ahmed Hassan, Amr Zaki, Kévin Gameiro and Arthur Boka.",
+          "ar": "لعبت جنب محمد صلاح ومحمد أبو تريكة وعصام الحضري وأحمد حسن وعمرو زكي وكيفن جاميرو وآرثر بوكا."
+        },
+        {
+          "en": "I was named best player of an Africa Cup of Nations in the 21st century.",
+          "ar": "اتسميت أحسن لاعب في نسخة من كاس الأمم الأفريقية في القرن الـ٢١."
+        },
+        {
+          "en": "I was named best player of an Africa Cup of Nations that my country won.",
+          "ar": "اتسميت أحسن لاعب في نسخة من كاس الأمم الأفريقية بلدي كسبتها."
+        },
+        {
+          "en": "I won back-to-back Africa Cup of Nations titles and was named best player at one of them.",
+          "ar": "كسبت كاس الأمم الأفريقية مرتين ورا بعض واتسميت أحسن لاعب في واحدة منهم."
+        },
+        {
+          "en": "I scored twice against Cameroon in the opening game of the 2008 Africa Cup of Nations, and I spent two seasons with a club from Alsace.",
+          "ar": "جبت جونين في الكاميرون في أول ماتش في كاس الأمم الأفريقية ٢٠٠٨، وقضيت موسمين مع نادي من الألزاس."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Younis Mahmoud",
+        "ar": "يونس محمود"
+      },
+      "aliases": [
+        "younis",
+        "younes mahmoud",
+        "yunis mahmoud",
+        "يونس",
+        "يونس محمود",
+        "السفاح"
+      ],
+      "nation": "IRQ",
+      "pos": "FW",
+      "born": 1983,
+      "clubs": [
+        "Kirkuk",
+        "Al-Talaba",
+        "Al-Khor",
+        "Al-Gharafa",
+        "Al-Arabi",
+        "Al-Wakrah",
+        "Al Sadd",
+        "Al Ahli"
+      ],
+      "tier": "legend",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and I'm a striker who played most of my club football in Qatar.",
+          "ar": "اتولدت في الثمانينات وأنا مهاجم لعبت أغلب مسيرتي مع الأندية في قطر."
+        },
+        {
+          "en": "I played alongside Raúl, Juninho Pernambucano, Nashat Akram, Hawar Mulla Mohammed, Noor Sabri, Ali Adnan and Justin Meram.",
+          "ar": "لعبت جنب راؤول وجونينيو بيرنامبوكانو ونشأت أكرم وهوار ملا محمد ونور صبري وعلي عدنان وجستن ميرام."
+        },
+        {
+          "en": "I was named Most Valuable Player of the Asian Cup.",
+          "ar": "اتسميت أفضل لاعب في كاس آسيا."
+        },
+        {
+          "en": "I scored the only goal of an Asian Cup final.",
+          "ar": "جبت الجون الوحيد في نهائي كاس آسيا."
+        },
+        {
+          "en": "I was both the best player and a top scorer at the same Asian Cup.",
+          "ar": "كنت أفضل لاعب ومن هدافين نفس نسخة كاس آسيا."
+        },
+        {
+          "en": "I headed the winner against Saudi Arabia in the 2007 Asian Cup final, and I'm my country's most-capped player.",
+          "ar": "جبت جون الفوز براسي على السعودية في نهائي كاس آسيا ٢٠٠٧، وأنا أكتر لاعب لعب ماتشات دولية لبلدي."
         }
       ]
     }

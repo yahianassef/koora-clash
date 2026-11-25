@@ -265,6 +265,20 @@
       "items": [
         "Years Egypt won the Africa Cup of Nations"
       ]
+    },
+    {
+      "id": "nameall-2026-11-25-1",
+      "date": "2026-11-25",
+      "items": [
+        "Clubs Carlo Ancelotti has managed"
+      ]
+    },
+    {
+      "id": "nameall-2026-11-25-2",
+      "date": "2026-11-25",
+      "items": [
+        "Countries that have hosted the European Championship (not counting the pan-European Euro 2020)"
+      ]
     }
   ],
   "career": [
@@ -574,6 +588,24 @@
         "David Beckham",
         "Michael Ballack",
         "Fernando Llorente"
+      ]
+    },
+    {
+      "id": "career-2026-11-25-1",
+      "date": "2026-11-25",
+      "items": [
+        "Demba Ba",
+        "Ramadan Sobhi",
+        "Juan Román Riquelme"
+      ]
+    },
+    {
+      "id": "career-2026-11-25-2",
+      "date": "2026-11-25",
+      "items": [
+        "Florent Malouda",
+        "Younès Belhanda",
+        "Wilfried Bony"
       ]
     }
   ],
@@ -1235,6 +1267,44 @@
         "Mido left Zamalek as a teenager to join which Belgian club?"
       ],
       "level": "hard"
+    },
+    {
+      "id": "survival-2026-11-25-1",
+      "date": "2026-11-25",
+      "items": [
+        "Chelsea signed Florent Malouda in 2007 from which club?",
+        "Whose slip let Demba Ba run through and score for Chelsea at Anfield in April 2014?",
+        "Swansea signed Wilfried Bony in 2013 from which Dutch club?",
+        "Boca Juniors beat which European club in the 2000 Intercontinental Cup in Tokyo?",
+        "Abedi Pele ended his playing career at which UAE club?",
+        "Rio Ferdinand played his final professional season with which club?",
+        "Zamalek beat which club on penalties in the 1996 African Cup of Champions Clubs final?",
+        "Sevilla beat which club on penalties in the 2007 UEFA Cup final?",
+        "Who was the top scorer at Euro 2008?",
+        "At the 1982 World Cup, a Kuwaiti sheikh walked onto the pitch to protest a goal scored by which country?",
+        "Gedo joined which English club on loan from Al Ahly in January 2013?",
+        "Inter signed Achraf Hakimi in 2020 from which club?"
+      ],
+      "level": "hard"
+    },
+    {
+      "id": "survival-2026-11-25-2",
+      "date": "2026-11-25",
+      "items": [
+        "Which Egyptian club did Florent Malouda join on loan in 2016?",
+        "Newcastle signed Demba Ba on a free transfer in 2011 from which club?",
+        "Boca Juniors beat which club in the 2007 Copa Libertadores final?",
+        "Marseille lost the 1991 European Cup final on penalties to which club?",
+        "John Terry spent his final season as a player with which club?",
+        "Hossam and Ibrahim Hassan played together in Switzerland for which club?",
+        "Who scored Saudi Arabia's stoppage-time winner against Egypt at the 2018 World Cup?",
+        "CSKA Moscow beat which club in that club's own stadium in the 2005 UEFA Cup final?",
+        "Hazem Emam moved on loan from Udinese to which Dutch club?",
+        "Mahmoud Trezeguet joined which Belgian club on loan from Al Ahly in 2015?",
+        "Leicester signed Islam Slimani in 2016 from which club?",
+        "Ahmed Hegazi joined which Saudi club from West Brom in 2021?"
+      ],
+      "level": "hard"
     }
   ],
   "mystery": [
@@ -1622,6 +1692,26 @@
         "Salem Al-Dawsari"
       ],
       "level": "pro"
+    },
+    {
+      "id": "mystery-2026-11-25-1",
+      "date": "2026-11-25",
+      "items": [
+        "Ryan Giggs",
+        "John Terry",
+        "Rio Ferdinand"
+      ],
+      "level": "easy"
+    },
+    {
+      "id": "mystery-2026-11-25-2",
+      "date": "2026-11-25",
+      "items": [
+        "Abedi Pele",
+        "Hosny Abd Rabo",
+        "Younis Mahmoud"
+      ],
+      "level": "legend"
     }
   ]
 }
