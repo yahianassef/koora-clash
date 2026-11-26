@@ -6324,6 +6324,371 @@
           "years": "2026–"
         }
       ]
+    },
+    {
+      "answer": {
+        "en": "Peter Crouch",
+        "ar": "بيتر كراوتش"
+      },
+      "aliases": [
+        "crouch",
+        "crouchy",
+        "كراوتش",
+        "كراوش",
+        "بيتر كراوش"
+      ],
+      "clubs": [
+        {
+          "en": "Queens Park Rangers",
+          "ar": "كوينز بارك رينجرز",
+          "years": "2000–2001"
+        },
+        {
+          "en": "Portsmouth",
+          "ar": "بورتسموث",
+          "years": "2001–2002"
+        },
+        {
+          "en": "Aston Villa",
+          "ar": "أستون فيلا",
+          "years": "2002–2004"
+        },
+        {
+          "en": "Norwich City",
+          "ar": "نورويتش سيتي",
+          "years": "2003"
+        },
+        {
+          "en": "Southampton",
+          "ar": "ساوثهامبتون",
+          "years": "2004–2005"
+        },
+        {
+          "en": "Liverpool",
+          "ar": "ليفربول",
+          "years": "2005–2008"
+        },
+        {
+          "en": "Portsmouth",
+          "ar": "بورتسموث",
+          "years": "2008–2009"
+        },
+        {
+          "en": "Tottenham",
+          "ar": "توتنهام",
+          "years": "2009–2011"
+        },
+        {
+          "en": "Stoke City",
+          "ar": "ستوك سيتي",
+          "years": "2011–2019"
+        },
+        {
+          "en": "Burnley",
+          "ar": "بيرنلي",
+          "years": "2019"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Omar Al Somah",
+        "ar": "عمر السومة"
+      },
+      "aliases": [
+        "al somah",
+        "al soma",
+        "omar al soma",
+        "somah",
+        "السومة",
+        "عمر السوما",
+        "السوما"
+      ],
+      "clubs": [
+        {
+          "en": "Al-Futowa",
+          "ar": "الفتوة",
+          "years": "2008–2011"
+        },
+        {
+          "en": "Qadsia",
+          "ar": "القادسية الكويتي",
+          "years": "2011–2014"
+        },
+        {
+          "en": "Al Ahli",
+          "ar": "الأهلي السعودي",
+          "years": "2014–2022"
+        },
+        {
+          "en": "Al-Arabi",
+          "ar": "العربي القطري",
+          "years": "2022–2025"
+        },
+        {
+          "en": "Al-Orobah",
+          "ar": "العروبة",
+          "years": "2025"
+        },
+        {
+          "en": "Wydad Casablanca",
+          "ar": "الوداد البيضاوي",
+          "years": "2025"
+        },
+        {
+          "en": "Al-Hazem",
+          "ar": "الحزم",
+          "years": "2025–2026"
+        },
+        {
+          "en": "Al-Wahda Damascus",
+          "ar": "الوحدة السوري",
+          "years": "2026–"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Javier Pastore",
+        "ar": "خافيير باستوري"
+      },
+      "aliases": [
+        "pastore",
+        "el flaco",
+        "باستوري",
+        "خافيير باستوري",
+        "خابيير باستوري"
+      ],
+      "clubs": [
+        {
+          "en": "Huracán",
+          "ar": "هوراكان",
+          "years": "2007–2009"
+        },
+        {
+          "en": "Palermo",
+          "ar": "باليرمو",
+          "years": "2009–2011"
+        },
+        {
+          "en": "Paris Saint-Germain",
+          "ar": "باريس سان جيرمان",
+          "years": "2011–2018"
+        },
+        {
+          "en": "Roma",
+          "ar": "روما",
+          "years": "2018–2021"
+        },
+        {
+          "en": "Elche",
+          "ar": "إلتشي",
+          "years": "2021–2023"
+        },
+        {
+          "en": "Qatar SC",
+          "ar": "قطر",
+          "years": "2023"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Bafétimbi Gomis",
+        "ar": "بافيتيمبي جوميس"
+      },
+      "aliases": [
+        "gomis",
+        "bafe gomis",
+        "bafetimbi gomis",
+        "bafé",
+        "جوميس",
+        "غوميس",
+        "بافي جوميس",
+        "بافيتمبي جوميس"
+      ],
+      "clubs": [
+        {
+          "en": "Saint-Étienne",
+          "ar": "سانت إتيان",
+          "years": "2004–2009"
+        },
+        {
+          "en": "Troyes",
+          "ar": "تروا",
+          "years": "2005"
+        },
+        {
+          "en": "Lyon",
+          "ar": "ليون",
+          "years": "2009–2014"
+        },
+        {
+          "en": "Swansea City",
+          "ar": "سوانزي سيتي",
+          "years": "2014–2018"
+        },
+        {
+          "en": "Marseille",
+          "ar": "مارسيليا",
+          "years": "2016–2017"
+        },
+        {
+          "en": "Galatasaray",
+          "ar": "جالطة سراي",
+          "years": "2017–2018"
+        },
+        {
+          "en": "Al Hilal",
+          "ar": "الهلال",
+          "years": "2018–2021"
+        },
+        {
+          "en": "Galatasaray",
+          "ar": "جالطة سراي",
+          "years": "2021–2022"
+        },
+        {
+          "en": "Kawasaki Frontale",
+          "ar": "كاواساكي فرونتال",
+          "years": "2023–2024"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Álvaro Negredo",
+        "ar": "ألفارو نيجريدو"
+      },
+      "aliases": [
+        "negredo",
+        "alvaro negredo",
+        "نيجريدو",
+        "نجريدو",
+        "ألفارو نجريدو"
+      ],
+      "clubs": [
+        {
+          "en": "Rayo Vallecano",
+          "ar": "رايو فاييكانو",
+          "years": "2004–2005"
+        },
+        {
+          "en": "Real Madrid Castilla",
+          "ar": "ريال مدريد كاستيا",
+          "years": "2005–2007"
+        },
+        {
+          "en": "Almería",
+          "ar": "ألميريا",
+          "years": "2007–2009"
+        },
+        {
+          "en": "Sevilla",
+          "ar": "إشبيلية",
+          "years": "2009–2013"
+        },
+        {
+          "en": "Manchester City",
+          "ar": "مانشستر سيتي",
+          "years": "2013–2015"
+        },
+        {
+          "en": "Valencia",
+          "ar": "فالنسيا",
+          "years": "2014–2017"
+        },
+        {
+          "en": "Middlesbrough",
+          "ar": "ميدلزبره",
+          "years": "2016–2017"
+        },
+        {
+          "en": "Beşiktaş",
+          "ar": "بشكتاش",
+          "years": "2017–2018"
+        },
+        {
+          "en": "Al-Nasr",
+          "ar": "النصر الإماراتي",
+          "years": "2018–2020"
+        },
+        {
+          "en": "Cádiz",
+          "ar": "قادش",
+          "years": "2020–2024"
+        },
+        {
+          "en": "Real Valladolid",
+          "ar": "بلد الوليد",
+          "years": "2024"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Klaas-Jan Huntelaar",
+        "ar": "كلاس يان هونتيلار"
+      },
+      "aliases": [
+        "huntelaar",
+        "the hunter",
+        "هونتيلار",
+        "هونتلار",
+        "كلاس هونتيلار"
+      ],
+      "clubs": [
+        {
+          "en": "PSV",
+          "ar": "بي إس في أيندهوفن",
+          "years": "2002–2004"
+        },
+        {
+          "en": "De Graafschap",
+          "ar": "دي خرافسخاب",
+          "years": "2003"
+        },
+        {
+          "en": "AGOVV",
+          "ar": "أخوفي أبلدورن",
+          "years": "2003–2004"
+        },
+        {
+          "en": "Heerenveen",
+          "ar": "هيرينفين",
+          "years": "2004–2006"
+        },
+        {
+          "en": "Ajax",
+          "ar": "أياكس",
+          "years": "2006–2009"
+        },
+        {
+          "en": "Real Madrid",
+          "ar": "ريال مدريد",
+          "years": "2009"
+        },
+        {
+          "en": "AC Milan",
+          "ar": "ميلان",
+          "years": "2009–2010"
+        },
+        {
+          "en": "Schalke",
+          "ar": "شالكه",
+          "years": "2010–2017"
+        },
+        {
+          "en": "Ajax",
+          "ar": "أياكس",
+          "years": "2017–2021"
+        },
+        {
+          "en": "Schalke",
+          "ar": "شالكه",
+          "years": "2021"
+        }
+      ]
     }
   ],
   "rondo": [
@@ -9590,6 +9955,163 @@
           ]
         }
       ]
+    },
+    {
+      "prompt": {
+        "en": "Countries that won the men's Olympic football gold from 1980 to 2024",
+        "ar": "الدول اللي كسبت دهبية كورة القدم للرجال في الأولمبياد من ١٩٨٠ لحد ٢٠٢٤"
+      },
+      "answers": [
+        {
+          "en": "Czechoslovakia",
+          "ar": "تشيكوسلوفاكيا",
+          "aliases": [
+            "تشيكوسلوفاكيا"
+          ]
+        },
+        {
+          "en": "France",
+          "ar": "فرنسا",
+          "aliases": [
+            "فرنسا"
+          ]
+        },
+        {
+          "en": "Soviet Union",
+          "ar": "الاتحاد السوفيتي",
+          "aliases": [
+            "ussr",
+            "russia",
+            "روسيا",
+            "السوفيت"
+          ]
+        },
+        {
+          "en": "Spain",
+          "ar": "إسبانيا",
+          "aliases": [
+            "اسبانيا"
+          ]
+        },
+        {
+          "en": "Nigeria",
+          "ar": "نيجيريا",
+          "aliases": [
+            "نيجيريا"
+          ]
+        },
+        {
+          "en": "Cameroon",
+          "ar": "الكاميرون",
+          "aliases": [
+            "كاميرون"
+          ]
+        },
+        {
+          "en": "Argentina",
+          "ar": "الأرجنتين",
+          "aliases": [
+            "الارجنتين"
+          ]
+        },
+        {
+          "en": "Mexico",
+          "ar": "المكسيك",
+          "aliases": [
+            "مكسيك"
+          ]
+        },
+        {
+          "en": "Brazil",
+          "ar": "البرازيل",
+          "aliases": [
+            "برازيل"
+          ]
+        }
+      ]
+    },
+    {
+      "prompt": {
+        "en": "African nations that played at the 2026 World Cup",
+        "ar": "المنتخبات الأفريقية اللي لعبت في كاس العالم ٢٠٢٦"
+      },
+      "answers": [
+        {
+          "en": "Egypt",
+          "ar": "مصر",
+          "aliases": [
+            "مصر"
+          ]
+        },
+        {
+          "en": "Morocco",
+          "ar": "المغرب",
+          "aliases": [
+            "مغرب"
+          ]
+        },
+        {
+          "en": "Algeria",
+          "ar": "الجزائر",
+          "aliases": [
+            "جزاير"
+          ]
+        },
+        {
+          "en": "Tunisia",
+          "ar": "تونس",
+          "aliases": [
+            "تونس"
+          ]
+        },
+        {
+          "en": "Senegal",
+          "ar": "السنغال",
+          "aliases": [
+            "سنغال"
+          ]
+        },
+        {
+          "en": "Ivory Coast",
+          "ar": "كوت ديفوار",
+          "aliases": [
+            "cote d'ivoire",
+            "ساحل العاج"
+          ]
+        },
+        {
+          "en": "Ghana",
+          "ar": "غانا",
+          "aliases": [
+            "جانا"
+          ]
+        },
+        {
+          "en": "South Africa",
+          "ar": "جنوب أفريقيا",
+          "aliases": [
+            "جنوب افريقيا"
+          ]
+        },
+        {
+          "en": "Cape Verde",
+          "ar": "الرأس الأخضر",
+          "aliases": [
+            "cabo verde",
+            "كاب فيردي"
+          ]
+        },
+        {
+          "en": "DR Congo",
+          "ar": "الكونغو الديمقراطية",
+          "aliases": [
+            "congo",
+            "democratic republic of the congo",
+            "الكونغو",
+            "زائير"
+          ]
+        }
+      ]
     }
   ],
   "words": [
@@ -10176,6 +10698,30 @@
     {
       "en": "Fabio Cannavaro",
       "ar": "فابيو كانافارو"
+    },
+    {
+      "en": "Hosny Abd Rabo",
+      "ar": "حسني عبد ربه"
+    },
+    {
+      "en": "Inter Milan",
+      "ar": "إنتر ميلان"
+    },
+    {
+      "en": "Borussia Dortmund",
+      "ar": "بوروسيا دورتموند"
+    },
+    {
+      "en": "Antonio Conte",
+      "ar": "أنطونيو كونتي"
+    },
+    {
+      "en": "Lusail Stadium",
+      "ar": "استاد لوسيل"
+    },
+    {
+      "en": "Mohamed Magdy Afsha",
+      "ar": "محمد مجدي أفشة"
     }
   ],
   "quickfire": [
@@ -21258,6 +21804,606 @@
         {
           "en": "Al Ahli",
           "ar": "الأهلي السعودي"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Mostafa Mohamed was on loan at which Turkish club from Zamalek before moving to Nantes?",
+        "ar": "مصطفى محمد كان معار من الزمالك لأنهي نادي تركي قبل ما يروح نانت؟"
+      },
+      "options": [
+        {
+          "en": "Galatasaray",
+          "ar": "جالطة سراي"
+        },
+        {
+          "en": "Fenerbahçe",
+          "ar": "فنربخشة"
+        },
+        {
+          "en": "Beşiktaş",
+          "ar": "بشكتاش"
+        },
+        {
+          "en": "Trabzonspor",
+          "ar": "طرابزون سبور"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Which coach led Jordan to the 2023 AFC Asian Cup final?",
+        "ar": "مين المدرب اللي وصّل الأردن لنهائي كاس آسيا ٢٠٢٣؟"
+      },
+      "options": [
+        {
+          "en": "Hussein Ammouta",
+          "ar": "حسين عموتة"
+        },
+        {
+          "en": "Jamal Sellami",
+          "ar": "جمال السلامي"
+        },
+        {
+          "en": "Vital Borkelmans",
+          "ar": "فيتال بوركلمانز"
+        },
+        {
+          "en": "Adnan Hamad",
+          "ar": "عدنان حمد"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Al Ahly beat which club in the 2023 CAF Champions League final?",
+        "ar": "الأهلي كسب مين في نهائي دوري أبطال أفريقيا ٢٠٢٣؟"
+      },
+      "options": [
+        {
+          "en": "Wydad Casablanca",
+          "ar": "الوداد البيضاوي"
+        },
+        {
+          "en": "Espérance de Tunis",
+          "ar": "الترجي التونسي"
+        },
+        {
+          "en": "Mamelodi Sundowns",
+          "ar": "صن داونز"
+        },
+        {
+          "en": "Simba",
+          "ar": "سيمبا"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Mohamed Zidan made his name in Denmark with which club before joining Werder Bremen?",
+        "ar": "محمد زيدان اتعرف في الدنمارك مع أنهي نادي قبل ما يروح فيردر بريمن؟"
+      },
+      "options": [
+        {
+          "en": "Midtjylland",
+          "ar": "ميتيلاند"
+        },
+        {
+          "en": "Brøndby",
+          "ar": "بروندبي"
+        },
+        {
+          "en": "Copenhagen",
+          "ar": "كوبنهاجن"
+        },
+        {
+          "en": "AaB",
+          "ar": "ألبورج"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Egypt lost the 2017 AFCON final to Cameroon in which city?",
+        "ar": "مصر خسرت نهائي أمم أفريقيا ٢٠١٧ قدام الكاميرون في أنهي مدينة؟"
+      },
+      "options": [
+        {
+          "en": "Libreville",
+          "ar": "ليبرفيل"
+        },
+        {
+          "en": "Franceville",
+          "ar": "فرانسفيل"
+        },
+        {
+          "en": "Port-Gentil",
+          "ar": "بورت جنتيل"
+        },
+        {
+          "en": "Oyem",
+          "ar": "أويم"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Which Emirati playmaker was named AFC Asian Footballer of the Year in 2016?",
+        "ar": "مين صانع الألعاب الإماراتي اللي اتختار أحسن لاعب في آسيا سنة ٢٠١٦؟"
+      },
+      "options": [
+        {
+          "en": "Omar Abdulrahman",
+          "ar": "عمر عبد الرحمن"
+        },
+        {
+          "en": "Ahmed Khalil",
+          "ar": "أحمد خليل"
+        },
+        {
+          "en": "Ali Mabkhout",
+          "ar": "علي مبخوت"
+        },
+        {
+          "en": "Ismail Matar",
+          "ar": "إسماعيل مطر"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who was La Liga's top scorer in 2008–09 with 32 goals?",
+        "ar": "مين كان هداف الدوري الإسباني موسم ٢٠٠٨–٠٩ بـ٣٢ جون؟"
+      },
+      "options": [
+        {
+          "en": "Diego Forlán",
+          "ar": "دييجو فورلان"
+        },
+        {
+          "en": "Samuel Eto'o",
+          "ar": "صامويل إيتو"
+        },
+        {
+          "en": "David Villa",
+          "ar": "دافيد فيا"
+        },
+        {
+          "en": "Lionel Messi",
+          "ar": "ليونيل ميسي"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who was the Premier League's top scorer in 2007–08 with 31 goals?",
+        "ar": "مين كان هداف الدوري الإنجليزي موسم ٢٠٠٧–٠٨ بـ٣١ جون؟"
+      },
+      "options": [
+        {
+          "en": "Cristiano Ronaldo",
+          "ar": "كريستيانو رونالدو"
+        },
+        {
+          "en": "Fernando Torres",
+          "ar": "فرناندو توريس"
+        },
+        {
+          "en": "Emmanuel Adebayor",
+          "ar": "إيمانويل أديبايور"
+        },
+        {
+          "en": "Roque Santa Cruz",
+          "ar": "روكي سانتا كروز"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who scored Denmark's opening goal in the Euro 1992 final against Germany?",
+        "ar": "مين جاب أول جون للدنمارك في نهائي يورو ١٩٩٢ قدام ألمانيا؟"
+      },
+      "options": [
+        {
+          "en": "John Jensen",
+          "ar": "جون ينسن"
+        },
+        {
+          "en": "Kim Vilfort",
+          "ar": "كيم فيلفورت"
+        },
+        {
+          "en": "Brian Laudrup",
+          "ar": "بريان لاودروب"
+        },
+        {
+          "en": "Flemming Povlsen",
+          "ar": "فليمينج بوفلسن"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Which club won its first Eredivisie title in 2009–10 under Steve McClaren?",
+        "ar": "أنهي نادي كسب أول دوري هولندي في تاريخه موسم ٢٠٠٩–١٠ مع ستيف ماكلارين؟"
+      },
+      "options": [
+        {
+          "en": "Twente",
+          "ar": "تفينتي"
+        },
+        {
+          "en": "AZ",
+          "ar": "ألكمار"
+        },
+        {
+          "en": "PSV",
+          "ar": "بي إس في"
+        },
+        {
+          "en": "Ajax",
+          "ar": "أياكس"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who was named Best Young Player at the 2006 World Cup?",
+        "ar": "مين اتختار أحسن لاعب شاب في كاس العالم ٢٠٠٦؟"
+      },
+      "options": [
+        {
+          "en": "Lukas Podolski",
+          "ar": "لوكاس بودولسكي"
+        },
+        {
+          "en": "Lionel Messi",
+          "ar": "ليونيل ميسي"
+        },
+        {
+          "en": "Cesc Fàbregas",
+          "ar": "سيسك فابريجاس"
+        },
+        {
+          "en": "Cristiano Ronaldo",
+          "ar": "كريستيانو رونالدو"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Which goalkeeper was sent off in the 2006 Champions League final?",
+        "ar": "مين الحارس اللي اتطرد في نهائي دوري الأبطال ٢٠٠٦؟"
+      },
+      "options": [
+        {
+          "en": "Jens Lehmann",
+          "ar": "ينس ليمان"
+        },
+        {
+          "en": "Víctor Valdés",
+          "ar": "فيكتور فالديس"
+        },
+        {
+          "en": "Manuel Almunia",
+          "ar": "مانويل ألمونيا"
+        },
+        {
+          "en": "Edwin van der Sar",
+          "ar": "إدوين فان دير سار"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "JS Kabylie won the CAF Cup three times in a row. Which years?",
+        "ar": "شبيبة القبائل كسبت كاس الكاف ٣ مرات ورا بعض. في أنهي سنين؟"
+      },
+      "options": [
+        {
+          "en": "2000–2002",
+          "ar": "٢٠٠٠–٢٠٠٢"
+        },
+        {
+          "en": "1995–1997",
+          "ar": "١٩٩٥–١٩٩٧"
+        },
+        {
+          "en": "2003–2005",
+          "ar": "٢٠٠٣–٢٠٠٥"
+        },
+        {
+          "en": "1990–1992",
+          "ar": "١٩٩٠–١٩٩٢"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who scored the only goal of the 2007 Gulf Cup final to give the UAE their first title?",
+        "ar": "مين جاب الجون الوحيد في نهائي كاس الخليج ٢٠٠٧ وإدّى الإمارات أول لقب؟"
+      },
+      "options": [
+        {
+          "en": "Ismail Matar",
+          "ar": "إسماعيل مطر"
+        },
+        {
+          "en": "Ahmed Khalil",
+          "ar": "أحمد خليل"
+        },
+        {
+          "en": "Faisal Khalil",
+          "ar": "فيصل خليل"
+        },
+        {
+          "en": "Ali Mabkhout",
+          "ar": "علي مبخوت"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Which country won the first Arab Cup, held in Lebanon in 1963?",
+        "ar": "مين كسب أول كاس عرب اللي اتلعبت في لبنان سنة ١٩٦٣؟"
+      },
+      "options": [
+        {
+          "en": "Tunisia",
+          "ar": "تونس"
+        },
+        {
+          "en": "Syria",
+          "ar": "سوريا"
+        },
+        {
+          "en": "Lebanon",
+          "ar": "لبنان"
+        },
+        {
+          "en": "Jordan",
+          "ar": "الأردن"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Oman won their first Arabian Gulf Cup on home soil, beating Saudi Arabia on penalties in the final. In which year?",
+        "ar": "عمان كسبت أول كاس خليج على أرضها بعد ما غلبت السعودية بضربات الجزاء في النهائي. سنة كام؟"
+      },
+      "options": [
+        {
+          "en": "2009",
+          "ar": "٢٠٠٩"
+        },
+        {
+          "en": "2004",
+          "ar": "٢٠٠٤"
+        },
+        {
+          "en": "2007",
+          "ar": "٢٠٠٧"
+        },
+        {
+          "en": "2013",
+          "ar": "٢٠١٣"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Raja Casablanca beat which club on penalties in the 1999 CAF Champions League final?",
+        "ar": "الرجاء البيضاوي كسب مين بضربات الجزاء في نهائي دوري أبطال أفريقيا ١٩٩٩؟"
+      },
+      "options": [
+        {
+          "en": "Espérance de Tunis",
+          "ar": "الترجي التونسي"
+        },
+        {
+          "en": "Hearts of Oak",
+          "ar": "هارتس أوف أوك"
+        },
+        {
+          "en": "ASEC Mimosas",
+          "ar": "أسيك ميموزا"
+        },
+        {
+          "en": "Al Ahly",
+          "ar": "الأهلي"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Which Qatari club won the 1988–89 Asian Club Championship?",
+        "ar": "أنهي نادي قطري كسب بطولة آسيا للأندية ١٩٨٨–٨٩؟"
+      },
+      "options": [
+        {
+          "en": "Al Sadd",
+          "ar": "السد"
+        },
+        {
+          "en": "Al-Rayyan",
+          "ar": "الريان"
+        },
+        {
+          "en": "Al-Arabi",
+          "ar": "العربي"
+        },
+        {
+          "en": "Al-Gharafa",
+          "ar": "الغرافة"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who was the Bundesliga's top scorer in 2008–09 with 28 goals?",
+        "ar": "مين كان هداف الدوري الألماني موسم ٢٠٠٨–٠٩ بـ٢٨ جون؟"
+      },
+      "options": [
+        {
+          "en": "Grafite",
+          "ar": "جرافيتي"
+        },
+        {
+          "en": "Edin Džeko",
+          "ar": "إيدين دجيكو"
+        },
+        {
+          "en": "Luca Toni",
+          "ar": "لوكا توني"
+        },
+        {
+          "en": "Vedad Ibišević",
+          "ar": "فيداد إيبيشيفيتش"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who was Serie A's top scorer in 2009–10 with 29 goals?",
+        "ar": "مين كان هداف الدوري الإيطالي موسم ٢٠٠٩–١٠ بـ٢٩ جون؟"
+      },
+      "options": [
+        {
+          "en": "Antonio Di Natale",
+          "ar": "أنطونيو دي ناتالي"
+        },
+        {
+          "en": "Diego Milito",
+          "ar": "دييجو ميليتو"
+        },
+        {
+          "en": "Alberto Gilardino",
+          "ar": "ألبرتو جيلاردينو"
+        },
+        {
+          "en": "Marco Borriello",
+          "ar": "ماركو بوريلو"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who won the Golden Boot at Euro 2012?",
+        "ar": "مين كسب الحذاء الذهبي في يورو ٢٠١٢؟"
+      },
+      "options": [
+        {
+          "en": "Fernando Torres",
+          "ar": "فرناندو توريس"
+        },
+        {
+          "en": "Mario Balotelli",
+          "ar": "ماريو بالوتيلي"
+        },
+        {
+          "en": "Mario Gómez",
+          "ar": "ماريو جوميز"
+        },
+        {
+          "en": "Cristiano Ronaldo",
+          "ar": "كريستيانو رونالدو"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Whose silver goal knocked the Czech Republic out of the Euro 2004 semi-final?",
+        "ar": "مين جاب الجون الفضي اللي طلّع التشيك من نص نهائي يورو ٢٠٠٤؟"
+      },
+      "options": [
+        {
+          "en": "Traianos Dellas",
+          "ar": "ترايانوس ديلاس"
+        },
+        {
+          "en": "Angelos Charisteas",
+          "ar": "أنجيلوس خاريستياس"
+        },
+        {
+          "en": "Zisis Vryzas",
+          "ar": "زيسيس فريزاس"
+        },
+        {
+          "en": "Giourkas Seitaridis",
+          "ar": "يوركاس سيتاريديس"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who was Ligue 1's top scorer in 2008–09 with Toulouse?",
+        "ar": "مين كان هداف الدوري الفرنسي موسم ٢٠٠٨–٠٩ مع تولوز؟"
+      },
+      "options": [
+        {
+          "en": "André-Pierre Gignac",
+          "ar": "أندريه بيير جينياك"
+        },
+        {
+          "en": "Karim Benzema",
+          "ar": "كريم بنزيما"
+        },
+        {
+          "en": "Mamadou Niang",
+          "ar": "مامادو نيانج"
+        },
+        {
+          "en": "Hatem Ben Arfa",
+          "ar": "حاتم بن عرفة"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Hany Ramzy joined Werder Bremen in 1994 from which Swiss club?",
+        "ar": "هاني رمزي راح فيردر بريمن سنة ١٩٩٤ من أنهي نادي سويسري؟"
+      },
+      "options": [
+        {
+          "en": "Neuchâtel Xamax",
+          "ar": "نوشاتيل زاماكس"
+        },
+        {
+          "en": "Grasshoppers",
+          "ar": "جراسهوبرز"
+        },
+        {
+          "en": "Servette",
+          "ar": "سيرفيت"
+        },
+        {
+          "en": "Lugano",
+          "ar": "لوجانو"
         }
       ],
       "level": "hard"

@@ -209,6 +209,11 @@
       "en": "Iraq",
       "ar": "العراق",
       "continent": "asia"
+    },
+    "GAB": {
+      "en": "Gabon",
+      "ar": "الجابون",
+      "continent": "africa"
     }
   },
   "players": [
@@ -7144,6 +7149,336 @@
         {
           "en": "I headed the winner against Saudi Arabia in the 2007 Asian Cup final, and I'm my country's most-capped player.",
           "ar": "جبت جون الفوز براسي على السعودية في نهائي كاس آسيا ٢٠٠٧، وأنا أكتر لاعب لعب ماتشات دولية لبلدي."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Pierre-Emerick Aubameyang",
+        "ar": "بيير إيمريك أوباميانج"
+      },
+      "aliases": [
+        "aubameyang",
+        "auba",
+        "pea",
+        "أوباميانج",
+        "اوباميانج",
+        "أوبا",
+        "اوبا"
+      ],
+      "nation": "GAB",
+      "pos": "FW",
+      "born": 1989,
+      "clubs": [
+        "Dijon",
+        "Lille",
+        "Monaco",
+        "Saint-Étienne",
+        "Borussia Dortmund",
+        "Arsenal",
+        "Barcelona",
+        "Chelsea",
+        "Marseille",
+        "Al-Qadsiah",
+        "Deportivo La Coruña"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and I've played club football in both Europe and Asia.",
+          "ar": "اتولدت في الثمانينات ولعبت كورة مع أندية في أوروبا وآسيا."
+        },
+        {
+          "en": "I played alongside Robert Lewandowski, Marco Reus, Mesut Özil, Alexandre Lacazette, Pedri, Mason Mount, Eden Hazard and Mario Lemina.",
+          "ar": "لعبت جنب روبرت ليفاندوفسكي وماركو رويس ومسعود أوزيل وألكسندر لاكازيت وبيدري وماسون ماونت وإدين هازارد وماريو ليمينا."
+        },
+        {
+          "en": "I've finished as top scorer in two of Europe's big five leagues.",
+          "ar": "خلصت الموسم هداف في دوريين من الدوريات الخمسة الكبار في أوروبا."
+        },
+        {
+          "en": "I've been crowned African Footballer of the Year and I've lifted the FA Cup.",
+          "ar": "اتتوّجت أحسن لاعب في أفريقيا وشلت كاس الاتحاد الإنجليزي."
+        },
+        {
+          "en": "I scored both goals in an FA Cup final win.",
+          "ar": "جبت الجونين في نهائي كاس اتحاد إنجليزي كسبناه."
+        },
+        {
+          "en": "I celebrated goals in superhero masks, and I'm my country's all-time top scorer.",
+          "ar": "كنت باحتفل بالأجوان بأقنعة أبطال خارقين، وأنا الهداف التاريخي لبلدي."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Alexis Sánchez",
+        "ar": "أليكسيس سانشيز"
+      },
+      "aliases": [
+        "alexis",
+        "sanchez",
+        "alexis sanchez",
+        "el niño maravilla",
+        "أليكسيس",
+        "اليكسيس",
+        "سانشيز",
+        "أليكسيس سانشيز"
+      ],
+      "nation": "CHI",
+      "pos": "FW",
+      "born": 1988,
+      "clubs": [
+        "Cobreloa",
+        "Udinese",
+        "Colo-Colo",
+        "River Plate",
+        "Barcelona",
+        "Arsenal",
+        "Manchester United",
+        "Inter",
+        "Marseille",
+        "Sevilla",
+        "CF Montréal"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and I'm a South American forward who spent most of my career in Europe.",
+          "ar": "اتولدت في الثمانينات وأنا مهاجم من أمريكا الجنوبية لعبت أغلب مسيرتي في أوروبا."
+        },
+        {
+          "en": "I played alongside Lionel Messi, Mesut Özil, Paul Pogba, Lautaro Martínez, Antonio Di Natale, Dimitri Payet and Arturo Vidal.",
+          "ar": "لعبت جنب ليونيل ميسي ومسعود أوزيل وبول بوجبا ولاوتارو مارتينيز وأنطونيو دي ناتالي وديميتري باييه وأرتورو فيدال."
+        },
+        {
+          "en": "I won back-to-back Copa América titles in the 2010s.",
+          "ar": "كسبت كوبا أمريكا مرتين ورا بعض في العقد اللي بدأ ٢٠١٠."
+        },
+        {
+          "en": "I'm my country's all-time top scorer and I've lifted the FA Cup.",
+          "ar": "أنا الهداف التاريخي لبلدي وشلت كاس الاتحاد الإنجليزي."
+        },
+        {
+          "en": "I was named the best player of a Copa América in the 2010s.",
+          "ar": "اتختارت أحسن لاعب في نسخة من كوبا أمريكا في العقد اللي بدأ ٢٠١٠."
+        },
+        {
+          "en": "I scored in two FA Cup finals for my North London club, and they call me 'the Wonder Boy'.",
+          "ar": "جبت أجوان في نهائيين لكاس الاتحاد الإنجليزي مع نادي شمال لندن، وبيسمّوني «الولد المعجزة»."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Romelu Lukaku",
+        "ar": "روميلو لوكاكو"
+      },
+      "aliases": [
+        "lukaku",
+        "big rom",
+        "لوكاكو",
+        "روميلو"
+      ],
+      "nation": "BEL",
+      "pos": "FW",
+      "born": 1993,
+      "clubs": [
+        "Anderlecht",
+        "Chelsea",
+        "West Brom",
+        "Everton",
+        "Manchester United",
+        "Inter",
+        "Roma",
+        "Napoli",
+        "Fenerbahçe"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1990s and I'm a centre-forward who has played in several European leagues.",
+          "ar": "اتولدت في التسعينات وأنا مهاجم صريح لعبت في كذا دوري أوروبي."
+        },
+        {
+          "en": "I played alongside Eden Hazard, Kevin De Bruyne, Lautaro Martínez, Paulo Dybala, Khvicha Kvaratskhelia, Paul Pogba and Seamus Coleman.",
+          "ar": "لعبت جنب إدين هازارد وكيفين دي بروين ولاوتارو مارتينيز وباولو ديبالا وخفيتشا كفاراتسخيليا وبول بوجبا وشيموس كولمان."
+        },
+        {
+          "en": "I've won the Italian league title with two different clubs.",
+          "ar": "كسبت الدوري الإيطالي مع ناديين مختلفين."
+        },
+        {
+          "en": "I was named Serie A's Most Valuable Player in a title-winning season.",
+          "ar": "اتختارت أحسن لاعب في الدوري الإيطالي في موسم كسبنا فيه الدوري."
+        },
+        {
+          "en": "I won the Belgian league as a teenager and later won the Scudetto too.",
+          "ar": "كسبت الدوري البلجيكي وأنا لسه مراهق، وبعدها كسبت الدوري الإيطالي كمان."
+        },
+        {
+          "en": "I'm the all-time top scorer of the 'Red Devils' national team, and I also played for Manchester's Red Devils.",
+          "ar": "أنا الهداف التاريخي لمنتخب «الشياطين الحمر»، ولعبت كمان لشياطين مانشستر الحمر."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Wahbi Khazri",
+        "ar": "وهبي الخزري"
+      },
+      "aliases": [
+        "khazri",
+        "wahbi",
+        "الخزري",
+        "وهبي",
+        "وهبي خزري"
+      ],
+      "nation": "TUN",
+      "pos": "FW",
+      "born": 1991,
+      "clubs": [
+        "Bastia",
+        "Bordeaux",
+        "Sunderland",
+        "Rennes",
+        "Saint-Étienne",
+        "Montpellier"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1990s and I played most of my club football in France.",
+          "ar": "اتولدت في التسعينات ولعبت أغلب مسيرتي مع الأندية في فرنسا."
+        },
+        {
+          "en": "I played alongside Jermain Defoe, Jordan Pickford, Wesley Fofana, Téji Savanier, Yann M'Vila, Youssef Msakni and Ellyes Skhiri.",
+          "ar": "لعبت جنب جيرمين ديفو وجوردان بيكفورد وويسلي فوفانا وتيجي سافانييه ويان مفيلا ويوسف المساكني وإلياس السخيري."
+        },
+        {
+          "en": "I was born in France but chose a North African national team, and I've played in the Premier League.",
+          "ar": "اتولدت في فرنسا بس اخترت منتخب من شمال أفريقيا، ولعبت في الدوري الإنجليزي."
+        },
+        {
+          "en": "I've scored at two different World Cups for an Arab nation.",
+          "ar": "جبت أجوان في نسختين مختلفتين من كاس العالم مع منتخب عربي."
+        },
+        {
+          "en": "I scored in World Cup wins in both 2018 and 2022 for an Arab country.",
+          "ar": "جبت أجوان في انتصارات في كاس العالم ٢٠١٨ و٢٠٢٢ مع بلد عربي."
+        },
+        {
+          "en": "I scored the only goal against the reigning world champions at the 2022 World Cup.",
+          "ar": "جبت الجون الوحيد قدام حامل اللقب في كاس العالم ٢٠٢٢."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Bafétimbi Gomis",
+        "ar": "بافيتيمبي جوميس"
+      },
+      "aliases": [
+        "gomis",
+        "bafe",
+        "bafé gomis",
+        "bafetimbi gomis",
+        "جوميس",
+        "غوميس",
+        "بافي جوميس"
+      ],
+      "nation": "FRA",
+      "pos": "FW",
+      "born": 1985,
+      "clubs": [
+        "Saint-Étienne",
+        "Troyes",
+        "Lyon",
+        "Swansea City",
+        "Marseille",
+        "Galatasaray",
+        "Al Hilal",
+        "Kawasaki Frontale"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and I'm a striker who played club football in five different countries.",
+          "ar": "اتولدت في الثمانينات وأنا مهاجم لعبت مع أندية في خمس دول مختلفة."
+        },
+        {
+          "en": "I played alongside Hugo Lloris, Lisandro López, Gylfi Sigurðsson, Dimitri Payet, Salem Al-Dawsari, Fernando Muslera and Franck Ribéry.",
+          "ar": "لعبت جنب هوجو لوريس وليساندرو لوبيز وجيلفي سيجوردسون وديميتري باييه وسالم الدوسري وفرناندو موسليرا وفرانك ريبيري."
+        },
+        {
+          "en": "I won Asia's club title after years in European football.",
+          "ar": "كسبت بطولة آسيا للأندية بعد سنين في الكورة الأوروبية."
+        },
+        {
+          "en": "I was top scorer of the Asian Champions League in a season my team won it.",
+          "ar": "كنت هداف دوري أبطال آسيا في موسم فريقي كسبه."
+        },
+        {
+          "en": "I was the Turkish league's top scorer in a title-winning season.",
+          "ar": "كنت هداف الدوري التركي في موسم كسبنا فيه الدوري."
+        },
+        {
+          "en": "My trademark goal celebration was crawling like a panther.",
+          "ar": "احتفالي المشهور بالأجوان كان إني أزحف زي النمر الأسود."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Peter Crouch",
+        "ar": "بيتر كراوتش"
+      },
+      "aliases": [
+        "crouch",
+        "crouchy",
+        "كراوتش",
+        "كراوش",
+        "بيتر كراوش"
+      ],
+      "nation": "ENG",
+      "pos": "FW",
+      "born": 1981,
+      "clubs": [
+        "Queens Park Rangers",
+        "Portsmouth",
+        "Aston Villa",
+        "Norwich City",
+        "Southampton",
+        "Liverpool",
+        "Tottenham",
+        "Stoke City",
+        "Burnley"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and I spent almost my whole career in English football.",
+          "ar": "اتولدت في الثمانينات وقضيت تقريبًا مسيرتي كلها في الكورة الإنجليزية."
+        },
+        {
+          "en": "I played alongside Steven Gerrard, Gareth Bale, Luka Modrić, Xherdan Shaqiri, Wayne Rooney, Jermain Defoe and Gareth Barry.",
+          "ar": "لعبت جنب ستيفن جيرارد وجاريث بيل ولوكا مودريتش وشيردان شاكيري وواين روني وجيرمين ديفو وجاريث باري."
+        },
+        {
+          "en": "I won the FA Cup in 2006 and played in a Champions League final the following year.",
+          "ar": "كسبت كاس الاتحاد الإنجليزي سنة ٢٠٠٦ ولعبت نهائي دوري الأبطال السنة اللي بعدها."
+        },
+        {
+          "en": "I've scored a hat-trick for England this century.",
+          "ar": "جبت هاتريك لإنجلترا في القرن ده."
+        },
+        {
+          "en": "I scored for England at the 2006 World Cup.",
+          "ar": "جبت جون لإنجلترا في كاس العالم ٢٠٠٦."
+        },
+        {
+          "en": "I hold the Premier League record for headed goals, and I celebrated with a robot dance.",
+          "ar": "أنا صاحب رقم أكتر أجوان بالراس في الدوري الإنجليزي، وكنت باحتفل برقصة الروبوت."
         }
       ]
     }

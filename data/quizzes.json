@@ -279,6 +279,20 @@
       "items": [
         "Countries that have hosted the European Championship (not counting the pan-European Euro 2020)"
       ]
+    },
+    {
+      "id": "nameall-2026-11-26-1",
+      "date": "2026-11-26",
+      "items": [
+        "Countries that won the men's Olympic football gold from 1980 to 2024"
+      ]
+    },
+    {
+      "id": "nameall-2026-11-26-2",
+      "date": "2026-11-26",
+      "items": [
+        "African nations that played at the 2026 World Cup"
+      ]
     }
   ],
   "career": [
@@ -606,6 +620,24 @@
         "Florent Malouda",
         "Younès Belhanda",
         "Wilfried Bony"
+      ]
+    },
+    {
+      "id": "career-2026-11-26-1",
+      "date": "2026-11-26",
+      "items": [
+        "Peter Crouch",
+        "Omar Al Somah",
+        "Javier Pastore"
+      ]
+    },
+    {
+      "id": "career-2026-11-26-2",
+      "date": "2026-11-26",
+      "items": [
+        "Bafétimbi Gomis",
+        "Álvaro Negredo",
+        "Klaas-Jan Huntelaar"
       ]
     }
   ],
@@ -1305,6 +1337,44 @@
         "Ahmed Hegazi joined which Saudi club from West Brom in 2021?"
       ],
       "level": "hard"
+    },
+    {
+      "id": "survival-2026-11-26-1",
+      "date": "2026-11-26",
+      "items": [
+        "Mostafa Mohamed was on loan at which Turkish club from Zamalek before moving to Nantes?",
+        "Which coach led Jordan to the 2023 AFC Asian Cup final?",
+        "Al Ahly beat which club in the 2023 CAF Champions League final?",
+        "Mohamed Zidan made his name in Denmark with which club before joining Werder Bremen?",
+        "Egypt lost the 2017 AFCON final to Cameroon in which city?",
+        "Which Emirati playmaker was named AFC Asian Footballer of the Year in 2016?",
+        "Who was La Liga's top scorer in 2008–09 with 32 goals?",
+        "Who was the Premier League's top scorer in 2007–08 with 31 goals?",
+        "Who scored Denmark's opening goal in the Euro 1992 final against Germany?",
+        "Which club won its first Eredivisie title in 2009–10 under Steve McClaren?",
+        "Who was named Best Young Player at the 2006 World Cup?",
+        "Which goalkeeper was sent off in the 2006 Champions League final?"
+      ],
+      "level": "hard"
+    },
+    {
+      "id": "survival-2026-11-26-2",
+      "date": "2026-11-26",
+      "items": [
+        "JS Kabylie won the CAF Cup three times in a row. Which years?",
+        "Who scored the only goal of the 2007 Gulf Cup final to give the UAE their first title?",
+        "Which country won the first Arab Cup, held in Lebanon in 1963?",
+        "Oman won their first Arabian Gulf Cup on home soil, beating Saudi Arabia on penalties in the final. In which year?",
+        "Raja Casablanca beat which club on penalties in the 1999 CAF Champions League final?",
+        "Which Qatari club won the 1988–89 Asian Club Championship?",
+        "Who was the Bundesliga's top scorer in 2008–09 with 28 goals?",
+        "Who was Serie A's top scorer in 2009–10 with 29 goals?",
+        "Who won the Golden Boot at Euro 2012?",
+        "Whose silver goal knocked the Czech Republic out of the Euro 2004 semi-final?",
+        "Who was Ligue 1's top scorer in 2008–09 with Toulouse?",
+        "Hany Ramzy joined Werder Bremen in 1994 from which Swiss club?"
+      ],
+      "level": "hard"
     }
   ],
   "mystery": [
@@ -1712,6 +1782,26 @@
         "Younis Mahmoud"
       ],
       "level": "legend"
+    },
+    {
+      "id": "mystery-2026-11-26-1",
+      "date": "2026-11-26",
+      "items": [
+        "Pierre-Emerick Aubameyang",
+        "Alexis Sánchez",
+        "Romelu Lukaku"
+      ],
+      "level": "amateur"
+    },
+    {
+      "id": "mystery-2026-11-26-2",
+      "date": "2026-11-26",
+      "items": [
+        "Wahbi Khazri",
+        "Bafétimbi Gomis",
+        "Peter Crouch"
+      ],
+      "level": "pro"
     }
   ]
 }
