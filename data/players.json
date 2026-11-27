@@ -214,6 +214,11 @@
       "en": "Gabon",
       "ar": "الجابون",
       "continent": "africa"
+    },
+    "MLI": {
+      "en": "Mali",
+      "ar": "مالي",
+      "continent": "africa"
     }
   },
   "players": [
@@ -7479,6 +7484,306 @@
         {
           "en": "I hold the Premier League record for headed goals, and I celebrated with a robot dance.",
           "ar": "أنا صاحب رقم أكتر أجوان بالراس في الدوري الإنجليزي، وكنت باحتفل برقصة الروبوت."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dani Alves",
+        "ar": "داني ألفيش"
+      },
+      "aliases": [
+        "alves",
+        "daniel alves",
+        "ألفيش",
+        "داني ألفيس",
+        "داني الفيش"
+      ],
+      "nation": "BRA",
+      "pos": "DF",
+      "born": 1983,
+      "clubs": [
+        "Bahia",
+        "Sevilla",
+        "Barcelona",
+        "Juventus",
+        "Paris Saint-Germain",
+        "São Paulo",
+        "Pumas UNAM"
+      ],
+      "tier": "easy",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and spent most of my career in Europe.",
+          "ar": "اتولدت في الثمانينات وقضيت أغلب مسيرتي في أوروبا."
+        },
+        {
+          "en": "I played alongside Jesús Navas, Lionel Messi, Zlatan Ibrahimović, Gianluigi Buffon, Kylian Mbappé, Luis Suárez and Hulk.",
+          "ar": "لعبت جنب خيسوس نافاس وليونيل ميسي وزلاتان إبراهيموفيتش وجانلويجي بوفون وكيليان مبابي ولويس سواريز وهالك."
+        },
+        {
+          "en": "I've won both the Champions League and the Copa América.",
+          "ar": "كسبت دوري أبطال أوروبا وكوبا أمريكا الاتنين."
+        },
+        {
+          "en": "I won two continental trebles with the same Spanish club.",
+          "ar": "كسبت التريبل مرتين مع نفس النادي الإسباني."
+        },
+        {
+          "en": "I've won the league in Spain, Italy and France.",
+          "ar": "كسبت الدوري في إسبانيا وإيطاليا وفرنسا."
+        },
+        {
+          "en": "I'm one of the most decorated footballers ever, with more than 40 trophies, most of them won as a right-back.",
+          "ar": "أنا من أكتر اللاعيبة تتويجًا في التاريخ، بأكتر من ٤٠ بطولة، وأغلبها وأنا ظهير يمين."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Bastian Schweinsteiger",
+        "ar": "باستيان شفاينشتايجر"
+      },
+      "aliases": [
+        "schweinsteiger",
+        "schweini",
+        "شفاينشتايجر",
+        "شفاينى",
+        "شفايني"
+      ],
+      "nation": "GER",
+      "pos": "MF",
+      "born": 1984,
+      "clubs": [
+        "Bayern Munich",
+        "Manchester United",
+        "Chicago Fire"
+      ],
+      "tier": "easy",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and spent most of my career at one club.",
+          "ar": "اتولدت في الثمانينات وقضيت أغلب مسيرتي في نادي واحد."
+        },
+        {
+          "en": "I played alongside Arjen Robben, Luca Toni, Wayne Rooney, Zlatan Ibrahimović, Paul Pogba, Mesut Özil and Miroslav Klose.",
+          "ar": "لعبت جنب آريين روبن ولوكا توني وواين روني وزلاتان إبراهيموفيتش وبول بوجبا ومسعود أوزيل وميروسلاف كلوزه."
+        },
+        {
+          "en": "I won the World Cup and the Champions League within about a year of each other.",
+          "ar": "كسبت كاس العالم ودوري الأبطال في حوالي سنة واحدة."
+        },
+        {
+          "en": "I've lifted the World Cup, the Champions League and England's oldest cup competition.",
+          "ar": "رفعت كاس العالم ودوري الأبطال وأقدم كاس في إنجلترا."
+        },
+        {
+          "en": "I've won the German title eight times and the Champions League once.",
+          "ar": "كسبت الدوري الألماني ٨ مرات ودوري الأبطال مرة واحدة."
+        },
+        {
+          "en": "I missed a penalty in a Champions League final shoot-out in my own home city, then two years later played on with a bloodied face to win the World Cup final.",
+          "ar": "ضيّعت ضربة جزاء في نهائي دوري أبطال اتلعب في مدينتي، وبعدها بسنتين كمّلت نهائي كاس العالم ووشي بينزف وكسبناه."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dennis Bergkamp",
+        "ar": "دينيس بيركامب"
+      },
+      "aliases": [
+        "bergkamp",
+        "the non-flying dutchman",
+        "بيركامب",
+        "بيرجكامب",
+        "دينيس بيرجكامب"
+      ],
+      "nation": "NED",
+      "pos": "FW",
+      "born": 1969,
+      "clubs": [
+        "Ajax",
+        "Inter",
+        "Arsenal"
+      ],
+      "tier": "easy",
+      "clues": [
+        {
+          "en": "I was born in the 1960s and played my club football in three different countries.",
+          "ar": "اتولدت في الستينات ولعبت كورة أندية في ٣ دول مختلفة."
+        },
+        {
+          "en": "I played alongside Marco van Basten, Giuseppe Bergomi, Thierry Henry, Cesc Fàbregas, Ian Wright, Patrick Kluivert and Edgar Davids.",
+          "ar": "لعبت جنب ماركو فان باستن وجوزيبي بيرجومي وتييري هنري وسيسك فابريجاس وإيان رايت وباتريك كلويفرت وإدجار دافيدز."
+        },
+        {
+          "en": "I won the UEFA Cup with clubs from two different countries.",
+          "ar": "كسبت كاس الاتحاد الأوروبي مع أندية من دولتين مختلفتين."
+        },
+        {
+          "en": "I won two league-and-cup doubles in England with a London club.",
+          "ar": "كسبت الدبل (الدوري والكاس) مرتين في إنجلترا مع نادي من لندن."
+        },
+        {
+          "en": "I finished as the Dutch league's top scorer three seasons in a row.",
+          "ar": "كنت هداف الدوري الهولندي ٣ مواسم ورا بعض."
+        },
+        {
+          "en": "My last-minute winner knocked Argentina out of a World Cup quarter-final, and my fear of flying earned me a famous nickname.",
+          "ar": "جوني في آخر دقيقة خرّج الأرجنتين من ربع نهائي كاس العالم، وخوفي من الطيارات عملّي لقب مشهور."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Frédéric Kanouté",
+        "ar": "فريدريك كانوتيه"
+      },
+      "aliases": [
+        "kanoute",
+        "freddie kanoute",
+        "fredi kanoute",
+        "كانوتيه",
+        "كانوتي"
+      ],
+      "nation": "MLI",
+      "pos": "FW",
+      "born": 1977,
+      "clubs": [
+        "Lyon",
+        "West Ham",
+        "Tottenham",
+        "Sevilla",
+        "Beijing Guoan"
+      ],
+      "tier": "legend",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and finished my career in Asia.",
+          "ar": "اتولدت في السبعينات وختمت مسيرتي في آسيا."
+        },
+        {
+          "en": "I played alongside Frank Lampard, Joe Cole, Robbie Keane, Michael Carrick, Dani Alves, Jesús Navas and Seydou Keita.",
+          "ar": "لعبت جنب فرانك لامبارد وجو كول وروبي كين ومايكل كاريك وداني ألفيش وخيسوس نافاس وسيدو كيتا."
+        },
+        {
+          "en": "I played for France at youth level before choosing my father's African homeland.",
+          "ar": "لعبت لمنتخبات فرنسا للشباب وبعدين اخترت بلد أبويا الأفريقي."
+        },
+        {
+          "en": "I won the UEFA Cup two years in a row.",
+          "ar": "كسبت كاس الاتحاد الأوروبي سنتين ورا بعض."
+        },
+        {
+          "en": "I scored in a UEFA Cup final win for an Andalusian club.",
+          "ar": "جبت جون في نهائي كاس الاتحاد الأوروبي كسبه نادي أندلسي."
+        },
+        {
+          "en": "In 2007 I became the first player born outside Africa to be named African Footballer of the Year.",
+          "ar": "سنة ٢٠٠٧ بقيت أول لاعب مولود برة أفريقيا ياخد جايزة أحسن لاعب في أفريقيا."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Mbark Boussoufa",
+        "ar": "مبارك بوصوفة"
+      },
+      "aliases": [
+        "boussoufa",
+        "بوصوفة",
+        "بوصوفه",
+        "مبارك بوصوفه"
+      ],
+      "nation": "MAR",
+      "pos": "MF",
+      "born": 1984,
+      "clubs": [
+        "Gent",
+        "Anderlecht",
+        "Anzhi",
+        "Lokomotiv Moscow",
+        "Al Jazira",
+        "Al Shabab",
+        "Al-Sailiya"
+      ],
+      "tier": "legend",
+      "clues": [
+        {
+          "en": "I was born in the 1980s in Europe, but I played international football for an African nation.",
+          "ar": "اتولدت في الثمانينات في أوروبا، بس لعبت دوليًا لمنتخب أفريقي."
+        },
+        {
+          "en": "I played alongside Romelu Lukaku, Lucas Biglia, Samuel Eto'o, Roberto Carlos, Lassana Diarra, Medhi Benatia and Hakim Ziyech.",
+          "ar": "لعبت جنب روميلو لوكاكو ولوكاس بيليا وصامويل إيتو وروبرتو كارلوس ولاسانا ديارا والمهدي بنعطية وحكيم زياش."
+        },
+        {
+          "en": "I've won the Belgian league and played at a World Cup.",
+          "ar": "كسبت الدوري البلجيكي ولعبت في كاس العالم."
+        },
+        {
+          "en": "I won the Belgian league and later played in Russia's top flight.",
+          "ar": "كسبت الدوري البلجيكي وبعدها لعبت في الدوري الروسي الممتاز."
+        },
+        {
+          "en": "I won Belgium's player-of-the-year award twice.",
+          "ar": "خدت جايزة أحسن لاعب في بلجيكا مرتين."
+        },
+        {
+          "en": "Born in Amsterdam, I won Belgium's Golden Shoe with both Gent and Anderlecht and played for the Atlas Lions at the 2018 World Cup.",
+          "ar": "اتولدت في أمستردام، وخدت الحذاء الذهبي البلجيكي مع جنت وأندرلخت، ولعبت مع أسود الأطلس في كاس العالم ٢٠١٨."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Mahamadou Diarra",
+        "ar": "محمدو ديارا"
+      },
+      "aliases": [
+        "diarra",
+        "djila",
+        "ديارا",
+        "محمادو ديارا",
+        "مامادو ديارا"
+      ],
+      "nation": "MLI",
+      "pos": "MF",
+      "born": 1981,
+      "clubs": [
+        "OFI Crete",
+        "Vitesse",
+        "Lyon",
+        "Real Madrid",
+        "Monaco",
+        "Fulham"
+      ],
+      "tier": "legend",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and played club football in five different countries.",
+          "ar": "اتولدت في الثمانينات ولعبت كورة أندية في ٥ دول مختلفة."
+        },
+        {
+          "en": "I played alongside Juninho Pernambucano, Michael Essien, Florent Malouda, Raúl, Fabio Cannavaro, Dimitar Berbatov and Seydou Keita.",
+          "ar": "لعبت جنب جونينيو بيرنامبوكانو ومايكل إيسيان وفلوران مالودا وراؤول وفابيو كانافارو وديميتار برباتوف وسيدو كيتا."
+        },
+        {
+          "en": "I've won league titles in both France and Spain.",
+          "ar": "كسبت الدوري في فرنسا وإسبانيا الاتنين."
+        },
+        {
+          "en": "I won league titles in France and Spain and also played in the Premier League.",
+          "ar": "كسبت الدوري في فرنسا وإسبانيا ولعبت كمان في الدوري الإنجليزي."
+        },
+        {
+          "en": "I won four French titles in a row before moving abroad.",
+          "ar": "كسبت الدوري الفرنسي ٤ مرات ورا بعض قبل ما أسيب فرنسا."
+        },
+        {
+          "en": "I captained Mali and moved from Lyon to Real Madrid in 2006.",
+          "ar": "كنت كابتن مالي واتنقلت من ليون لريال مدريد سنة ٢٠٠٦."
         }
       ]
     }

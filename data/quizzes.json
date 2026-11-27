@@ -293,6 +293,20 @@
       "items": [
         "African nations that played at the 2026 World Cup"
       ]
+    },
+    {
+      "id": "nameall-2026-11-27-1",
+      "date": "2026-11-27",
+      "items": [
+        "Teams Egypt beat at the 2010 Africa Cup of Nations"
+      ]
+    },
+    {
+      "id": "nameall-2026-11-27-2",
+      "date": "2026-11-27",
+      "items": [
+        "Teams Morocco played at the 2022 World Cup"
+      ]
     }
   ],
   "career": [
@@ -638,6 +652,24 @@
         "Bafétimbi Gomis",
         "Álvaro Negredo",
         "Klaas-Jan Huntelaar"
+      ]
+    },
+    {
+      "id": "career-2026-11-27-1",
+      "date": "2026-11-27",
+      "items": [
+        "Mesut Özil",
+        "Mostafa Mohamed",
+        "Rafael van der Vaart"
+      ]
+    },
+    {
+      "id": "career-2026-11-27-2",
+      "date": "2026-11-27",
+      "items": [
+        "Hakan Şükür",
+        "Luca Toni",
+        "Hakim Ziyech"
       ]
     }
   ],
@@ -1375,6 +1407,44 @@
         "Hany Ramzy joined Werder Bremen in 1994 from which Swiss club?"
       ],
       "level": "hard"
+    },
+    {
+      "id": "survival-2026-11-27-1",
+      "date": "2026-11-27",
+      "items": [
+        "Which Spain player hit the post with the first penalty of the 2022 World Cup shoot-out against Morocco?",
+        "Egypt beat South Africa 2–0 in the 1998 AFCON final in which city?",
+        "Hassan Shehata's Egypt won the 2006 AFCON final on penalties against which team?",
+        "Ahmed Hegazi left Ismaily for which Italian club in 2012?",
+        "Hany Ramzy left Werder Bremen in 1998 to join which Bundesliga club?",
+        "Who was Serie A's top scorer in 2005–06 with 31 goals?",
+        "Roy Makaay scored after about 10 seconds against which club in the 2006–07 Champions League?",
+        "Who scored Galatasaray's golden goal against Real Madrid in the 2000 UEFA Super Cup?",
+        "Who was La Liga's top scorer in 2001–02?",
+        "Whose golden goal sent Nigeria past Brazil in the 1996 Olympic semi-final?",
+        "Arsenal signed Robin van Persie in 2004 from which club?",
+        "Which team knocked Saudi Arabia out of the 1994 World Cup in the round of 16?"
+      ],
+      "level": "hard"
+    },
+    {
+      "id": "survival-2026-11-27-2",
+      "date": "2026-11-27",
+      "items": [
+        "Al Ahly lost the fifth-place match at the 2005 Club World Championship to which club?",
+        "TP Mazembe reached the 2010 Club World Cup final by beating which club in the semi-final?",
+        "Morocco topped their 1986 World Cup group by beating which team 3–1?",
+        "Iraq made their first World Cup appearance in which year?",
+        "How many Africa Cup of Nations titles did Essam El-Hadary win?",
+        "Which Moroccan club won the 2005 CAF Confederation Cup?",
+        "Didier Drogba left Chelsea in 2012 for which Chinese club?",
+        "Yaya Touré's first European club was which Belgian side?",
+        "Samuel Eto'o left Inter in 2011 for which club?",
+        "Real Madrid signed Mesut Özil in 2010 from which club?",
+        "Hakan Şükür left Galatasaray in 2000 to join which Italian club?",
+        "Al Ittihad won the 2004 AFC Champions League final against which club?"
+      ],
+      "level": "hard"
     }
   ],
   "mystery": [
@@ -1802,6 +1872,26 @@
         "Peter Crouch"
       ],
       "level": "pro"
+    },
+    {
+      "id": "mystery-2026-11-27-1",
+      "date": "2026-11-27",
+      "items": [
+        "Dani Alves",
+        "Bastian Schweinsteiger",
+        "Dennis Bergkamp"
+      ],
+      "level": "easy"
+    },
+    {
+      "id": "mystery-2026-11-27-2",
+      "date": "2026-11-27",
+      "items": [
+        "Frédéric Kanouté",
+        "Mbark Boussoufa",
+        "Mahamadou Diarra"
+      ],
+      "level": "legend"
     }
   ]
 }
