@@ -307,6 +307,20 @@
       "items": [
         "Teams Morocco played at the 2022 World Cup"
       ]
+    },
+    {
+      "id": "nameall-2026-11-28-1",
+      "date": "2026-11-28",
+      "items": [
+        "Clubs Hossam Ghaly played for"
+      ]
+    },
+    {
+      "id": "nameall-2026-11-28-2",
+      "date": "2026-11-28",
+      "items": [
+        "Liverpool goalscorers in Champions League finals from 2000 to 2025"
+      ]
     }
   ],
   "career": [
@@ -670,6 +684,24 @@
         "Hakan Şükür",
         "Luca Toni",
         "Hakim Ziyech"
+      ]
+    },
+    {
+      "id": "career-2026-11-28-1",
+      "date": "2026-11-28",
+      "items": [
+        "Patrick Mboma",
+        "Claudio Pizarro",
+        "Pablo Aimar"
+      ]
+    },
+    {
+      "id": "career-2026-11-28-2",
+      "date": "2026-11-28",
+      "items": [
+        "Ali Al-Habsi",
+        "Javier Saviola",
+        "Mario Gómez"
       ]
     }
   ],
@@ -1445,6 +1477,44 @@
         "Al Ittihad won the 2004 AFC Champions League final against which club?"
       ],
       "level": "hard"
+    },
+    {
+      "id": "survival-2026-11-28-1",
+      "date": "2026-11-28",
+      "items": [
+        "Whose mistake let Mohamed Aboutrika score the winner in the 2008 AFCON final?",
+        "Which team beat Egypt 6–1 in the first leg of the 2014 World Cup qualifying play-off?",
+        "Al Ahly beat which club 4–0 to win bronze at the 2021 Club World Cup?",
+        "Who coached Galatasaray to the 2000 UEFA Cup title?",
+        "Hossam Ghaly spent the 2013–14 season with which Belgian club?",
+        "Bafétimbi Gomis was the top scorer of the 2019 AFC Champions League with which club?",
+        "Who scored both goals in South Africa's 1996 AFCON final win over Tunisia?",
+        "Walid Regragui won the Moroccan league in 2016 with which club?",
+        "Porto beat which club in the 2011 Europa League final in Dublin?",
+        "Al Ahly signed Emam Ashour in 2023 from which club?",
+        "Ramadan Sobhi left Al Ahly for which English club in 2016?",
+        "TP Mazembe beat which Algerian club in the 2015 CAF Champions League final?"
+      ],
+      "level": "hard"
+    },
+    {
+      "id": "survival-2026-11-28-2",
+      "date": "2026-11-28",
+      "items": [
+        "Which country was originally awarded the 2019 AFCON before CAF moved it to Egypt?",
+        "Al Hilal lost the 2022 Club World Cup final 5–3 to which club?",
+        "Which club knocked Al Ahly out in the semi-final of the 2023 Club World Cup?",
+        "Al Ahli Saudi won the 2025 AFC Champions League Elite final against which club?",
+        "Bob Bradley coached which national team before taking the Egypt job in 2011?",
+        "Which club won the 2008–09 season, the first under the Saudi Professional League name?",
+        "Who coached Cameroon to the 2017 AFCON title?",
+        "Who headed Real Madrid's opener in the 2024 Champions League final?",
+        "Al Ahly signed Hussein El Shahat in 2019 from which club?",
+        "Mohamed Abdelmonem left Al Ahly in 2024 to join which French club?",
+        "Wydad Casablanca beat which club in the 2017 CAF Champions League final?",
+        "Which team knocked Morocco out of the 2023 AFCON in the round of 16?"
+      ],
+      "level": "hard"
     }
   ],
   "mystery": [
@@ -1892,6 +1962,26 @@
         "Mahamadou Diarra"
       ],
       "level": "legend"
+    },
+    {
+      "id": "mystery-2026-11-28-1",
+      "date": "2026-11-28",
+      "items": [
+        "Claude Makélélé",
+        "Michael Essien",
+        "Gennaro Gattuso"
+      ],
+      "level": "amateur"
+    },
+    {
+      "id": "mystery-2026-11-28-2",
+      "date": "2026-11-28",
+      "items": [
+        "Ahmed Hegazi",
+        "Ricardo Quaresma",
+        "Fernando Llorente"
+      ],
+      "level": "pro"
     }
   ]
 }

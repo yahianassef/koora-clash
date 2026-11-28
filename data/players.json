@@ -7786,6 +7786,311 @@
           "ar": "كنت كابتن مالي واتنقلت من ليون لريال مدريد سنة ٢٠٠٦."
         }
       ]
+    },
+    {
+      "name": {
+        "en": "Claude Makélélé",
+        "ar": "كلود ماكيليلي"
+      },
+      "aliases": [
+        "makelele",
+        "ماكيليلي",
+        "ماكاليلي"
+      ],
+      "nation": "FRA",
+      "pos": "MF",
+      "born": 1973,
+      "clubs": [
+        "Nantes",
+        "Marseille",
+        "Celta Vigo",
+        "Real Madrid",
+        "Chelsea",
+        "Paris Saint-Germain"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1970s in Africa, but I played for a European national team.",
+          "ar": "اتولدت في السبعينات في أفريقيا، بس لعبت لمنتخب أوروبي."
+        },
+        {
+          "en": "I played alongside Christian Karembeu, Aleksandr Mostovoi, Luís Figo, Raúl, Frank Lampard, Didier Drogba and Thierry Henry.",
+          "ar": "لعبت جنب كريستيان كاريمبو وألكسندر موستوفوي ولويس فيجو وراؤول وفرانك لامبارد وديدييه دروجبا وتييري هنري."
+        },
+        {
+          "en": "I won the league in both Spain and England.",
+          "ar": "كسبت الدوري في إسبانيا وإنجلترا الاتنين."
+        },
+        {
+          "en": "I won at least two league titles in Spain and at least two in England.",
+          "ar": "كسبت الدوري الإسباني مرتين على الأقل والإنجليزي مرتين على الأقل."
+        },
+        {
+          "en": "Besides two titles in each of Spain and England, I lifted the Champions League with the Spanish capital's giants.",
+          "ar": "غير لقبين في إسبانيا ولقبين في إنجلترا، كسبت دوري الأبطال مع عملاق العاصمة الإسبانية."
+        },
+        {
+          "en": "A whole defensive-midfield role is named after me.",
+          "ar": "فيه مركز كامل في وسط الملعب الدفاعي اتسمى على اسمي."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Michael Essien",
+        "ar": "مايكل إيسيان"
+      },
+      "aliases": [
+        "essien",
+        "the bison",
+        "إيسيان",
+        "ايسيان",
+        "الثور"
+      ],
+      "nation": "GHA",
+      "pos": "MF",
+      "born": 1982,
+      "clubs": [
+        "Bastia",
+        "Lyon",
+        "Chelsea",
+        "Real Madrid",
+        "AC Milan",
+        "Panathinaikos",
+        "Persib Bandung",
+        "Sabail"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1980s in West Africa and spent most of my career in Europe.",
+          "ar": "اتولدت في الثمانينات في غرب أفريقيا وقضيت أغلب مسيرتي في أوروبا."
+        },
+        {
+          "en": "I played alongside Juninho Pernambucano, Frank Lampard, Arjen Robben, Cristiano Ronaldo, Mesut Özil, Fernando Torres and Asamoah Gyan.",
+          "ar": "لعبت جنب جونينيو بيرنامبوكانو وفرانك لامبارد وآريين روبن وكريستيانو رونالدو ومسعود أوزيل وفرناندو توريس وأسامواه جيان."
+        },
+        {
+          "en": "I'm an African who won both the Champions League and the Premier League.",
+          "ar": "أنا أفريقي وكسبت دوري الأبطال والدوري الإنجليزي."
+        },
+        {
+          "en": "I'm a West African who won the Premier League, the FA Cup and the Champions League with the same club.",
+          "ar": "أنا من غرب أفريقيا وكسبت الدوري الإنجليزي وكاس إنجلترا ودوري الأبطال مع نفس النادي."
+        },
+        {
+          "en": "I won the league in France and the Champions League with a London club.",
+          "ar": "كسبت الدوري الفرنسي ودوري الأبطال مع نادي من لندن."
+        },
+        {
+          "en": "They called me 'the Bison', and in 2005 I became the most expensive African player ever.",
+          "ar": "كانوا بيسموني 'الثور'، وسنة ٢٠٠٥ بقيت أغلى لاعب أفريقي في التاريخ."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Gennaro Gattuso",
+        "ar": "جينارو جاتوزو"
+      },
+      "aliases": [
+        "gattuso",
+        "ringhio",
+        "جاتوزو",
+        "غاتوزو",
+        "رينجيو"
+      ],
+      "nation": "ITA",
+      "pos": "MF",
+      "born": 1978,
+      "clubs": [
+        "Perugia",
+        "Rangers",
+        "Salernitana",
+        "AC Milan",
+        "Sion"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and played club football in three different countries.",
+          "ar": "اتولدت في السبعينات ولعبت كورة أندية في ٣ دول مختلفة."
+        },
+        {
+          "en": "I played alongside Paul Gascoigne, Brian Laudrup, Marco Di Vaio, Kaká, Andriy Shevchenko, Clarence Seedorf and Francesco Totti.",
+          "ar": "لعبت جنب بول جاسكوين وبريان لاودروب وماركو دي فايو وكاكا وأندريه شيفتشينكو وكلارنس سيدورف وفرانشيسكو توتي."
+        },
+        {
+          "en": "I won the World Cup and lifted the Champions League with a Serie A club.",
+          "ar": "كسبت كاس العالم وكسبت دوري الأبطال مع نادي إيطالي."
+        },
+        {
+          "en": "I won the World Cup and two Champions Leagues with the same Italian club.",
+          "ar": "كسبت كاس العالم ودوري الأبطال مرتين مع نفس النادي الإيطالي."
+        },
+        {
+          "en": "I won the 2006 World Cup and two Champions Leagues.",
+          "ar": "كسبت كاس العالم ٢٠٠٦ ودوري الأبطال مرتين."
+        },
+        {
+          "en": "They nicknamed me 'Ringhio' — the Snarl — and as a teenager I left Italy to play in Glasgow.",
+          "ar": "كانوا بيسموني 'رينجيو' يعني الزمجرة، ووأنا لسه صغير سبت إيطاليا ورحت ألعب في جلاسكو."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Ahmed Hegazi",
+        "ar": "أحمد حجازي"
+      },
+      "aliases": [
+        "hegazi",
+        "hegazy",
+        "حجازي"
+      ],
+      "nation": "EGY",
+      "pos": "DF",
+      "born": 1991,
+      "clubs": [
+        "Ismaily",
+        "Fiorentina",
+        "Perugia",
+        "Al Ahly",
+        "West Brom",
+        "Al Ittihad",
+        "Neom"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1990s and played club football in Africa, Europe and Asia.",
+          "ar": "اتولدت في التسعينات ولعبت كورة أندية في أفريقيا وأوروبا وآسيا."
+        },
+        {
+          "en": "I played alongside Juan Cuadrado, Mario Gómez, Abdallah El Said, Salomón Rondón, Karim Benzema, N'Golo Kanté and Mohamed Salah.",
+          "ar": "لعبت جنب خوان كوادرادو وماريو جوميز وعبد الله السعيد وسالومون روندون وكريم بنزيما ونجولو كانتي ومحمد صلاح."
+        },
+        {
+          "en": "I'm an Egyptian who played in the Premier League.",
+          "ar": "أنا مصري ولعبت في الدوري الإنجليزي."
+        },
+        {
+          "en": "I'm an Egyptian who played in the Premier League and at a World Cup.",
+          "ar": "أنا مصري ولعبت في الدوري الإنجليزي وفي كاس العالم."
+        },
+        {
+          "en": "I've played in Serie A, the Premier League and the Saudi Pro League.",
+          "ar": "لعبت في الدوري الإيطالي والإنجليزي ودوري روشن السعودي."
+        },
+        {
+          "en": "In 2017 I swapped Cairo's Red Giants for the Baggies of the West Midlands.",
+          "ar": "سنة ٢٠١٧ سبت المارد الأحمر في القاهرة ورحت للباجيز في ويست ميدلاندز."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Ricardo Quaresma",
+        "ar": "ريكاردو كواريزما"
+      },
+      "aliases": [
+        "quaresma",
+        "كواريزما",
+        "كواريسما"
+      ],
+      "nation": "POR",
+      "pos": "FW",
+      "born": 1983,
+      "clubs": [
+        "Sporting CP",
+        "Barcelona",
+        "Porto",
+        "Inter",
+        "Chelsea",
+        "Beşiktaş",
+        "Shabab Al Ahli",
+        "Kasımpaşa",
+        "Vitória Guimarães"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and my career took me through Europe and the Middle East.",
+          "ar": "اتولدت في الثمانينات ومسيرتي لفّت بيا أوروبا والشرق الأوسط."
+        },
+        {
+          "en": "I played alongside Ronaldinho, Xavi, Lisandro López, Zlatan Ibrahimović, Samuel Eto'o, Frank Lampard and Guti.",
+          "ar": "لعبت جنب رونالدينيو وتشافي وليساندرو لوبيز وزلاتان إبراهيموفيتش وصامويل إيتو وفرانك لامبارد وجوتي."
+        },
+        {
+          "en": "I won the Champions League and league titles in three different countries.",
+          "ar": "كسبت دوري الأبطال والدوري في ٣ دول مختلفة."
+        },
+        {
+          "en": "I was in my country's squad that won Euro 2016, and I've also won the Champions League.",
+          "ar": "كنت في قايمة منتخب بلدي اللي كسب يورو ٢٠١٦، وكسبت كمان دوري الأبطال."
+        },
+        {
+          "en": "I've won both the Champions League and the Turkish league.",
+          "ar": "كسبت دوري الأبطال والدوري التركي."
+        },
+        {
+          "en": "My trademark was the trivela — crossing and shooting with the outside of my right foot.",
+          "ar": "علامتي المميزة كانت التريفيلا، العرضيات والشوطات بوش الرجل اليمين الخارجي."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Fernando Llorente",
+        "ar": "فرناندو يورنتي"
+      },
+      "aliases": [
+        "llorente",
+        "يورنتي",
+        "يورينتي"
+      ],
+      "nation": "ESP",
+      "pos": "FW",
+      "born": 1985,
+      "clubs": [
+        "Athletic Bilbao",
+        "Juventus",
+        "Sevilla",
+        "Swansea City",
+        "Tottenham",
+        "Napoli",
+        "Udinese",
+        "Eibar"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and played in Spain, Italy and England.",
+          "ar": "اتولدت في الثمانينات ولعبت في إسبانيا وإيطاليا وإنجلترا."
+        },
+        {
+          "en": "I played alongside Ander Herrera, Andrea Pirlo, Carlos Tevez, Kevin Gameiro, Gylfi Sigurðsson, Harry Kane and Xavi.",
+          "ar": "لعبت جنب أندير هيريرا وأندريا بيرلو وكارلوس تيفيز وكيفن جاميرو وجيلفي سيجوردسون وهاري كين وتشافي."
+        },
+        {
+          "en": "I won the World Cup, the European Championship and Serie A.",
+          "ar": "كسبت كاس العالم وبطولة أوروبا والدوري الإيطالي."
+        },
+        {
+          "en": "I won the World Cup, the European Championship and the Europa League.",
+          "ar": "كسبت كاس العالم وبطولة أوروبا والدوري الأوروبي."
+        },
+        {
+          "en": "I'm a world champion who has also won the Europa League and played in a Champions League final.",
+          "ar": "أنا بطل عالم وكسبت الدوري الأوروبي ولعبت نهائي دوري أبطال."
+        },
+        {
+          "en": "My late goal at the Etihad in 2019 sent a North London side into the Champions League semi-finals.",
+          "ar": "جولي المتأخر في الاتحاد سنة ٢٠١٩ وصّل فريق من شمال لندن لنص نهائي دوري الأبطال."
+        }
+      ]
     }
   ]
 }
