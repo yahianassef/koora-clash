@@ -8091,6 +8091,301 @@
           "ar": "جولي المتأخر في الاتحاد سنة ٢٠١٩ وصّل فريق من شمال لندن لنص نهائي دوري الأبطال."
         }
       ]
+    },
+    {
+      "name": {
+        "en": "Paul Scholes",
+        "ar": "بول سكولز"
+      },
+      "aliases": [
+        "scholes",
+        "سكولز",
+        "سكولز بول"
+      ],
+      "nation": "ENG",
+      "pos": "MF",
+      "born": 1974,
+      "clubs": [
+        "Manchester United"
+      ],
+      "tier": "easy",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and played my entire club career in England.",
+          "ar": "اتولدت في السبعينات ولعبت مسيرتي كلها مع الأندية في إنجلترا."
+        },
+        {
+          "en": "I played alongside Eric Cantona, Ruud van Nistelrooy, Cristiano Ronaldo, Wayne Rooney, Michael Owen, Alan Shearer and Frank Lampard.",
+          "ar": "لعبت جنب إيريك كانتونا ورود فان نيستلروي وكريستيانو رونالدو وواين روني ومايكل أوين وآلان شيرر وفرانك لامبارد."
+        },
+        {
+          "en": "I won the Champions League and played at two World Cups for my country.",
+          "ar": "كسبت دوري الأبطال ولعبت كاسين عالم مع منتخب بلدي."
+        },
+        {
+          "en": "I won the 1999 treble and then played at Euro 2000.",
+          "ar": "كسبت الثلاثية سنة ١٩٩٩ وبعدها لعبت يورو ٢٠٠٠."
+        },
+        {
+          "en": "I'm an English midfielder with two Champions League winner's medals.",
+          "ar": "أنا لاعب وسط إنجليزي معايا ميداليتين دوري أبطال."
+        },
+        {
+          "en": "I missed the 1999 Champions League final through suspension, then my long-range strike against Barcelona sent my side to the 2008 final.",
+          "ar": "غبت عن نهائي دوري الأبطال ١٩٩٩ بسبب الإيقاف، وبعدها تسديدتي البعيدة قدام برشلونة وصّلت فريقي لنهائي ٢٠٠٨."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Roberto Baggio",
+        "ar": "روبرتو باجيو"
+      },
+      "aliases": [
+        "baggio",
+        "باجيو",
+        "روبيرتو باجيو"
+      ],
+      "nation": "ITA",
+      "pos": "FW",
+      "born": 1967,
+      "clubs": [
+        "Vicenza",
+        "Fiorentina",
+        "Juventus",
+        "AC Milan",
+        "Bologna",
+        "Inter",
+        "Brescia"
+      ],
+      "tier": "easy",
+      "clues": [
+        {
+          "en": "I was born in the 1960s and played my entire club career in one country.",
+          "ar": "اتولدت في الستينات ولعبت مسيرتي كلها مع الأندية في بلد واحد."
+        },
+        {
+          "en": "I played alongside Gianluca Vialli, Alessandro Del Piero, George Weah, Paolo Maldini, Ronaldo Nazário, Pep Guardiola and Franco Baresi.",
+          "ar": "لعبت جنب جيانلوكا فيالي وأليساندرو ديل بييرو وجورج وياه وباولو مالديني ورونالدو نازاريو وبيب جوارديولا وفرانكو باريزي."
+        },
+        {
+          "en": "I won Serie A with two different clubs and played in a World Cup final.",
+          "ar": "كسبت الدوري الإيطالي مع ناديين مختلفين ولعبت نهائي كاس عالم."
+        },
+        {
+          "en": "I've won both the Ballon d'Or and the UEFA Cup.",
+          "ar": "كسبت الكورة الذهبية وكاس الاتحاد الأوروبي."
+        },
+        {
+          "en": "I won the Ballon d'Or in the 1990s while playing in Serie A.",
+          "ar": "كسبت الكورة الذهبية في التسعينات وأنا بلعب في الدوري الإيطالي."
+        },
+        {
+          "en": "They called me 'the Divine Ponytail', and I missed the decisive penalty of the 1994 World Cup final shootout.",
+          "ar": "كانوا بيسموني \"ذيل الحصان الإلهي\"، وضيعت ضربة الجزاء الحاسمة في نهائي كاس العالم ١٩٩٤."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Alessandro Nesta",
+        "ar": "أليساندرو نيستا"
+      },
+      "aliases": [
+        "nesta",
+        "نيستا"
+      ],
+      "nation": "ITA",
+      "pos": "DF",
+      "born": 1976,
+      "clubs": [
+        "Lazio",
+        "AC Milan",
+        "Montreal Impact",
+        "Chennaiyin"
+      ],
+      "tier": "easy",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and played club football on three continents.",
+          "ar": "اتولدت في السبعينات ولعبت مع أندية في تلات قارات."
+        },
+        {
+          "en": "I played alongside Pavel Nedvěd, Juan Sebastián Verón, Kaká, Andriy Shevchenko, Zlatan Ibrahimović, Marco Di Vaio and Francesco Totti.",
+          "ar": "لعبت جنب بافيل نيدفيد وخوان سيباستيان فيرون وكاكا وأندريه شيفتشينكو وزلاتان إبراهيموفيتش وماركو دي فايو وفرانشيسكو توتي."
+        },
+        {
+          "en": "I'm an Italian World Cup winner who also won the Champions League.",
+          "ar": "أنا بطل عالم إيطالي وكسبت دوري الأبطال كمان."
+        },
+        {
+          "en": "I won the Champions League twice with the same club, beating Juventus in one final and Liverpool in the other.",
+          "ar": "كسبت دوري الأبطال مرتين مع نفس النادي، مرة على يوفنتوس ومرة على ليفربول."
+        },
+        {
+          "en": "I'm a world champion with two Champions League titles, and I won Serie A with two different clubs.",
+          "ar": "أنا بطل عالم ومعايا لقبين دوري أبطال، وكسبت الدوري الإيطالي مع ناديين مختلفين."
+        },
+        {
+          "en": "I captained my boyhood club in Rome to the 2000 league title, and I finished my career in Montreal and Chennai.",
+          "ar": "كنت كابتن نادي طفولتي في روما لما كسب الدوري سنة ٢٠٠٠، وختمت مسيرتي في مونتريال وتشيناي."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Kevin Phillips",
+        "ar": "كيفن فيليبس"
+      },
+      "aliases": [
+        "phillips",
+        "فيليبس",
+        "سوبر كيف"
+      ],
+      "nation": "ENG",
+      "pos": "FW",
+      "born": 1973,
+      "clubs": [
+        "Watford",
+        "Sunderland",
+        "Southampton",
+        "Aston Villa",
+        "West Brom",
+        "Birmingham City",
+        "Blackpool",
+        "Crystal Palace",
+        "Leicester City"
+      ],
+      "tier": "legend",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and played my whole career in England.",
+          "ar": "اتولدت في السبعينات ولعبت مسيرتي كلها في إنجلترا."
+        },
+        {
+          "en": "I played alongside Niall Quinn, James Beattie, Gareth Barry, Joe Hart, Wilfried Zaha, David Beckham and Michael Owen.",
+          "ar": "لعبت جنب نايل كوين وجيمس بيتي وجاريث باري وجو هارت وويلفريد زاها وديفيد بيكهام ومايكل أوين."
+        },
+        {
+          "en": "I've won England's second tier more than once and was in my country's squad at a European Championship.",
+          "ar": "كسبت الدرجة التانية في إنجلترا أكتر من مرة وكنت في قايمة منتخب بلدي في بطولة أمم أوروبا."
+        },
+        {
+          "en": "I won England's second-tier title with three different clubs.",
+          "ar": "كسبت لقب الدرجة التانية في إنجلترا مع تلات أندية مختلفة."
+        },
+        {
+          "en": "I was the top flight's top scorer in my very first season in it.",
+          "ar": "كنت هداف الدوري الممتاز في أول موسم ليا فيه."
+        },
+        {
+          "en": "In 1999–2000 I was Europe's top league scorer with 30 goals for a newly promoted Wearside club, and at 39 I won a Wembley play-off final with an extra-time penalty.",
+          "ar": "في موسم ١٩٩٩–٢٠٠٠ كنت هداف أوروبا بـ٣٠ جول مع نادي صاعد جديد من منطقة وير، وفي سن ٣٩ كسبت نهائي ملحق الصعود في ويمبلي بضربة جزاء في الوقت الإضافي."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Santiago Solari",
+        "ar": "سانتياجو سولاري"
+      },
+      "aliases": [
+        "solari",
+        "سولاري",
+        "santi solari"
+      ],
+      "nation": "ARG",
+      "pos": "MF",
+      "born": 1976,
+      "clubs": [
+        "River Plate",
+        "Atlético Madrid",
+        "Real Madrid",
+        "Inter",
+        "San Lorenzo",
+        "Atlante",
+        "Peñarol"
+      ],
+      "tier": "legend",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and played club football in five different countries.",
+          "ar": "اتولدت في السبعينات ولعبت مع أندية في خمس دول مختلفة."
+        },
+        {
+          "en": "I played alongside Enzo Francescoli, Marcelo Gallardo, Jimmy Floyd Hasselbaink, Zinedine Zidane, Luís Figo, Zlatan Ibrahimović and Javier Zanetti.",
+          "ar": "لعبت جنب إنزو فرانشيسكولي ومارسيلو جاياردو وجيمي فلويد هاسلبينك وزين الدين زيدان ولويس فيجو وزلاتان إبراهيموفيتش وخافيير زانيتي."
+        },
+        {
+          "en": "I won the Champions League with a famous Spanish club and later won Serie A.",
+          "ar": "كسبت دوري الأبطال مع نادي إسباني كبير وبعدها كسبت الدوري الإيطالي."
+        },
+        {
+          "en": "I've won league titles in Argentina, Spain and Italy.",
+          "ar": "كسبت الدوري في الأرجنتين وإسبانيا وإيطاليا."
+        },
+        {
+          "en": "As a player I won the Champions League; as a head coach I won the Club World Cup.",
+          "ar": "كلاعب كسبت دوري الأبطال، وكمدرب كسبت كاس العالم للأندية."
+        },
+        {
+          "en": "I took over as Real Madrid coach from Julen Lopetegui in 2018 and won the Club World Cup weeks later.",
+          "ar": "مسكت تدريب ريال مدريد بعد جولين لوبيتيجي سنة ٢٠١٨ وكسبت كاس العالم للأندية بعدها بأسابيع."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Adel Taarabt",
+        "ar": "عادل تاعرابت"
+      },
+      "aliases": [
+        "taarabt",
+        "تاعرابت",
+        "تعرابت",
+        "عادل تعرابت"
+      ],
+      "nation": "MAR",
+      "pos": "MF",
+      "born": 1989,
+      "clubs": [
+        "Lens",
+        "Tottenham",
+        "Queens Park Rangers",
+        "Fulham",
+        "AC Milan",
+        "Benfica",
+        "Genoa",
+        "Al-Nasr",
+        "Sharjah"
+      ],
+      "tier": "legend",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and played club football in five different countries.",
+          "ar": "اتولدت في الثمانينات ولعبت مع أندية في خمس دول مختلفة."
+        },
+        {
+          "en": "I played alongside Gareth Bale, Luka Modrić, Joey Barton, Kaká, Jonas, Mehdi Benatia and Younès Belhanda.",
+          "ar": "لعبت جنب جاريث بيل ولوكا مودريتش وجوي بارتون وكاكا وجوناس والمهدي بنعطية ويونس بلهندة."
+        },
+        {
+          "en": "I played in the Premier League for three different London clubs.",
+          "ar": "لعبت في الدوري الإنجليزي لتلات أندية مختلفة من لندن."
+        },
+        {
+          "en": "I've played for clubs in England, Italy, Portugal and the UAE.",
+          "ar": "لعبت لأندية في إنجلترا وإيطاليا والبرتغال والإمارات."
+        },
+        {
+          "en": "I won England's second-tier title and was named the division's Player of the Year in the same season.",
+          "ar": "كسبت لقب الدرجة التانية في إنجلترا واتختارت أحسن لاعب فيها في نفس الموسم."
+        },
+        {
+          "en": "Neil Warnock made me captain, and this Moroccan playmaker led a West London side to the 2010–11 second-tier title.",
+          "ar": "نيل وارنوك خلاني كابتن، وأنا صانع الألعاب المغربي قدت فريق من غرب لندن للقب الدرجة التانية موسم ٢٠١٠–١١."
+        }
+      ]
     }
   ]
 }

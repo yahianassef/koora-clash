@@ -321,6 +321,20 @@
       "items": [
         "Liverpool goalscorers in Champions League finals from 2000 to 2025"
       ]
+    },
+    {
+      "id": "nameall-2026-11-30-1",
+      "date": "2026-11-30",
+      "items": [
+        "Clubs that won a European Cup / Champions League final on penalties"
+      ]
+    },
+    {
+      "id": "nameall-2026-11-30-2",
+      "date": "2026-11-30",
+      "items": [
+        "Clubs that won the AFC Champions League (incl. Elite) from 2003 to 2025"
+      ]
     }
   ],
   "career": [
@@ -702,6 +716,24 @@
         "Ali Al-Habsi",
         "Javier Saviola",
         "Mario Gómez"
+      ]
+    },
+    {
+      "id": "career-2026-11-30-1",
+      "date": "2026-11-30",
+      "items": [
+        "Gabriel Batistuta",
+        "Madjid Bougherra",
+        "Ivan Rakitić"
+      ]
+    },
+    {
+      "id": "career-2026-11-30-2",
+      "date": "2026-11-30",
+      "items": [
+        "Henrik Larsson",
+        "Lassana Diarra",
+        "Emmanuel Amunike"
       ]
     }
   ],
@@ -1515,6 +1547,44 @@
         "Which team knocked Morocco out of the 2023 AFCON in the round of 16?"
       ],
       "level": "hard"
+    },
+    {
+      "id": "survival-2026-11-30-1",
+      "date": "2026-11-30",
+      "items": [
+        "Which goalkeeper saved all four Barcelona penalties in the 1986 European Cup final shootout?",
+        "Who headed Chelsea's stoppage-time winner in the 2013 Europa League final?",
+        "Who scored Liverpool's goal in their 3–1 defeat to Sevilla in the 2016 Europa League final?",
+        "Which Dutch club signed Luis Suárez from Nacional in 2006?",
+        "Gabriel Batistuta won his only Serie A title in which season?",
+        "Gabriel Batistuta ended his career in Qatar with which club?",
+        "Henrik Larsson won Europe's Golden Shoe with Celtic in which season?",
+        "Which substitute set up both of Barcelona's goals in the 2006 Champions League final?",
+        "Raja Casablanca won the first CAF Champions League in 1997 by beating which club on penalties?",
+        "Which Portuguese coach led Al Ahly to the 2001 CAF Champions League title?",
+        "Egypt opened the 2006 AFCON on home soil with a 3–0 win over which team?",
+        "Yasser Al-Qahtani was named AFC Asian Footballer of the Year in which year?"
+      ],
+      "level": "hard"
+    },
+    {
+      "id": "survival-2026-11-30-2",
+      "date": "2026-11-30",
+      "items": [
+        "How many league goals did Kevin Phillips score to win Europe's Golden Shoe in 1999–2000?",
+        "Who scored Brazil's stoppage-time equaliser against Argentina in the 2004 Copa América final?",
+        "São Paulo beat which club in the 2005 Copa Libertadores final?",
+        "Internacional won the 2006 Copa Libertadores by beating which club in the final?",
+        "Which club won the 2003 Copa Libertadores, beating Santos in the final?",
+        "Who scored Ghana's extra-time winner against the USA at the 2010 World Cup?",
+        "Who scored Barcelona's opening goal in the 2015 Champions League final against Juventus?",
+        "Who headed Atlético Madrid's goal in the 2014 Champions League final?",
+        "Emmanuel Amunike moved to Sporting CP in 1994 from which club?",
+        "Madjid Bougherra left Rangers in 2011 for which Qatari club, winning the league in his first season?",
+        "Ivan Rakitić played in Saudi Arabia in 2024 for which club?",
+        "Lassana Diarra played in the UAE in 2017 for which club?"
+      ],
+      "level": "hard"
     }
   ],
   "mystery": [
@@ -1982,6 +2052,26 @@
         "Fernando Llorente"
       ],
       "level": "pro"
+    },
+    {
+      "id": "mystery-2026-11-30-1",
+      "date": "2026-11-30",
+      "items": [
+        "Paul Scholes",
+        "Roberto Baggio",
+        "Alessandro Nesta"
+      ],
+      "level": "easy"
+    },
+    {
+      "id": "mystery-2026-11-30-2",
+      "date": "2026-11-30",
+      "items": [
+        "Kevin Phillips",
+        "Santiago Solari",
+        "Adel Taarabt"
+      ],
+      "level": "legend"
     }
   ]
 }
