@@ -219,6 +219,11 @@
       "en": "Mali",
       "ar": "مالي",
       "continent": "africa"
+    },
+    "BIH": {
+      "en": "Bosnia and Herzegovina",
+      "ar": "البوسنة والهرسك",
+      "continent": "europe"
     }
   },
   "players": [
@@ -8384,6 +8389,325 @@
         {
           "en": "Neil Warnock made me captain, and this Moroccan playmaker led a West London side to the 2010–11 second-tier title.",
           "ar": "نيل وارنوك خلاني كابتن، وأنا صانع الألعاب المغربي قدت فريق من غرب لندن للقب الدرجة التانية موسم ٢٠١٠–١١."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Olivier Giroud",
+        "ar": "أوليفييه جيرو"
+      },
+      "aliases": [
+        "giroud",
+        "جيرو",
+        "اوليفييه جيرو"
+      ],
+      "nation": "FRA",
+      "pos": "FW",
+      "born": 1986,
+      "clubs": [
+        "Grenoble",
+        "Istres",
+        "Tours",
+        "Montpellier",
+        "Arsenal",
+        "Chelsea",
+        "AC Milan",
+        "Los Angeles FC",
+        "Lille"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and didn't play top-flight football until I was 23.",
+          "ar": "اتولدت في الثمانينات وماللعبتش في دوري درجة أولى غير وأنا عندي ٢٣ سنة."
+        },
+        {
+          "en": "I played alongside Mesut Özil, Santi Cazorla, Eden Hazard, Jorginho, Zlatan Ibrahimović, Rafael Leão and Hugo Lloris.",
+          "ar": "لعبت جنب مسعود أوزيل وسانتي كازورلا وإدين هازارد وجورجينيو وزلاتان إبراهيموفيتش ورافاييل لياو وهوجو لوريس."
+        },
+        {
+          "en": "I'm a World Cup winner who lifted the FA Cup more than once.",
+          "ar": "أنا بطل كأس عالم ورفعت كأس الاتحاد الإنجليزي أكتر من مرة."
+        },
+        {
+          "en": "I've won the World Cup, the Champions League and the Europa League.",
+          "ar": "كسبت كأس العالم ودوري الأبطال والدوري الأوروبي."
+        },
+        {
+          "en": "I've won league titles in France and Italy, and I'm a World Cup winner.",
+          "ar": "كسبت الدوري في فرنسا وفي إيطاليا، وكمان بطل كأس عالم."
+        },
+        {
+          "en": "I won the Puskás award for a scorpion kick, and I retired from international football as France's all-time top scorer.",
+          "ar": "كسبت جايزة بوشكاش بضربة العقرب، واعتزلت دوليًا وأنا الهداف التاريخي لفرنسا."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Carlos Tevez",
+        "ar": "كارلوس تيفيز"
+      },
+      "aliases": [
+        "tevez",
+        "تيفيز",
+        "تيفيس",
+        "carlitos"
+      ],
+      "nation": "ARG",
+      "pos": "FW",
+      "born": 1984,
+      "clubs": [
+        "Boca Juniors",
+        "Corinthians",
+        "West Ham",
+        "Manchester United",
+        "Manchester City",
+        "Juventus",
+        "Shanghai Shenhua"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and played club football on three different continents.",
+          "ar": "اتولدت في الثمانينات ولعبت لأندية في تلات قارات مختلفة."
+        },
+        {
+          "en": "I played alongside Juan Román Riquelme, Wayne Rooney, Paul Scholes, Yaya Touré, Vincent Kompany, Andrea Pirlo and Lionel Messi.",
+          "ar": "لعبت جنب خوان رومان ريكيلمي وواين روني وبول سكولز ويايا توريه وفينسنت كومباني وأندريا بيرلو وليونيل ميسي."
+        },
+        {
+          "en": "I've won the Premier League with two different clubs.",
+          "ar": "كسبت الدوري الإنجليزي مع ناديين مختلفين."
+        },
+        {
+          "en": "I've won league titles in four different countries.",
+          "ar": "كسبت الدوري في أربع دول مختلفة."
+        },
+        {
+          "en": "I won an Olympic gold medal and later the Premier League.",
+          "ar": "كسبت دهبية الأولمبياد وبعدها كسبت الدوري الإنجليزي."
+        },
+        {
+          "en": "I grew up in Fuerte Apache, and after crossing the city I was the face of the 'Welcome to Manchester' billboard.",
+          "ar": "اتربيت في فويرتي أباتشي، ولما عديت للجار التاني بقيت صورتي على لافتة «أهلًا بيك في مانشستر»."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Ashley Cole",
+        "ar": "آشلي كول"
+      },
+      "aliases": [
+        "cole",
+        "ashley",
+        "كول",
+        "اشلي كول"
+      ],
+      "nation": "ENG",
+      "pos": "DF",
+      "born": 1980,
+      "clubs": [
+        "Arsenal",
+        "Crystal Palace",
+        "Chelsea",
+        "Roma",
+        "LA Galaxy",
+        "Derby County"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and ended my career in England's second tier.",
+          "ar": "اتولدت في الثمانينات وختمت مسيرتي في الدرجة التانية في إنجلترا."
+        },
+        {
+          "en": "I played alongside Thierry Henry, Patrick Vieira, Frank Lampard, Didier Drogba, Francesco Totti, Steven Gerrard and Wayne Rooney.",
+          "ar": "لعبت جنب تييري هنري وباتريك فييرا وفرانك لامبارد وديدييه دروجبا وفرانشيسكو توتي وستيفن جيرارد وواين روني."
+        },
+        {
+          "en": "I won the Champions League and the Europa League in back-to-back seasons.",
+          "ar": "كسبت دوري الأبطال والدوري الأوروبي في موسمين ورا بعض."
+        },
+        {
+          "en": "I've won the FA Cup with two different London clubs.",
+          "ar": "كسبت كأس الاتحاد الإنجليزي مع ناديين مختلفين من لندن."
+        },
+        {
+          "en": "I won Europe's top club trophy, earned more than 100 England caps and played in MLS.",
+          "ar": "كسبت أكبر بطولة أندية في أوروبا، ولعبت أكتر من ١٠٠ ماتش لإنجلترا، ولعبت في الدوري الأمريكي."
+        },
+        {
+          "en": "I hold the record for FA Cup wins as a player: seven.",
+          "ar": "صاحب الرقم القياسي في عدد مرات الفوز بكأس الاتحاد الإنجليزي كلاعب: سبع مرات."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Edin Džeko",
+        "ar": "إدين دجيكو"
+      },
+      "aliases": [
+        "dzeko",
+        "džeko",
+        "edin",
+        "دجيكو",
+        "جيكو",
+        "ادين دجيكو"
+      ],
+      "nation": "BIH",
+      "pos": "FW",
+      "born": 1986,
+      "clubs": [
+        "Željezničar",
+        "Teplice",
+        "Ústí nad Labem",
+        "Wolfsburg",
+        "Manchester City",
+        "Roma",
+        "Inter",
+        "Fenerbahçe",
+        "Fiorentina",
+        "Schalke"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and have played club football in six different countries.",
+          "ar": "اتولدت في الثمانينات ولعبت لأندية في ست دول مختلفة."
+        },
+        {
+          "en": "I played alongside Grafite, Yaya Touré, Sergio Agüero, Francesco Totti, Mohamed Salah, Lautaro Martínez and Miralem Pjanić.",
+          "ar": "لعبت جنب جرافيتي ويايا توريه وسيرجيو أجويرو وفرانشيسكو توتي ومحمد صلاح ولاوتارو مارتينيز وميراليم بيانيتش."
+        },
+        {
+          "en": "I've won league titles in Germany and England.",
+          "ar": "كسبت الدوري في ألمانيا وفي إنجلترا."
+        },
+        {
+          "en": "I've been the top scorer of two different big-five European leagues.",
+          "ar": "كنت هداف دوريين مختلفين من الدوريات الخمسة الكبار في أوروبا."
+        },
+        {
+          "en": "I've won the Premier League and the Coppa Italia.",
+          "ar": "كسبت الدوري الإنجليزي وكأس إيطاليا."
+        },
+        {
+          "en": "I scored the stoppage-time equaliser just before the Premier League's most famous title-winning goal, and I'm my country's all-time top scorer.",
+          "ar": "جبت جون التعادل في الوقت بدل الضايع قبل أشهر جون حسم دوري في تاريخ البريميرليج على طول، وأنا الهداف التاريخي لبلدي."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Mario Mandžukić",
+        "ar": "ماريو ماندزوكيتش"
+      },
+      "aliases": [
+        "mandzukic",
+        "mandžukić",
+        "mandzo",
+        "ماندزوكيتش",
+        "ماندزوكيش",
+        "ماندجوكيتش"
+      ],
+      "nation": "CRO",
+      "pos": "FW",
+      "born": 1986,
+      "clubs": [
+        "Marsonia",
+        "NK Zagreb",
+        "Dinamo Zagreb",
+        "Wolfsburg",
+        "Bayern Munich",
+        "Atlético Madrid",
+        "Juventus",
+        "Al-Duhail",
+        "AC Milan"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and played club football in five different countries.",
+          "ar": "اتولدت في الثمانينات ولعبت لأندية في خمس دول مختلفة."
+        },
+        {
+          "en": "I played alongside Luka Modrić, Mario Gómez, Arjen Robben, Antoine Griezmann, Cristiano Ronaldo, Zlatan Ibrahimović and Ivan Rakitić.",
+          "ar": "لعبت جنب لوكا مودريتش وماريو جوميز وآريين روبن وأنطوان جريزمان وكريستيانو رونالدو وزلاتان إبراهيموفيتش وإيفان راكيتيتش."
+        },
+        {
+          "en": "I've won league titles in Germany and Italy.",
+          "ar": "كسبت الدوري في ألمانيا وفي إيطاليا."
+        },
+        {
+          "en": "I've scored in two Champions League finals.",
+          "ar": "جبت أجوان في نهائيين لدوري الأبطال."
+        },
+        {
+          "en": "I've scored in both a Champions League final and a World Cup final.",
+          "ar": "جبت جون في نهائي دوري أبطال وفي نهائي كأس عالم."
+        },
+        {
+          "en": "I scored at both ends in a World Cup final, the first player ever to score an own goal in one.",
+          "ar": "جبت جون لفريقي وجون في نفسي في نهائي كأس عالم، وأول لاعب يجيب جون عكسي في نهائي المونديال."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Mahmoud Trezeguet",
+        "ar": "محمود حسن تريزيجيه"
+      },
+      "aliases": [
+        "trezeguet",
+        "trezi",
+        "تريزيجيه",
+        "تريزيجية",
+        "تريزيجيه المصري",
+        "محمود تريزيجيه"
+      ],
+      "nation": "EGY",
+      "pos": "FW",
+      "born": 1994,
+      "clubs": [
+        "Al Ahly",
+        "Anderlecht",
+        "Mouscron",
+        "Kasımpaşa",
+        "Aston Villa",
+        "Başakşehir",
+        "Trabzonspor",
+        "Al-Rayyan",
+        "Al Riyadh"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1990s and have played club football in six different countries.",
+          "ar": "اتولدت في التسعينات ولعبت لأندية في ست دول مختلفة."
+        },
+        {
+          "en": "I played alongside Mohamed Aboutrika, Jack Grealish, Ollie Watkins, Emiliano Martínez, Emam Ashour, Mohamed Salah and Mohamed Elneny.",
+          "ar": "لعبت جنب محمد أبوتريكة وجاك جريليش وأولي واتكينز وإيميليانو مارتينيز وإمام عاشور ومحمد صلاح ومحمد النني."
+        },
+        {
+          "en": "I've lost two Africa Cup of Nations finals.",
+          "ar": "خسرت نهائيين لكأس الأمم الأفريقية."
+        },
+        {
+          "en": "As an Egyptian, I've reached double figures in league goals in a European top-flight season.",
+          "ar": "وأنا مصري، جبت أكتر من ١٠ أجوان في موسم واحد في دوري درجة أولى أوروبي."
+        },
+        {
+          "en": "I've played at two World Cups for my country and lost two AFCON finals.",
+          "ar": "لعبت كأس العالم مرتين مع منتخب بلدي وخسرت نهائيين لأمم أفريقيا."
+        },
+        {
+          "en": "My stoppage-time winner in a League Cup semi-final sent an English club to its first major final in a decade, and I share my nickname with a French World Cup winner.",
+          "ar": "جوني في الوقت بدل الضايع في نصف نهائي كأس الرابطة ودّى نادي إنجليزي لأول نهائي كبير من عشر سنين، واسم شهرتي زي اسم بطل كأس عالم فرنساوي."
         }
       ]
     }

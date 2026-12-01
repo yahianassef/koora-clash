@@ -335,6 +335,20 @@
       "items": [
         "Clubs that won the AFC Champions League (incl. Elite) from 2003 to 2025"
       ]
+    },
+    {
+      "id": "nameall-2026-12-01-1",
+      "date": "2026-12-01",
+      "items": [
+        "Players who scored in World Cup finals from 2002 to 2022 (not counting shootouts or own goals)"
+      ]
+    },
+    {
+      "id": "nameall-2026-12-01-2",
+      "date": "2026-12-01",
+      "items": [
+        "Teams Egypt faced at the World Cup before 2026"
+      ]
     }
   ],
   "career": [
@@ -734,6 +748,24 @@
         "Henrik Larsson",
         "Lassana Diarra",
         "Emmanuel Amunike"
+      ]
+    },
+    {
+      "id": "career-2026-12-01-1",
+      "date": "2026-12-01",
+      "items": [
+        "Ahmed Hassan Kouka",
+        "Salomon Kalou",
+        "Christian Eriksen"
+      ]
+    },
+    {
+      "id": "career-2026-12-01-2",
+      "date": "2026-12-01",
+      "items": [
+        "Abderrazak Hamdallah",
+        "Islam Slimani",
+        "Emmanuel Eboué"
       ]
     }
   ],
@@ -1585,6 +1617,44 @@
         "Lassana Diarra played in the UAE in 2017 for which club?"
       ],
       "level": "hard"
+    },
+    {
+      "id": "survival-2026-12-01-1",
+      "date": "2026-12-01",
+      "items": [
+        "Who scored São Paulo's winner against Liverpool in the 2005 Club World Championship final?",
+        "Which club won the 2021–22 Saudi Pro League?",
+        "Who scored Arsenal's winner against Southampton in the 2003 FA Cup final?",
+        "Who scored the winning penalty for Galatasaray against Arsenal in the 2000 UEFA Cup final?",
+        "Which club won the first CAF Confederation Cup, in 2004?",
+        "Zamalek's 2014–15 Egyptian league title was their first since which season?",
+        "Whose golden goal knocked Sweden out of the 2002 World Cup in the round of 16?",
+        "Who coached Wolfsburg to the 2008–09 Bundesliga title?",
+        "Who coached Lazio to the 1999–2000 Serie A title?",
+        "Who was the top scorer of the 2010 Africa Cup of Nations?",
+        "How many caps did Ahmed Hassan win for Egypt, a men's international record?",
+        "Who coached Tunisia at the 2022 World Cup?"
+      ],
+      "level": "hard"
+    },
+    {
+      "id": "survival-2026-12-01-2",
+      "date": "2026-12-01",
+      "items": [
+        "Enyimba beat which club on penalties in the 2004 CAF Champions League final?",
+        "Whose golden goal knocked Italy out of the 2002 World Cup?",
+        "Who scored Birmingham City's late winner against Arsenal in the 2011 League Cup final?",
+        "Swansea City won the 2013 League Cup final 5–0 against which fourth-tier club?",
+        "Who coached Kaiserslautern to the 1997–98 Bundesliga title straight after promotion?",
+        "Which club won La Liga for the first time in 1999–2000?",
+        "Who coached Lille to the 2010–11 Ligue 1 and Coupe de France double?",
+        "Who coached Montpellier to the 2011–12 Ligue 1 title?",
+        "Equatorial Guinea co-hosted the 2012 Africa Cup of Nations with which country?",
+        "Who took over as interim coach and led Ivory Coast to the 2023 AFCON title?",
+        "Iraq won the 2023 Arabian Gulf Cup at home in Basra by beating which team in the final?",
+        "Who coached Morocco at the 2018 World Cup?"
+      ],
+      "level": "hard"
     }
   ],
   "mystery": [
@@ -2072,6 +2142,26 @@
         "Adel Taarabt"
       ],
       "level": "legend"
+    },
+    {
+      "id": "mystery-2026-12-01-1",
+      "date": "2026-12-01",
+      "items": [
+        "Olivier Giroud",
+        "Carlos Tevez",
+        "Ashley Cole"
+      ],
+      "level": "amateur"
+    },
+    {
+      "id": "mystery-2026-12-01-2",
+      "date": "2026-12-01",
+      "items": [
+        "Edin Džeko",
+        "Mario Mandžukić",
+        "Mahmoud Trezeguet"
+      ],
+      "level": "pro"
     }
   ]
 }
