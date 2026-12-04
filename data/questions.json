@@ -8093,6 +8093,298 @@
           "years": "2016"
         }
       ]
+    },
+    {
+      "answer": {
+        "en": "Yassine Bounou",
+        "ar": "ياسين بونو"
+      },
+      "aliases": [
+        "bounou",
+        "bono",
+        "بونو",
+        "بونوو",
+        "ياسين بونو"
+      ],
+      "clubs": [
+        {
+          "en": "Wydad Casablanca",
+          "ar": "الوداد البيضاوي",
+          "years": "2010–2012"
+        },
+        {
+          "en": "Atlético Madrid",
+          "ar": "أتلتيكو مدريد",
+          "years": "2012–2016"
+        },
+        {
+          "en": "Real Zaragoza",
+          "ar": "ريال سرقسطة",
+          "years": "2014–2016"
+        },
+        {
+          "en": "Girona",
+          "ar": "جيرونا",
+          "years": "2016–2019"
+        },
+        {
+          "en": "Sevilla",
+          "ar": "إشبيلية",
+          "years": "2019–2023"
+        },
+        {
+          "en": "Al Hilal",
+          "ar": "الهلال",
+          "years": "2023–"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Juan Pablo Ángel",
+        "ar": "خوان بابلو أنخيل"
+      },
+      "aliases": [
+        "angel",
+        "ángel",
+        "juan pablo angel",
+        "أنخيل",
+        "انخيل"
+      ],
+      "clubs": [
+        {
+          "en": "Atlético Nacional",
+          "ar": "أتلتيكو ناسيونال",
+          "years": "1993–1997"
+        },
+        {
+          "en": "River Plate",
+          "ar": "ريفر بليت",
+          "years": "1997–2001"
+        },
+        {
+          "en": "Aston Villa",
+          "ar": "أستون فيلا",
+          "years": "2001–2007"
+        },
+        {
+          "en": "New York Red Bulls",
+          "ar": "نيويورك ريد بولز",
+          "years": "2007–2010"
+        },
+        {
+          "en": "LA Galaxy",
+          "ar": "لوس أنجلوس جالاكسي",
+          "years": "2011"
+        },
+        {
+          "en": "Chivas USA",
+          "ar": "تشيفاس يو إس إيه",
+          "years": "2011–2012"
+        },
+        {
+          "en": "Atlético Nacional",
+          "ar": "أتلتيكو ناسيونال",
+          "years": "2013–2014"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Peter Odemwingie",
+        "ar": "بيتر أوديموينجي"
+      },
+      "aliases": [
+        "odemwingie",
+        "osaze",
+        "أوديموينجي",
+        "اوديموينجي",
+        "أوديموينجى"
+      ],
+      "clubs": [
+        {
+          "en": "Bendel Insurance",
+          "ar": "بنديل إنشورانس",
+          "years": "2000–2002"
+        },
+        {
+          "en": "La Louvière",
+          "ar": "لا لوفيير",
+          "years": "2002–2004"
+        },
+        {
+          "en": "Lille",
+          "ar": "ليل",
+          "years": "2004–2007"
+        },
+        {
+          "en": "Lokomotiv Moscow",
+          "ar": "لوكوموتيف موسكو",
+          "years": "2007–2010"
+        },
+        {
+          "en": "West Brom",
+          "ar": "وست بروميتش",
+          "years": "2010–2013"
+        },
+        {
+          "en": "Cardiff City",
+          "ar": "كارديف سيتي",
+          "years": "2013–2014"
+        },
+        {
+          "en": "Stoke City",
+          "ar": "ستوك سيتي",
+          "years": "2014–2016"
+        },
+        {
+          "en": "Bristol City",
+          "ar": "بريستول سيتي",
+          "years": "2016"
+        },
+        {
+          "en": "Rotherham United",
+          "ar": "روذرهام يونايتد",
+          "years": "2016–2017"
+        },
+        {
+          "en": "Madura United",
+          "ar": "مادورا يونايتد",
+          "years": "2017"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Yacine Brahimi",
+        "ar": "ياسين براهيمي"
+      },
+      "aliases": [
+        "brahimi",
+        "براهيمي",
+        "ابراهيمي",
+        "ياسين ابراهيمي"
+      ],
+      "clubs": [
+        {
+          "en": "Rennes",
+          "ar": "رين",
+          "years": "2007–2013"
+        },
+        {
+          "en": "Clermont",
+          "ar": "كليرمون",
+          "years": "2009–2010"
+        },
+        {
+          "en": "Granada",
+          "ar": "غرناطة",
+          "years": "2012–2014"
+        },
+        {
+          "en": "Porto",
+          "ar": "بورتو",
+          "years": "2014–2019"
+        },
+        {
+          "en": "Al-Rayyan",
+          "ar": "الريان",
+          "years": "2019–2022"
+        },
+        {
+          "en": "Al-Gharafa",
+          "ar": "الغرافة",
+          "years": "2022–"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Juninho Pernambucano",
+        "ar": "جونينيو بيرنامبوكانو"
+      },
+      "aliases": [
+        "juninho",
+        "جونينيو",
+        "جونينهو",
+        "جونينيو بيرنامبوكانو"
+      ],
+      "clubs": [
+        {
+          "en": "Sport Recife",
+          "ar": "سبورت ريسيفي",
+          "years": "1993–1995"
+        },
+        {
+          "en": "Vasco da Gama",
+          "ar": "فاسكو دا جاما",
+          "years": "1995–2001"
+        },
+        {
+          "en": "Lyon",
+          "ar": "ليون",
+          "years": "2001–2009"
+        },
+        {
+          "en": "Al-Gharafa",
+          "ar": "الغرافة",
+          "years": "2009–2011"
+        },
+        {
+          "en": "Vasco da Gama",
+          "ar": "فاسكو دا جاما",
+          "years": "2011–2012"
+        },
+        {
+          "en": "New York Red Bulls",
+          "ar": "نيويورك ريد بولز",
+          "years": "2013"
+        },
+        {
+          "en": "Vasco da Gama",
+          "ar": "فاسكو دا جاما",
+          "years": "2013"
+        }
+      ]
+    },
+    {
+      "answer": {
+        "en": "Dirk Kuyt",
+        "ar": "ديرك كاوت"
+      },
+      "aliases": [
+        "kuyt",
+        "كاوت",
+        "كويت",
+        "ديرك كاوت"
+      ],
+      "clubs": [
+        {
+          "en": "Utrecht",
+          "ar": "أوتريخت",
+          "years": "1998–2003"
+        },
+        {
+          "en": "Feyenoord",
+          "ar": "فينورد",
+          "years": "2003–2006"
+        },
+        {
+          "en": "Liverpool",
+          "ar": "ليفربول",
+          "years": "2006–2012"
+        },
+        {
+          "en": "Fenerbahçe",
+          "ar": "فنربخشة",
+          "years": "2012–2015"
+        },
+        {
+          "en": "Feyenoord",
+          "ar": "فينورد",
+          "years": "2015–2017"
+        }
+      ]
     }
   ],
   "rondo": [
@@ -12150,6 +12442,275 @@
           ]
         }
       ]
+    },
+    {
+      "prompt": {
+        "en": "Premier League Golden Boot winners from 2000–01 to 2024–25",
+        "ar": "هدافين الدوري الإنجليزي من موسم ٢٠٠٠–٢٠٠١ لحد ٢٠٢٤–٢٠٢٥"
+      },
+      "answers": [
+        {
+          "en": "Jimmy Floyd Hasselbaink",
+          "ar": "جيمي فلويد هاسلبانك",
+          "aliases": [
+            "hasselbaink",
+            "هاسلبانك"
+          ]
+        },
+        {
+          "en": "Thierry Henry",
+          "ar": "تييري هنري",
+          "aliases": [
+            "henry",
+            "هنري"
+          ]
+        },
+        {
+          "en": "Ruud van Nistelrooy",
+          "ar": "رود فان نيستلروي",
+          "aliases": [
+            "van nistelrooy",
+            "nistelrooy",
+            "فان نيستلروي",
+            "نيستلروي"
+          ]
+        },
+        {
+          "en": "Didier Drogba",
+          "ar": "ديدييه دروجبا",
+          "aliases": [
+            "drogba",
+            "دروجبا",
+            "دروغبا"
+          ]
+        },
+        {
+          "en": "Cristiano Ronaldo",
+          "ar": "كريستيانو رونالدو",
+          "aliases": [
+            "ronaldo",
+            "cr7",
+            "رونالدو",
+            "كريستيانو"
+          ]
+        },
+        {
+          "en": "Nicolas Anelka",
+          "ar": "نيكولا أنيلكا",
+          "aliases": [
+            "anelka",
+            "أنيلكا",
+            "انيلكا"
+          ]
+        },
+        {
+          "en": "Dimitar Berbatov",
+          "ar": "ديميتار برباتوف",
+          "aliases": [
+            "berbatov",
+            "برباتوف"
+          ]
+        },
+        {
+          "en": "Carlos Tevez",
+          "ar": "كارلوس تيفيز",
+          "aliases": [
+            "tevez",
+            "تيفيز"
+          ]
+        },
+        {
+          "en": "Robin van Persie",
+          "ar": "روبن فان بيرسي",
+          "aliases": [
+            "van persie",
+            "rvp",
+            "فان بيرسي"
+          ]
+        },
+        {
+          "en": "Luis Suárez",
+          "ar": "لويس سواريز",
+          "aliases": [
+            "suarez",
+            "سواريز"
+          ]
+        },
+        {
+          "en": "Sergio Agüero",
+          "ar": "سيرجيو أجويرو",
+          "aliases": [
+            "aguero",
+            "kun",
+            "أجويرو",
+            "اجويرو",
+            "أغويرو"
+          ]
+        },
+        {
+          "en": "Harry Kane",
+          "ar": "هاري كين",
+          "aliases": [
+            "kane",
+            "كين"
+          ]
+        },
+        {
+          "en": "Mohamed Salah",
+          "ar": "محمد صلاح",
+          "aliases": [
+            "salah",
+            "صلاح",
+            "مو صلاح"
+          ]
+        },
+        {
+          "en": "Sadio Mané",
+          "ar": "ساديو ماني",
+          "aliases": [
+            "mane",
+            "ماني"
+          ]
+        },
+        {
+          "en": "Pierre-Emerick Aubameyang",
+          "ar": "بيير إيمريك أوباميانج",
+          "aliases": [
+            "aubameyang",
+            "auba",
+            "أوباميانج",
+            "اوباميانج"
+          ]
+        },
+        {
+          "en": "Jamie Vardy",
+          "ar": "جيمي فاردي",
+          "aliases": [
+            "vardy",
+            "فاردي"
+          ]
+        },
+        {
+          "en": "Son Heung-min",
+          "ar": "سون هيونج مين",
+          "aliases": [
+            "son",
+            "سون"
+          ]
+        },
+        {
+          "en": "Erling Haaland",
+          "ar": "إرلينج هالاند",
+          "aliases": [
+            "haaland",
+            "هالاند"
+          ]
+        }
+      ]
+    },
+    {
+      "prompt": {
+        "en": "Years Al Ahly won the CAF Champions League (year of the final, up to 2025)",
+        "ar": "السنين اللي الأهلي كسب فيها دوري أبطال أفريقيا (سنة النهائي، لحد ٢٠٢٥)"
+      },
+      "answers": [
+        {
+          "en": "1982",
+          "ar": "١٩٨٢",
+          "aliases": [
+            "82",
+            "٨٢"
+          ]
+        },
+        {
+          "en": "1987",
+          "ar": "١٩٨٧",
+          "aliases": [
+            "87",
+            "٨٧"
+          ]
+        },
+        {
+          "en": "2001",
+          "ar": "٢٠٠١",
+          "aliases": [
+            "01",
+            "٠١"
+          ]
+        },
+        {
+          "en": "2005",
+          "ar": "٢٠٠٥",
+          "aliases": [
+            "05",
+            "٠٥"
+          ]
+        },
+        {
+          "en": "2006",
+          "ar": "٢٠٠٦",
+          "aliases": [
+            "06",
+            "٠٦"
+          ]
+        },
+        {
+          "en": "2008",
+          "ar": "٢٠٠٨",
+          "aliases": [
+            "08",
+            "٠٨"
+          ]
+        },
+        {
+          "en": "2012",
+          "ar": "٢٠١٢",
+          "aliases": [
+            "12",
+            "١٢"
+          ]
+        },
+        {
+          "en": "2013",
+          "ar": "٢٠١٣",
+          "aliases": [
+            "13",
+            "١٣"
+          ]
+        },
+        {
+          "en": "2020",
+          "ar": "٢٠٢٠",
+          "aliases": [
+            "20",
+            "٢٠"
+          ]
+        },
+        {
+          "en": "2021",
+          "ar": "٢٠٢١",
+          "aliases": [
+            "21",
+            "٢١"
+          ]
+        },
+        {
+          "en": "2023",
+          "ar": "٢٠٢٣",
+          "aliases": [
+            "23",
+            "٢٣"
+          ]
+        },
+        {
+          "en": "2024",
+          "ar": "٢٠٢٤",
+          "aliases": [
+            "24",
+            "٢٤"
+          ]
+        }
+      ]
     }
   ],
   "words": [
@@ -12856,6 +13417,30 @@
     {
       "en": "Edin Džeko",
       "ar": "إدين دجيكو"
+    },
+    {
+      "en": "Harry Kane",
+      "ar": "هاري كين"
+    },
+    {
+      "en": "Virgil van Dijk",
+      "ar": "فيرجيل فان دايك"
+    },
+    {
+      "en": "Salem Al-Dawsari",
+      "ar": "سالم الدوسري"
+    },
+    {
+      "en": "Youssef En-Nesyri",
+      "ar": "يوسف النصيري"
+    },
+    {
+      "en": "Ali Maâloul",
+      "ar": "علي معلول"
+    },
+    {
+      "en": "Rodri",
+      "ar": "رودري"
     }
   ],
   "quickfire": [
@@ -26938,6 +27523,606 @@
         {
           "en": "Walid Regragui",
           "ar": "وليد الركراكي"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Arsenal signed Freddie Ljungberg in 1998 from which Swedish club?",
+        "ar": "أرسنال جاب فريدي ليونجبرج سنة ١٩٩٨ من أنهي نادي سويدي؟"
+      },
+      "options": [
+        {
+          "en": "Halmstad",
+          "ar": "هالمستاد"
+        },
+        {
+          "en": "IFK Göteborg",
+          "ar": "جوتنبرج"
+        },
+        {
+          "en": "Malmö",
+          "ar": "مالمو"
+        },
+        {
+          "en": "AIK",
+          "ar": "إيه آي كيه"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Liverpool signed Sami Hyypiä in 1999 from which Dutch club?",
+        "ar": "ليفربول جاب سامي هيبيا سنة ١٩٩٩ من أنهي نادي هولندي؟"
+      },
+      "options": [
+        {
+          "en": "Willem II",
+          "ar": "فيليم الثاني"
+        },
+        {
+          "en": "NAC Breda",
+          "ar": "ناك بريدا"
+        },
+        {
+          "en": "Roda JC",
+          "ar": "رودا"
+        },
+        {
+          "en": "Vitesse",
+          "ar": "فيتيس"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Manchester United signed Park Ji-sung in 2005 from which club?",
+        "ar": "مانشستر يونايتد جاب بارك جي سونج سنة ٢٠٠٥ من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "PSV",
+          "ar": "آيندهوفن"
+        },
+        {
+          "en": "Kyoto Purple Sanga",
+          "ar": "كيوتو بيربل سانجا"
+        },
+        {
+          "en": "Feyenoord",
+          "ar": "فينورد"
+        },
+        {
+          "en": "Ajax",
+          "ar": "أياكس"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Al Ahly signed Percy Tau in 2021 from which club?",
+        "ar": "الأهلي جاب بيرسي تاو سنة ٢٠٢١ من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "Brighton",
+          "ar": "برايتون"
+        },
+        {
+          "en": "Anderlecht",
+          "ar": "أندرلخت"
+        },
+        {
+          "en": "Club Brugge",
+          "ar": "كلوب بروج"
+        },
+        {
+          "en": "Mamelodi Sundowns",
+          "ar": "صن داونز"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who scored the first-ever Premier League goal, in August 1992?",
+        "ar": "مين جاب أول جون في تاريخ الدوري الإنجليزي الممتاز في أغسطس ١٩٩٢؟"
+      },
+      "options": [
+        {
+          "en": "Brian Deane",
+          "ar": "برايان دين"
+        },
+        {
+          "en": "Alan Shearer",
+          "ar": "آلان شيرر"
+        },
+        {
+          "en": "Eric Cantona",
+          "ar": "إريك كانتونا"
+        },
+        {
+          "en": "Teddy Sheringham",
+          "ar": "تيدي شيرينجهام"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who scored the fastest goal in Premier League history, after 7.69 seconds against Watford in 2019?",
+        "ar": "مين جاب أسرع جون في تاريخ البريميرليج، بعد ٧.٦٩ ثانية قدام واتفورد في ٢٠١٩؟"
+      },
+      "options": [
+        {
+          "en": "Shane Long",
+          "ar": "شين لونج"
+        },
+        {
+          "en": "Ledley King",
+          "ar": "ليدلي كينج"
+        },
+        {
+          "en": "Alan Shearer",
+          "ar": "آلان شيرر"
+        },
+        {
+          "en": "Christian Eriksen",
+          "ar": "كريستيان إريكسن"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who came off the bench to score five goals in nine minutes against Wolfsburg in 2015?",
+        "ar": "مين نزل بديل وجاب ٥ أجوان في ٩ دقايق قدام فولفسبورج سنة ٢٠١٥؟"
+      },
+      "options": [
+        {
+          "en": "Robert Lewandowski",
+          "ar": "روبرت ليفاندوفسكي"
+        },
+        {
+          "en": "Thomas Müller",
+          "ar": "توماس مولر"
+        },
+        {
+          "en": "Mario Götze",
+          "ar": "ماريو جوتزه"
+        },
+        {
+          "en": "Arjen Robben",
+          "ar": "آريين روبن"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who coached Al Hilal to the 2019 AFC Champions League title?",
+        "ar": "مين درّب الهلال لما كسب دوري أبطال آسيا ٢٠١٩؟"
+      },
+      "options": [
+        {
+          "en": "Răzvan Lucescu",
+          "ar": "رازفان لوشيسكو"
+        },
+        {
+          "en": "Leonardo Jardim",
+          "ar": "ليوناردو جارديم"
+        },
+        {
+          "en": "Ramón Díaz",
+          "ar": "رامون دياز"
+        },
+        {
+          "en": "Jorge Jesus",
+          "ar": "جورجي جيسوس"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Algeria beat which team 4–2 at the 2014 World Cup?",
+        "ar": "الجزائر كسبت مين ٤–٢ في كأس العالم ٢٠١٤؟"
+      },
+      "options": [
+        {
+          "en": "South Korea",
+          "ar": "كوريا الجنوبية"
+        },
+        {
+          "en": "Russia",
+          "ar": "روسيا"
+        },
+        {
+          "en": "Belgium",
+          "ar": "بلجيكا"
+        },
+        {
+          "en": "Japan",
+          "ar": "اليابان"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Al Ahli Saudi ended a 32-year wait for the league title in which season?",
+        "ar": "الأهلي السعودي كسر صيام ٣٢ سنة عن الدوري في أنهي موسم؟"
+      },
+      "options": [
+        {
+          "en": "2015–16",
+          "ar": "٢٠١٥–٢٠١٦"
+        },
+        {
+          "en": "2013–14",
+          "ar": "٢٠١٣–٢٠١٤"
+        },
+        {
+          "en": "2016–17",
+          "ar": "٢٠١٦–٢٠١٧"
+        },
+        {
+          "en": "2011–12",
+          "ar": "٢٠١١–٢٠١٢"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who coached Al Ahli Saudi to the 2015–16 league title?",
+        "ar": "مين درّب الأهلي السعودي لما كسب الدوري موسم ٢٠١٥–٢٠١٦؟"
+      },
+      "options": [
+        {
+          "en": "Christian Gross",
+          "ar": "كريستيان جروس"
+        },
+        {
+          "en": "Jorge Jesus",
+          "ar": "جورجي جيسوس"
+        },
+        {
+          "en": "Ramón Díaz",
+          "ar": "رامون دياز"
+        },
+        {
+          "en": "Vítor Pereira",
+          "ar": "فيتور بيريرا"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who curled in Qatar's second goal in the 2019 AFC Asian Cup final against Japan?",
+        "ar": "مين جاب الجون التاني لقطر في نهائي كأس آسيا ٢٠١٩ قدام اليابان؟"
+      },
+      "options": [
+        {
+          "en": "Abdulaziz Hatem",
+          "ar": "عبد العزيز حاتم"
+        },
+        {
+          "en": "Akram Afif",
+          "ar": "أكرم عفيف"
+        },
+        {
+          "en": "Almoez Ali",
+          "ar": "المعز علي"
+        },
+        {
+          "en": "Hassan Al-Haydos",
+          "ar": "حسن الهيدوس"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Hosts Australia beat which team in the 2015 AFC Asian Cup final?",
+        "ar": "أستراليا صاحبة الأرض كسبت مين في نهائي كأس آسيا ٢٠١٥؟"
+      },
+      "options": [
+        {
+          "en": "South Korea",
+          "ar": "كوريا الجنوبية"
+        },
+        {
+          "en": "Japan",
+          "ar": "اليابان"
+        },
+        {
+          "en": "UAE",
+          "ar": "الإمارات"
+        },
+        {
+          "en": "Iraq",
+          "ar": "العراق"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Al Ahly signed Ali Maâloul in 2016 from which Tunisian club?",
+        "ar": "الأهلي جاب علي معلول سنة ٢٠١٦ من أنهي نادي تونسي؟"
+      },
+      "options": [
+        {
+          "en": "CS Sfaxien",
+          "ar": "الصفاقسي"
+        },
+        {
+          "en": "Espérance de Tunis",
+          "ar": "الترجي"
+        },
+        {
+          "en": "Étoile du Sahel",
+          "ar": "النجم الساحلي"
+        },
+        {
+          "en": "Club Africain",
+          "ar": "الأفريقي"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Al Ahly signed Mohamed Magdy Afsha in 2019 from which club?",
+        "ar": "الأهلي جاب محمد مجدي أفشة سنة ٢٠١٩ من أنهي نادي؟"
+      },
+      "options": [
+        {
+          "en": "Pyramids",
+          "ar": "بيراميدز"
+        },
+        {
+          "en": "ENPPI",
+          "ar": "إنبي"
+        },
+        {
+          "en": "Smouha",
+          "ar": "سموحة"
+        },
+        {
+          "en": "Al Masry",
+          "ar": "المصري"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who scored a hat-trick against Bayer Leverkusen in the 2024 Europa League final?",
+        "ar": "مين جاب هاتريك في باير ليفركوزن في نهائي الدوري الأوروبي ٢٠٢٤؟"
+      },
+      "options": [
+        {
+          "en": "Ademola Lookman",
+          "ar": "أديمولا لوكمان"
+        },
+        {
+          "en": "Gianluca Scamacca",
+          "ar": "جيانلوكا سكاماكا"
+        },
+        {
+          "en": "Charles De Ketelaere",
+          "ar": "شارل دي كيتيلاري"
+        },
+        {
+          "en": "Teun Koopmeiners",
+          "ar": "تون كوبماينرز"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Bayer Leverkusen beat which club in the 2024 DFB-Pokal final to complete their double?",
+        "ar": "باير ليفركوزن كسب مين في نهائي كأس ألمانيا ٢٠٢٤ وكمّل الثنائية؟"
+      },
+      "options": [
+        {
+          "en": "Kaiserslautern",
+          "ar": "كايزرسلاوترن"
+        },
+        {
+          "en": "Saarbrücken",
+          "ar": "ساربروكن"
+        },
+        {
+          "en": "VfB Stuttgart",
+          "ar": "شتوتجارت"
+        },
+        {
+          "en": "RB Leipzig",
+          "ar": "لايبزيج"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who scored the only goal of the 2025 Europa League final between Tottenham and Manchester United?",
+        "ar": "مين جاب الجون الوحيد في نهائي الدوري الأوروبي ٢٠٢٥ بين توتنهام ومانشستر يونايتد؟"
+      },
+      "options": [
+        {
+          "en": "Brennan Johnson",
+          "ar": "برينان جونسون"
+        },
+        {
+          "en": "Dominic Solanke",
+          "ar": "دومينيك سولانكي"
+        },
+        {
+          "en": "Richarlison",
+          "ar": "ريتشارليسون"
+        },
+        {
+          "en": "Son Heung-min",
+          "ar": "سون هيونج مين"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Chelsea beat which club 4–1 in the 2025 Conference League final?",
+        "ar": "تشيلسي كسب مين ٤–١ في نهائي دوري المؤتمر ٢٠٢٥؟"
+      },
+      "options": [
+        {
+          "en": "Real Betis",
+          "ar": "ريال بيتيس"
+        },
+        {
+          "en": "Fiorentina",
+          "ar": "فيورنتينا"
+        },
+        {
+          "en": "Djurgården",
+          "ar": "يورجوردن"
+        },
+        {
+          "en": "Legia Warsaw",
+          "ar": "ليجيا وارسو"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Which club won the 2024 Copa Libertadores, beating Atlético Mineiro in the final?",
+        "ar": "أنهي نادي كسب كوبا ليبرتادوريس ٢٠٢٤ على حساب أتلتيكو مينيرو في النهائي؟"
+      },
+      "options": [
+        {
+          "en": "Botafogo",
+          "ar": "بوتافوجو"
+        },
+        {
+          "en": "Flamengo",
+          "ar": "فلامنجو"
+        },
+        {
+          "en": "River Plate",
+          "ar": "ريفر بليت"
+        },
+        {
+          "en": "Fluminense",
+          "ar": "فلومينينسي"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Riyad Mahrez left Manchester City in 2023 for which Saudi club?",
+        "ar": "رياض محرز ساب مانشستر سيتي سنة ٢٠٢٣ وراح أنهي نادي سعودي؟"
+      },
+      "options": [
+        {
+          "en": "Al Ahli",
+          "ar": "الأهلي السعودي"
+        },
+        {
+          "en": "Al Ittihad",
+          "ar": "الاتحاد"
+        },
+        {
+          "en": "Al Nassr",
+          "ar": "النصر"
+        },
+        {
+          "en": "Al Hilal",
+          "ar": "الهلال"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Omar Marmoush scored his first Manchester City hat-trick against which club in February 2025?",
+        "ar": "عمر مرموش جاب أول هاتريك ليه مع مانشستر سيتي قدام مين في فبراير ٢٠٢٥؟"
+      },
+      "options": [
+        {
+          "en": "Newcastle",
+          "ar": "نيوكاسل"
+        },
+        {
+          "en": "Aston Villa",
+          "ar": "أستون فيلا"
+        },
+        {
+          "en": "Brighton",
+          "ar": "برايتون"
+        },
+        {
+          "en": "Tottenham",
+          "ar": "توتنهام"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Who kept goal for Egypt in their first two matches at the 2018 World Cup?",
+        "ar": "مين كان حارس مصر في أول ماتشين في كأس العالم ٢٠١٨؟"
+      },
+      "options": [
+        {
+          "en": "Mohamed El Shenawy",
+          "ar": "محمد الشناوي"
+        },
+        {
+          "en": "Essam El-Hadary",
+          "ar": "عصام الحضري"
+        },
+        {
+          "en": "Sherif Ekramy",
+          "ar": "شريف إكرامي"
+        },
+        {
+          "en": "Mohamed Abou Gabal",
+          "ar": "محمد أبو جبل"
+        }
+      ],
+      "level": "hard"
+    },
+    {
+      "q": {
+        "en": "Zamalek beat which club 3–1 to win the 2020 CAF Super Cup in Doha?",
+        "ar": "الزمالك كسب مين ٣–١ وأخد السوبر الأفريقي ٢٠٢٠ في الدوحة؟"
+      },
+      "options": [
+        {
+          "en": "Espérance de Tunis",
+          "ar": "الترجي"
+        },
+        {
+          "en": "Raja Casablanca",
+          "ar": "الرجاء"
+        },
+        {
+          "en": "Wydad Casablanca",
+          "ar": "الوداد"
+        },
+        {
+          "en": "RS Berkane",
+          "ar": "نهضة بركان"
         }
       ],
       "level": "hard"

@@ -8710,6 +8710,300 @@
           "ar": "جوني في الوقت بدل الضايع في نصف نهائي كأس الرابطة ودّى نادي إنجليزي لأول نهائي كبير من عشر سنين، واسم شهرتي زي اسم بطل كأس عالم فرنساوي."
         }
       ]
+    },
+    {
+      "name": {
+        "en": "Oliver Kahn",
+        "ar": "أوليفر كان"
+      },
+      "aliases": [
+        "kahn",
+        "كان",
+        "اوليفر كان",
+        "أوليفر خان",
+        "خان"
+      ],
+      "nation": "GER",
+      "pos": "GK",
+      "born": 1969,
+      "clubs": [
+        "Karlsruher SC",
+        "Bayern Munich"
+      ],
+      "tier": "easy",
+      "clues": [
+        {
+          "en": "I was born in the 1960s and played my whole club career in one country.",
+          "ar": "اتولدت في الستينات ولعبت كل مسيرتي مع الأندية في بلد واحد."
+        },
+        {
+          "en": "I played alongside Mehmet Scholl, Michael Ballack, Giovane Élber, Bixente Lizarazu, Stefan Effenberg, Miroslav Klose and Mario Basler.",
+          "ar": "لعبت جنب محمد شول وميكايل بالاك وجيوفاني إلبر وبيكسينتي ليزارازو وشتيفان إيفنبرج وميروسلاف كلوزه وماريو باسلر."
+        },
+        {
+          "en": "I've won both the Champions League and the UEFA Cup.",
+          "ar": "كسبت دوري أبطال أوروبا وكأس الاتحاد الأوروبي الاتنين."
+        },
+        {
+          "en": "I was named the best player of a World Cup that my country didn't win.",
+          "ar": "اتختارت أحسن لاعب في كأس عالم بلدي ماكسبتهوش."
+        },
+        {
+          "en": "I won my country's league title exactly eight times.",
+          "ar": "كسبت دوري بلدي ٨ مرات بالظبط."
+        },
+        {
+          "en": "I'm the only goalkeeper ever to win the World Cup's Golden Ball.",
+          "ar": "أنا الحارس الوحيد في التاريخ اللي كسب الكرة الذهبية لكأس العالم."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Marco van Basten",
+        "ar": "ماركو فان باستن"
+      },
+      "aliases": [
+        "van basten",
+        "basten",
+        "فان باستن",
+        "فان باستين"
+      ],
+      "nation": "NED",
+      "pos": "FW",
+      "born": 1964,
+      "clubs": [
+        "Ajax",
+        "AC Milan"
+      ],
+      "tier": "easy",
+      "clues": [
+        {
+          "en": "I was born in the 1960s and played for only two clubs.",
+          "ar": "اتولدت في الستينات ولعبت لناديين بس."
+        },
+        {
+          "en": "I played alongside Johan Cruyff, Frank Rijkaard, Ruud Gullit, Paolo Maldini, Franco Baresi, Dennis Bergkamp and Ronald Koeman.",
+          "ar": "لعبت جنب يوهان كرويف وفرانك ريكارد ورود خوليت وباولو مالديني وفرانكو باريزي ودينيس بيركامب ورونالد كومان."
+        },
+        {
+          "en": "I won the European Cup in back-to-back seasons.",
+          "ar": "كسبت كأس أوروبا للأندية الأبطال موسمين ورا بعض."
+        },
+        {
+          "en": "I've won the European Championship, the European Cup and the Ballon d'Or.",
+          "ar": "كسبت بطولة أمم أوروبا وكأس أوروبا للأندية والكرة الذهبية."
+        },
+        {
+          "en": "I won the Ballon d'Or at least three times.",
+          "ar": "كسبت الكرة الذهبية ٣ مرات على الأقل."
+        },
+        {
+          "en": "My volley from an impossible angle sealed a European Championship final.",
+          "ar": "ضربتي الطايرة من زاوية مستحيلة حسمت نهائي بطولة أمم أوروبا."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Lothar Matthäus",
+        "ar": "لوثار ماتيوس"
+      },
+      "aliases": [
+        "matthaus",
+        "matthäus",
+        "ماتيوس",
+        "ماتيوس لوثار"
+      ],
+      "nation": "GER",
+      "pos": "MF",
+      "born": 1961,
+      "clubs": [
+        "Borussia Mönchengladbach",
+        "Bayern Munich",
+        "Inter",
+        "MetroStars"
+      ],
+      "tier": "easy",
+      "clues": [
+        {
+          "en": "I was born in the 1960s and finished my playing days in North America.",
+          "ar": "اتولدت في الستينات وختمت مسيرتي في أمريكا الشمالية."
+        },
+        {
+          "en": "I played alongside Jürgen Klinsmann, Andreas Brehme, Rudi Völler, Karl-Heinz Rummenigge, Stefan Effenberg, Mehmet Scholl and Hasan Salihamidžić.",
+          "ar": "لعبت جنب يورجن كلينسمان وأندرياس بريمه ورودي فولر وكارل هاينز رومينيجه وشتيفان إيفنبرج ومحمد شول وحسن صالحميدزيتش."
+        },
+        {
+          "en": "I've won both the World Cup and the UEFA Cup.",
+          "ar": "كسبت كأس العالم وكأس الاتحاد الأوروبي."
+        },
+        {
+          "en": "I played at five World Cups.",
+          "ar": "لعبت في ٥ كاسات عالم."
+        },
+        {
+          "en": "I won the Ballon d'Or after captaining my country to the world title.",
+          "ar": "كسبت الكرة الذهبية بعد ما كنت كابتن بلدي وهي بتكسب كأس العالم."
+        },
+        {
+          "en": "I was the first ever winner of FIFA's World Player of the Year award.",
+          "ar": "أنا أول واحد في التاريخ يكسب جايزة الفيفا لأحسن لاعب في العالم."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jan Koller",
+        "ar": "يان كولر"
+      },
+      "aliases": [
+        "koller",
+        "كولر",
+        "يان كولر"
+      ],
+      "nation": "CZE",
+      "pos": "FW",
+      "born": 1973,
+      "clubs": [
+        "Sparta Prague",
+        "Lokeren",
+        "Anderlecht",
+        "Borussia Dortmund",
+        "Monaco",
+        "Nürnberg",
+        "Krylia Sovetov",
+        "Cannes"
+      ],
+      "tier": "legend",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and spent most of my career playing abroad.",
+          "ar": "اتولدت في السبعينات وقضيت أغلب مسيرتي بلعب برة بلدي."
+        },
+        {
+          "en": "I played alongside Pavel Nedvěd, Tomáš Rosický, Milan Baroš, Petr Čech, Márcio Amoroso, Christoph Metzelder and Tomasz Radzinski.",
+          "ar": "لعبت جنب بافيل نيدفيد وتوماس روسيكي وميلان باروش وبيتر تشيك وماركيو أموروسو وكريستوف ميتسلدر وتوماس رادزينسكي."
+        },
+        {
+          "en": "In the same season I won the Bundesliga and played in a European final.",
+          "ar": "في نفس الموسم كسبت البوندسليجا ولعبت نهائي أوروبي."
+        },
+        {
+          "en": "I scored in a UEFA Cup final but ended up on the losing side.",
+          "ar": "جبت جون في نهائي كأس الاتحاد الأوروبي بس فريقي خسر."
+        },
+        {
+          "en": "I won the league title in both Belgium and Germany.",
+          "ar": "كسبت الدوري في بلجيكا وفي ألمانيا."
+        },
+        {
+          "en": "I once went in goal for the rest of a Bundesliga match against Bayern after our goalkeeper was sent off, and I'm my country's record scorer.",
+          "ar": "مرة وقفت حارس مرمى لباقي ماتش في البوندسليجا قدام بايرن بعد طرد حارسنا، وأنا الهداف التاريخي لمنتخب بلدي."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Shikabala",
+        "ar": "شيكابالا"
+      },
+      "aliases": [
+        "shika",
+        "mahmoud abdel razek",
+        "شيكا",
+        "شيكابالا",
+        "محمود عبد الرازق"
+      ],
+      "nation": "EGY",
+      "pos": "FW",
+      "born": 1986,
+      "clubs": [
+        "Zamalek",
+        "PAOK",
+        "Al Wasl",
+        "Sporting CP",
+        "Ismaily",
+        "Al Raed",
+        "Apollon Smyrnis"
+      ],
+      "tier": "legend",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and played club football in five different countries.",
+          "ar": "اتولدت في التمانينات ولعبت لأندية في ٥ دول مختلفة."
+        },
+        {
+          "en": "I played alongside Islam Slimani, William Carvalho, Mohamed Aboutrika, Ahmed Hassan, Ferjani Sassi, Achraf Bencharki and Tarek Hamed.",
+          "ar": "لعبت جنب إسلام سليماني وويليام كارفاليو ومحمد أبوتريكة وأحمد حسن وفرجاني ساسي وأشرف بن شرقي وطارق حامد."
+        },
+        {
+          "en": "I won my country's league title in back-to-back seasons in the 2020s.",
+          "ar": "كسبت دوري بلدي موسمين ورا بعض في العشرينات."
+        },
+        {
+          "en": "I won the CAF Super Cup twice: once against a Tunisian side and once against our Cairo rivals.",
+          "ar": "كسبت السوبر الأفريقي مرتين: مرة قدام فريق تونسي ومرة قدام منافسنا القاهري."
+        },
+        {
+          "en": "I'm an Egyptian who played for one of Portugal's 'Big Three'.",
+          "ar": "أنا مصري لعبت لواحد من الكبار التلاتة في البرتغال."
+        },
+        {
+          "en": "My real name is Mahmoud Abdel Razek, but everyone knows me by my nickname.",
+          "ar": "اسمي الحقيقي محمود عبد الرازق، بس الكل يعرفني باسم الشهرة."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Tony Yeboah",
+        "ar": "توني يبواه"
+      },
+      "aliases": [
+        "yeboah",
+        "anthony yeboah",
+        "يبواه",
+        "يبوا",
+        "توني يبوا"
+      ],
+      "nation": "GHA",
+      "pos": "FW",
+      "born": 1966,
+      "clubs": [
+        "Saarbrücken",
+        "Eintracht Frankfurt",
+        "Leeds United",
+        "Hamburg",
+        "Al-Gharafa"
+      ],
+      "tier": "legend",
+      "clues": [
+        {
+          "en": "I was born in the 1960s and spent the best years of my career in Europe.",
+          "ar": "اتولدت في الستينات وقضيت أحسن سنين مسيرتي في أوروبا."
+        },
+        {
+          "en": "I played alongside Andreas Möller, Jay-Jay Okocha, Uwe Bein, Gary Speed, Gary McAllister, Lucas Radebe and Abedi Pele.",
+          "ar": "لعبت جنب أندرياس مولر وجاي جاي أوكوتشا وأوفه باين وجاري سبيد وجاري ماكاليستر ولوكاس راديبي وعبيدي بيليه."
+        },
+        {
+          "en": "I finished a season as the Bundesliga's joint top scorer.",
+          "ar": "خلصت موسم وأنا هداف البوندسليجا بالمشاركة مع لاعب تاني."
+        },
+        {
+          "en": "I was the Bundesliga's top scorer in back-to-back seasons.",
+          "ar": "كنت هداف البوندسليجا موسمين ورا بعض."
+        },
+        {
+          "en": "I'm an African who finished as the Bundesliga's top scorer.",
+          "ar": "أنا لاعب أفريقي خلصت موسم هداف البوندسليجا."
+        },
+        {
+          "en": "My volley that crashed in off the bar at Wimbledon was the BBC's Goal of the Season.",
+          "ar": "ضربتي الطايرة اللي خبطت في العارضة ودخلت قدام ويمبلدون كانت جون الموسم في البي بي سي."
+        }
+      ]
     }
   ]
 }

@@ -349,6 +349,20 @@
       "items": [
         "Teams Egypt faced at the World Cup before 2026"
       ]
+    },
+    {
+      "id": "nameall-2026-12-04-1",
+      "date": "2026-12-04",
+      "items": [
+        "Premier League Golden Boot winners from 2000–01 to 2024–25"
+      ]
+    },
+    {
+      "id": "nameall-2026-12-04-2",
+      "date": "2026-12-04",
+      "items": [
+        "Years Al Ahly won the CAF Champions League (year of the final, up to 2025)"
+      ]
     }
   ],
   "career": [
@@ -766,6 +780,24 @@
         "Abderrazak Hamdallah",
         "Islam Slimani",
         "Emmanuel Eboué"
+      ]
+    },
+    {
+      "id": "career-2026-12-04-1",
+      "date": "2026-12-04",
+      "items": [
+        "Yassine Bounou",
+        "Juan Pablo Ángel",
+        "Peter Odemwingie"
+      ]
+    },
+    {
+      "id": "career-2026-12-04-2",
+      "date": "2026-12-04",
+      "items": [
+        "Yacine Brahimi",
+        "Juninho Pernambucano",
+        "Dirk Kuyt"
       ]
     }
   ],
@@ -1655,6 +1687,44 @@
         "Who coached Morocco at the 2018 World Cup?"
       ],
       "level": "hard"
+    },
+    {
+      "id": "survival-2026-12-04-1",
+      "date": "2026-12-04",
+      "items": [
+        "Arsenal signed Freddie Ljungberg in 1998 from which Swedish club?",
+        "Al Ahly signed Percy Tau in 2021 from which club?",
+        "Who scored the first-ever Premier League goal, in August 1992?",
+        "Who coached Al Hilal to the 2019 AFC Champions League title?",
+        "Al Ahli Saudi ended a 32-year wait for the league title in which season?",
+        "Hosts Australia beat which team in the 2015 AFC Asian Cup final?",
+        "Al Ahly signed Mohamed Magdy Afsha in 2019 from which club?",
+        "Bayer Leverkusen beat which club in the 2024 DFB-Pokal final to complete their double?",
+        "Which club won the 2024 Copa Libertadores, beating Atlético Mineiro in the final?",
+        "Riyad Mahrez left Manchester City in 2023 for which Saudi club?",
+        "Who kept goal for Egypt in their first two matches at the 2018 World Cup?",
+        "Algeria beat which team 4–2 at the 2014 World Cup?"
+      ],
+      "level": "hard"
+    },
+    {
+      "id": "survival-2026-12-04-2",
+      "date": "2026-12-04",
+      "items": [
+        "Liverpool signed Sami Hyypiä in 1999 from which Dutch club?",
+        "Manchester United signed Park Ji-sung in 2005 from which club?",
+        "Who scored the fastest goal in Premier League history, after 7.69 seconds against Watford in 2019?",
+        "Who came off the bench to score five goals in nine minutes against Wolfsburg in 2015?",
+        "Who coached Al Ahli Saudi to the 2015–16 league title?",
+        "Who curled in Qatar's second goal in the 2019 AFC Asian Cup final against Japan?",
+        "Al Ahly signed Ali Maâloul in 2016 from which Tunisian club?",
+        "Who scored a hat-trick against Bayer Leverkusen in the 2024 Europa League final?",
+        "Who scored the only goal of the 2025 Europa League final between Tottenham and Manchester United?",
+        "Chelsea beat which club 4–1 in the 2025 Conference League final?",
+        "Omar Marmoush scored his first Manchester City hat-trick against which club in February 2025?",
+        "Zamalek beat which club 3–1 to win the 2020 CAF Super Cup in Doha?"
+      ],
+      "level": "hard"
     }
   ],
   "mystery": [
@@ -2162,6 +2232,26 @@
         "Mahmoud Trezeguet"
       ],
       "level": "pro"
+    },
+    {
+      "id": "mystery-2026-12-04-1",
+      "date": "2026-12-04",
+      "items": [
+        "Oliver Kahn",
+        "Marco van Basten",
+        "Lothar Matthäus"
+      ],
+      "level": "easy"
+    },
+    {
+      "id": "mystery-2026-12-04-2",
+      "date": "2026-12-04",
+      "items": [
+        "Jan Koller",
+        "Shikabala",
+        "Tony Yeboah"
+      ],
+      "level": "legend"
     }
   ]
 }
