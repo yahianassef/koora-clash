@@ -363,6 +363,20 @@
       "items": [
         "Years Al Ahly won the CAF Champions League (year of the final, up to 2025)"
       ]
+    },
+    {
+      "id": "nameall-2026-12-05-1",
+      "date": "2026-12-05",
+      "items": [
+        "Teams that played at the 2019 Africa Cup of Nations in Egypt"
+      ]
+    },
+    {
+      "id": "nameall-2026-12-05-2",
+      "date": "2026-12-05",
+      "items": [
+        "Players who won the Ballon d'Or more than once (up to 2026)"
+      ]
     }
   ],
   "career": [
@@ -798,6 +812,24 @@
         "Yacine Brahimi",
         "Juninho Pernambucano",
         "Dirk Kuyt"
+      ]
+    },
+    {
+      "id": "career-2026-12-05-1",
+      "date": "2026-12-05",
+      "items": [
+        "Marcel Desailly",
+        "Abdel-Zaher El-Saqqa",
+        "Rivaldo"
+      ]
+    },
+    {
+      "id": "career-2026-12-05-2",
+      "date": "2026-12-05",
+      "items": [
+        "Jürgen Klinsmann",
+        "Didier Zokora",
+        "Dani Alves"
       ]
     }
   ],
@@ -1725,6 +1757,44 @@
         "Zamalek beat which club 3–1 to win the 2020 CAF Super Cup in Doha?"
       ],
       "level": "hard"
+    },
+    {
+      "id": "survival-2026-12-05-1",
+      "date": "2026-12-05",
+      "items": [
+        "Who won the 2003 Ballon d'Or?",
+        "Guangzhou Evergrande beat which UAE club in the 2015 AFC Champions League final?",
+        "Who coached Al Ahly to the 2012 CAF Champions League title?",
+        "Riyad Mahrez won the PFA Players' Player of the Year award for which season?",
+        "Boca Juniors beat which club on penalties in the 2000 Copa Libertadores final?",
+        "Which team finished second behind Egypt in their 2026 World Cup qualifying group?",
+        "Who scored Bayern Munich's early free kick in the 1999 Champions League final?",
+        "Which country won the 2001 Copa América on home soil?",
+        "Saudi Arabia won the 1996 AFC Asian Cup by beating which hosts on penalties in the final?",
+        "Which club won Ligue 1 in 2016–17, ending PSG's run of titles?",
+        "Egypt sealed their place at the 2026 World Cup with a 3–0 win over which team in October 2025?",
+        "Barcelona won their first European Cup in 1992 by beating which club at Wembley?"
+      ],
+      "level": "hard"
+    },
+    {
+      "id": "survival-2026-12-05-2",
+      "date": "2026-12-05",
+      "items": [
+        "Al Ain won the first AFC Champions League, in 2003, by beating which Thai club in the final?",
+        "Which Swiss coach led Al Ahly to the 2023 and 2024 CAF Champions League titles?",
+        "Who won the 2004 Ballon d'Or?",
+        "Who set an AFC Asian Cup record by scoring 9 goals at the 2019 tournament?",
+        "Which club won the 2001–02 Bundesliga title?",
+        "Leeds United reached the 2001 Champions League semi-finals and lost to which club?",
+        "Mohamed Salah became the first man to win the PFA Players' Player of the Year three times; which season brought his third?",
+        "Benfica beat which club 5–3 in the 1962 European Cup final?",
+        "Which former striker was appointed Egypt head coach in February 2024?",
+        "Mohamed Abou Gabal was playing for which club when he starred in goal at the 2021 AFCON?",
+        "Who was Al Hilal's coach at the 2025 Club World Cup?",
+        "Porto's 1987 European Cup final win came against which club?"
+      ],
+      "level": "hard"
     }
   ],
   "mystery": [
@@ -2252,6 +2322,26 @@
         "Tony Yeboah"
       ],
       "level": "legend"
+    },
+    {
+      "id": "mystery-2026-12-05-1",
+      "date": "2026-12-05",
+      "items": [
+        "Javier Zanetti",
+        "Robert Pires",
+        "Mahmoud El-Khatib"
+      ],
+      "level": "amateur"
+    },
+    {
+      "id": "mystery-2026-12-05-2",
+      "date": "2026-12-05",
+      "items": [
+        "Jaap Stam",
+        "Esteban Cambiasso",
+        "Sulley Muntari"
+      ],
+      "level": "pro"
     }
   ]
 }

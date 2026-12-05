@@ -9004,6 +9004,307 @@
           "ar": "ضربتي الطايرة اللي خبطت في العارضة ودخلت قدام ويمبلدون كانت جون الموسم في البي بي سي."
         }
       ]
+    },
+    {
+      "name": {
+        "en": "Javier Zanetti",
+        "ar": "خافيير زانيتي"
+      },
+      "aliases": [
+        "zanetti",
+        "pupi",
+        "زانيتي",
+        "زانتي",
+        "خافيير زانتي"
+      ],
+      "nation": "ARG",
+      "pos": "DF",
+      "born": 1973,
+      "clubs": [
+        "Talleres",
+        "Banfield",
+        "Inter"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and spent most of my career in Europe.",
+          "ar": "اتولدت في السبعينات وقضيت أغلب مسيرتي في أوروبا."
+        },
+        {
+          "en": "I played alongside Ronaldo Nazário, Zlatan Ibrahimović, Diego Milito, Wesley Sneijder, Juan Sebastián Verón, Lionel Messi and Gabriel Batistuta.",
+          "ar": "لعبت جنب رونالدو نازاريو وزلاتان إبراهيموفيتش ودييجو ميليتو وويسلي شنايدر وخوان سيباستيان فيرون وليونيل ميسي وجابرييل باتيستوتا."
+        },
+        {
+          "en": "I lifted a European treble as my club's captain.",
+          "ar": "رفعت الثلاثية الأوروبية وأنا كابتن فريقي."
+        },
+        {
+          "en": "I won the UEFA Cup and, years later, the Champions League with the same Italian club.",
+          "ar": "كسبت كأس الاتحاد الأوروبي وبعدها بسنين دوري الأبطال مع نفس النادي الإيطالي."
+        },
+        {
+          "en": "I'm one of the five most-capped players in my country's history.",
+          "ar": "أنا من أكتر خمس لاعيبة لعبوا ماتشات دولية في تاريخ بلدي."
+        },
+        {
+          "en": "No foreigner has played more Serie A games than me, and my Milan club retired my number 4.",
+          "ar": "مفيش لاعب أجنبي لعب ماتشات في الدوري الإيطالي أكتر مني، والنادي الميلاني بتاعي اعتزل الرقم ٤ بتاعي."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Robert Pires",
+        "ar": "روبير بيريس"
+      },
+      "aliases": [
+        "pires",
+        "pirès",
+        "بيريس",
+        "بيريز",
+        "روبرت بيريس"
+      ],
+      "nation": "FRA",
+      "pos": "MF",
+      "born": 1973,
+      "clubs": [
+        "Reims",
+        "Metz",
+        "Marseille",
+        "Arsenal",
+        "Villarreal",
+        "Aston Villa",
+        "FC Goa"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and finished my career in Asia.",
+          "ar": "اتولدت في السبعينات وختمت مسيرتي في آسيا."
+        },
+        {
+          "en": "I played alongside Thierry Henry, Zinedine Zidane, Dennis Bergkamp, Marcos Senna, Diego Forlán, Fabrizio Ravanelli and Ashley Young.",
+          "ar": "لعبت جنب تييري هنري وزين الدين زيدان ودينيس بيركامب وماركوس سينا ودييجو فورلان وفابريتسيو رافانيلي وآشلي يونج."
+        },
+        {
+          "en": "I won the World Cup on home soil and the European Championship two years later.",
+          "ar": "كسبت كأس العالم على أرضنا وبعدها بسنتين كسبت بطولة أوروبا."
+        },
+        {
+          "en": "I'm a World Cup winner who later played club football in India.",
+          "ar": "أنا بطل كأس عالم ولعبت بعد كده في الدوري الهندي."
+        },
+        {
+          "en": "I'm a World Cup winner who also won the Premier League without losing a game.",
+          "ar": "أنا بطل كأس عالم وكمان كسبت الدوري الإنجليزي من غير ولا هزيمة."
+        },
+        {
+          "en": "Football writers named me England's player of the 2001–02 season, even though a knee injury kept me out of my North London club's double run-in.",
+          "ar": "صحفيين الكورة اختاروني أحسن لاعب في إنجلترا موسم ٢٠٠١–٠٢، رغم إن إصابة في الركبة بعدتني عن آخر الموسم اللي نادي شمال لندن كسب فيه الثنائية."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Mahmoud El-Khatib",
+        "ar": "محمود الخطيب"
+      },
+      "aliases": [
+        "el khatib",
+        "khatib",
+        "bibo",
+        "الخطيب",
+        "بيبو",
+        "محمود الخطيب"
+      ],
+      "nation": "EGY",
+      "pos": "FW",
+      "born": 1954,
+      "clubs": [
+        "Al Ahly"
+      ],
+      "tier": "amateur",
+      "clues": [
+        {
+          "en": "I was born in the 1950s and spent my whole career at one club.",
+          "ar": "اتولدت في الخمسينات وقضيت مسيرتي كلها في نادي واحد."
+        },
+        {
+          "en": "I played alongside Taher Abouzeid, Magdi Abdelghani, Gamal Abdelhamid, Ibrahim Youssef, Ahmed Shobair, Mostafa Abdou and Rabie Yassin.",
+          "ar": "لعبت جنب طاهر أبو زيد ومجدي عبد الغني وجمال عبد الحميد وإبراهيم يوسف وأحمد شوبير ومصطفى عبده وربيع ياسين."
+        },
+        {
+          "en": "I won the Africa Cup of Nations in 1986.",
+          "ar": "كسبت كأس الأمم الأفريقية سنة ١٩٨٦."
+        },
+        {
+          "en": "I won Africa's top club competition twice in the 1980s.",
+          "ar": "كسبت أكبر بطولة أندية في أفريقيا مرتين في الثمانينات."
+        },
+        {
+          "en": "I'm a North African who was named African Footballer of the Year in the 1980s.",
+          "ar": "أنا لاعب من شمال أفريقيا اتختار أحسن لاعب في أفريقيا في الثمانينات."
+        },
+        {
+          "en": "Fans call me 'Bibo', and I later became president of the only club I ever played for.",
+          "ar": "الجمهور بيقولي 'بيبو'، وبعد كده بقيت رئيس النادي الوحيد اللي لعبتله."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jaap Stam",
+        "ar": "ياب ستام"
+      },
+      "aliases": [
+        "stam",
+        "ستام",
+        "ياب ستام"
+      ],
+      "nation": "NED",
+      "pos": "DF",
+      "born": 1972,
+      "clubs": [
+        "PEC Zwolle",
+        "Cambuur",
+        "Willem II",
+        "PSV",
+        "Manchester United",
+        "Lazio",
+        "AC Milan",
+        "Ajax"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1970s and spent my whole playing career in Europe.",
+          "ar": "اتولدت في السبعينات وقضيت مسيرتي كلها في أوروبا."
+        },
+        {
+          "en": "I played alongside David Beckham, Roy Keane, Alessandro Nesta, Kaká, Andriy Shevchenko, Luc Nilis and Patrick Kluivert.",
+          "ar": "لعبت جنب ديفيد بيكهام وروي كين وأليساندرو نيستا وكاكا وأندريه شيفتشينكو ولوك نيليس وباتريك كلويفرت."
+        },
+        {
+          "en": "I'm a Dutch defender who won the Champions League.",
+          "ar": "أنا مدافع هولندي كسبت دوري أبطال أوروبا."
+        },
+        {
+          "en": "I've won league titles in the Netherlands and England, plus the Champions League.",
+          "ar": "كسبت الدوري في هولندا وإنجلترا، وكمان دوري الأبطال."
+        },
+        {
+          "en": "An English club made me the most expensive defender in history at the time.",
+          "ar": "نادي إنجليزي خلاني أغلى مدافع في التاريخ وقتها."
+        },
+        {
+          "en": "I was sold to Rome in 2001 amid a storm over my autobiography, and the boss who sold me later admitted it was a mistake.",
+          "ar": "اتباعت لروما سنة ٢٠٠١ وسط أزمة بسبب سيرتي الذاتية، والمدرب اللي باعني اعترف بعدين إنها كانت غلطة."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Esteban Cambiasso",
+        "ar": "إستيبان كامبياسو"
+      },
+      "aliases": [
+        "cambiasso",
+        "cuchu",
+        "كامبياسو",
+        "كامبياسو إستيبان"
+      ],
+      "nation": "ARG",
+      "pos": "MF",
+      "born": 1980,
+      "clubs": [
+        "Independiente",
+        "River Plate",
+        "Real Madrid",
+        "Inter",
+        "Leicester City",
+        "Olympiacos"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and spent most of my career in Europe.",
+          "ar": "اتولدت في الثمانينات وقضيت أغلب مسيرتي في أوروبا."
+        },
+        {
+          "en": "I played alongside Zinedine Zidane, Ronaldo Nazário, Zlatan Ibrahimović, Lionel Messi, Riyad Mahrez, Andrés D'Alessandro and Diego Milito.",
+          "ar": "لعبت جنب زين الدين زيدان ورونالدو نازاريو وزلاتان إبراهيموفيتش وليونيل ميسي ورياض محرز وأندريس داليساندرو ودييجو ميليتو."
+        },
+        {
+          "en": "I won the Champions League with an Italian club and later played in the Premier League.",
+          "ar": "كسبت دوري الأبطال مع نادي إيطالي وبعدها لعبت في الدوري الإنجليزي."
+        },
+        {
+          "en": "I've won league titles in Spain, Italy and Argentina.",
+          "ar": "كسبت الدوري في إسبانيا وإيطاليا والأرجنتين."
+        },
+        {
+          "en": "I'm one of the Argentines who won the 2010 treble in Italy.",
+          "ar": "أنا واحد من الأرجنتينيين اللي كسبوا ثلاثية ٢٠١٠ في إيطاليا."
+        },
+        {
+          "en": "At the 2006 World Cup I finished off a famous 24-pass team move against Serbia and Montenegro.",
+          "ar": "في كأس العالم ٢٠٠٦ سجلت جون في آخر هجمة مشهورة من ٢٤ تمريرة قدام صربيا والجبل الأسود."
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Sulley Muntari",
+        "ar": "سولي مونتاري"
+      },
+      "aliases": [
+        "muntari",
+        "مونتاري",
+        "سولي علي مونتاري"
+      ],
+      "nation": "GHA",
+      "pos": "MF",
+      "born": 1984,
+      "clubs": [
+        "Udinese",
+        "Portsmouth",
+        "Inter",
+        "Sunderland",
+        "AC Milan",
+        "Al Ittihad",
+        "Pescara",
+        "Deportivo La Coruña",
+        "Albacete",
+        "Hearts of Oak"
+      ],
+      "tier": "pro",
+      "clues": [
+        {
+          "en": "I was born in the 1980s and spent most of my career in Europe.",
+          "ar": "اتولدت في الثمانينات وقضيت أغلب مسيرتي في أوروبا."
+        },
+        {
+          "en": "I played alongside Michael Essien, Asamoah Gyan, Samuel Eto'o, Zlatan Ibrahimović, Kaká, Jermain Defoe and Antonio Di Natale.",
+          "ar": "لعبت جنب مايكل إيسيان وأسامواه جيان وصامويل إيتو وزلاتان إبراهيموفيتش وكاكا وجيرمين ديفو وأنطونيو دي ناتالي."
+        },
+        {
+          "en": "I've won both the Serie A title and the FA Cup.",
+          "ar": "كسبت الدوري الإيطالي وكأس الاتحاد الإنجليزي الاتنين."
+        },
+        {
+          "en": "I won the Champions League and played at three World Cups for an African nation.",
+          "ar": "كسبت دوري الأبطال ولعبت ٣ كاسات عالم مع منتخب أفريقي."
+        },
+        {
+          "en": "I won the Champions League and the FA Cup, and played at three World Cups for an African nation.",
+          "ar": "كسبت دوري الأبطال وكأس الاتحاد الإنجليزي، ولعبت ٣ كاسات عالم مع منتخب أفريقي."
+        },
+        {
+          "en": "I opened the scoring with a long-range thunderbolt against Uruguay in a 2010 World Cup quarter-final.",
+          "ar": "فتحت التسجيل بقذيفة من بعيد قدام أوروجواي في ربع نهائي كأس العالم ٢٠١٠."
+        }
+      ]
     }
   ]
 }
